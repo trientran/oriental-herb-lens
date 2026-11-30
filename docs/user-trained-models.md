@@ -205,6 +205,8 @@ hidden layer is a setting and an ablation in the study.
   exported by the app's code): `reproduce.py` matched the app's 96.7 % on 30 test photos and its
   confusion matrix, the recalculated weights within 1e-6; `evaluate.py` gave 95 % on 200 Redmi
   photos of the same species.
+  Tests: `tools/analysis_tests/` (CI job `analysis-scripts`) run the scripts on a real export from
+  the app (the fixture, without its model.tflite) and with a stand-in for LiteRT.
 - **Importing a shared model:** one from Herb Lens can go on learning (new species or photos,
   replaying its packed sample so it keeps the old species); any other .tflite with labels inside
   can be used to identify, not trained.

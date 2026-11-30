@@ -165,6 +165,22 @@ jobs:
           node-version: 22
       - run: npm test
 
+  # The Python scripts that "Export with Python scripts" puts in the zip, on the oldest and newest
+  # Python they support (requirements.txt); LiteRT is replaced by a stand-in in the tests
+  analysis-scripts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        python: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install "numpy>=1.23" "pillow>=9.1"
+      - run: python -m unittest discover -v tools/analysis_tests
+
   firestore-rules:
     runs-on: ubuntu-latest
     timeout-minutes: 15
