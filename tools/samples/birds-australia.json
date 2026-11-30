@@ -1,0 +1,14 @@
+{
+  "id": "birds-australia",
+  "name": "Birds in Australia",
+  "field": "birds",
+  "licence": "CC BY 4.0 and CC0",
+  "credit": "Photos: iNaturalist observers, through GBIF; each photographer is named in the pack's CREDITS.csv.",
+  "train": "~/StudioProjects/datasets/birds-au-gbif-400/train",
+  "test": "~/StudioProjects/datasets/birds-au-gbif-400/test",
+  "trainPerClass": 20,
+  "testPerClass": 4,
+  "topUpFromTest": true,
+  "credits": "~/StudioProjects/datasets/birds-au-gbif-400/credits.csv",
+  "allowLicences": ["licenses/by/4.0", "publicdomain/zero/1.0"]
+}

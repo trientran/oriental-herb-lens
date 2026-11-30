@@ -7,6 +7,8 @@ import com.uri.lee.dl.domain.ml.ImageEmbedderLoader
 import com.uri.lee.dl.domain.ml.ObjectFinder
 import com.uri.lee.dl.domain.ml.PhotoReader
 import com.uri.lee.dl.domain.moderation.PlantCheck
+import com.uri.lee.dl.domain.training.PhotoFiles
+import platform.Foundation.NSURL
 import org.koin.core.module.Module
 import org.koin.dsl.module
 
@@ -20,6 +22,13 @@ actual val mlModule: Module = module {
     single<ImageCropper> { IosImageCropper() }
     single<PlantCheck> { IosPlantCheck(get()) }
     single<PhotoReader> { IosPhotoReader() }
+    // A file:// URL, as picked photos have: the reader and Coil open it
+    single<PhotoFiles> {
+        PhotoFiles { files, name ->
+            val path = files.location(name)
+            IosPickedImage(NSURL.fileURLWithPath(path).absoluteString ?: path)
+        }
+    }
     single<ImageCompressor> { IosImageCompressor() }
     single<ImageEmbedderLoader> { IosEmbedderLoader(get()) }
 }

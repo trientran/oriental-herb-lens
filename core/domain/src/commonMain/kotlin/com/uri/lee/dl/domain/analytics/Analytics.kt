@@ -77,6 +77,12 @@ sealed class AnalyticsEvent(val name: String, val parameters: Map<String, Any>) 
 
     class ModelReported(reason: String) : AnalyticsEvent("report_model", mapOf("reason" to reason))
 
+    /** A sample dataset from the Train tab's "Try a sample" list was downloaded into a new model; [id] is the pack's. */
+    class SampleAdded(id: String) : AnalyticsEvent("add_sample_dataset", mapOf("id" to id.take(100)))
+
+    /** A link in "Explore more datasets" was opened; [url] is the dataset's page. */
+    class DatasetLinkOpened(url: String) : AnalyticsEvent("open_dataset_link", mapOf("url" to url.take(100)))
+
     /** The user opened one of their own models to identify with it. */
     class ModelTried(speciesCount: Int) : AnalyticsEvent("try_model", mapOf("species_count" to speciesCount))
 

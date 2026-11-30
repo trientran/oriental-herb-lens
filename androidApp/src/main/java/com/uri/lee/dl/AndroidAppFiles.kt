@@ -3,6 +3,7 @@ package com.uri.lee.dl
 import android.content.Context
 import com.uri.lee.dl.domain.training.AppFiles
 import com.uri.lee.dl.shared.training.LocalBackbones
+import com.uri.lee.dl.shared.training.LocalSamples
 import java.io.File
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -32,6 +33,15 @@ internal class AndroidAppFiles(private val root: File) : AppFiles {
     override suspend fun list(folder: String): List<String> = withContext(Dispatchers.IO) { file(folder).list()?.sorted().orEmpty() }
 
     override suspend fun location(name: String): String = file(name).path
+}
+
+/** Sample packs copied by adb into Android/data/com.uri.lee.dl/files/samples (developers; see docs/user-trained-models.md). */
+internal class AndroidLocalSamples(private val context: Context) : LocalSamples {
+    override suspend fun read(name: String): ByteArray? = withContext(Dispatchers.IO) {
+        if ('/' in name) return@withContext null
+        val folder = File(context.getExternalFilesDir(null) ?: return@withContext null, "samples")
+        File(folder, name).takeIf { it.isFile }?.readBytes()
+    }
 }
 
 /** Backbones copied by adb into Android/data/com.uri.lee.dl/files/backbones (developers; see docs/user-trained-models.md). */

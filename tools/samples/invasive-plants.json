@@ -1,0 +1,15 @@
+{
+  "id": "invasive-plants",
+  "name": "Invasive plants",
+  "field": "plants",
+  "licence": "CC BY 4.0",
+  "credit": "Photos: Tran, T. P., Ud Din, F., Brankovic, L., Sanin, C. & Hester, S. M. (2026). Invasive Plants of Vietnam and Australia: Smartphone Images. Zenodo.",
+  "creditUrl": "https://doi.org/10.5281/zenodo.23473624",
+  "train": "~/StudioProjects/datasets/train-tab-200",
+  "test": "~/StudioProjects/datasets/train-tab-200-redmi-eval",
+  "trainPerClass": 20,
+  "testPerClass": 4,
+  "photographer": "Trien Phat Tran",
+  "photoLicence": "CC BY 4.0",
+  "source": "https://doi.org/10.5281/zenodo.23473624"
+}

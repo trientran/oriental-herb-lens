@@ -238,6 +238,50 @@ hidden layer is a setting and an ablation in the study.
   done, and a trained model's results show an invitation to share until it is (the model then
   remembers its shared id).
 
+## Sample datasets ("Try a sample")
+
+A new user can make a first model without collecting photos. Under the Train tab's buttons,
+**Try a sample** lists small packs of photos (10 to 30 categories, about 20 photos each, at most
+about 50 MB); one tap shows the size, licence and credit, then downloads the pack, checks its
+SHA-256, makes a new model named after it (Most accurate) and reads its training photos in, as
+Import a folder does. It stops at the Train button: the user trains it. Each pack also holds a few
+photos per category that the model never trains on; they stay with the model (`models/<id>/sample/`),
+and Try it shows them under **Photos it hasn't seen** with the category each really is and its credit.
+The credit line stays on the model's page. **Explore more datasets** links to larger datasets on
+Kaggle and Hugging Face (with their licences), which the user downloads there and imports.
+
+| Pack | Photos | Size | Licence | Check (DINOv2, trained on the pack) |
+|---|---|---|---|---|
+| `invasive-plants`: 10 species, iPhone photos to train on, Redmi photos to test | 200 + 40 | 33.2 MB | CC BY 4.0 (Zenodo 10.5281/zenodo.23473624) | 98.5 % on 200 Redmi photos, the same as at full size |
+| `birds-australia`: 10 species, iNaturalist photos through GBIF | 200 + 40 | 33.5 MB | CC BY 4.0 and CC0 only; photographers in `CREDITS.csv` | 86.5 % on the other photos (83 % at full size) |
+
+Only datasets whose licence allows redistribution are packed, with their attribution. Medical
+images (X-rays and the like) are left for later; if added, they must be labelled as teaching
+material, not for diagnosis.
+
+**Making a pack:** describe it in `tools/samples/<id>.json`, then
+
+    uv run --with pillow tools/make_sample_pack.py tools/samples/<id>.json --out build/samples
+
+Photos are turned upright, converted to sRGB, scaled to 1024 px on the longer side and saved
+without metadata (no GPS). With per-photo credits, only the licences listed are kept. The pack is
+a zip of stored files (`pack.json`, `CREDITS.csv`, `README.txt`, `train/<category>/`,
+`test/<category>/`), read in common code by `StoredArchive`; it also writes `<id>.json`.
+
+**Publishing:** `tools/publish_content.py sample build/samples/<id>.zip` uploads it to R2 as
+`samples/<id>-<first 8 of its SHA-256>.zip`, checks it, and prints its catalog entry. The app has
+the packs built in (`DefaultSampleDatasets.BUILT_IN`), so a new pack goes there with the next
+release, or into the Remote Config key `sample_datasets` to add or change packs without one (see
+[content-publishing.md](content-publishing.md)).
+
+**Trying a pack before it's uploaded** (debug builds): put `samples.json` (`{"samples": [<id>.json's
+entry, with "url": "<id>.zip">]}`) and the pack in the developer folder, which then replaces the list.
+
+- Android: `adb push build/samples/. /sdcard/Android/data/com.uri.lee.dl/files/samples/`
+- iOS: `xcrun devicectl device copy to … --destination Documents/samples` (simulator: the app's
+  data container, `xcrun simctl get_app_container booted com.uri.lee.dl data`, then `Documents/samples/`)
+- Web: a `samples/` folder in the local test-photo server's folder (port 8767, above)
+
 ## Research mode
 
 **Opening it:** Profile → **Research mode** (the last row under App), in every build. Not

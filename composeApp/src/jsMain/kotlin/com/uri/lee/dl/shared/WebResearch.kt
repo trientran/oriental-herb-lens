@@ -8,6 +8,7 @@ import com.uri.lee.dl.domain.training.Dataset
 import com.uri.lee.dl.domain.training.scoped
 import com.uri.lee.dl.feature.training.PickedFile
 import com.uri.lee.dl.shared.training.LocalBackbones
+import com.uri.lee.dl.shared.training.LocalSamples
 import org.koin.mp.KoinPlatform
 import com.uri.lee.dl.shared.research.ResearchPlatform
 import kotlin.js.Promise
@@ -98,6 +99,17 @@ internal class WebLocalBackbones : LocalBackbones {
         return Int8Array(response.arrayBuffer().await()).unsafeCast<ByteArray>()
     }
 }
+
+/** The local test-photo server's samples/ folder, on a developer's machine (see docs/user-trained-models.md). */
+internal class WebLocalSamples : LocalSamples {
+    override suspend fun read(name: String): ByteArray? {
+        val response = runCatching { fetch("$LOCAL_SERVER/samples/${encodeURIComponent(name)}") }.getOrNull() ?: return null
+        if (!response.ok) return null
+        return Int8Array(response.arrayBuffer().await()).unsafeCast<ByteArray>()
+    }
+}
+
+private external fun encodeURIComponent(value: String): String
 
 // A plain object for the options: Kotlin's RequestInit would send nulls the browser rejects
 private suspend fun fetch(url: String, init: dynamic = js("({})")): Response =

@@ -14,6 +14,9 @@ import com.uri.lee.dl.domain.ml.PhotoReader
 import com.uri.lee.dl.domain.ml.Region
 import com.uri.lee.dl.domain.training.Backbones
 import com.uri.lee.dl.domain.training.Dataset
+import com.uri.lee.dl.domain.training.SampleCatalog
+import com.uri.lee.dl.domain.training.SampleDataset
+import com.uri.lee.dl.domain.training.SampleDatasetRepository
 import kotlin.random.Random
 import kotlin.time.TimeSource
 import com.uri.lee.dl.domain.analytics.Analytics
@@ -59,6 +62,10 @@ sealed interface TrainingScreen {
 /** Something running that the screen shows progress for. */
 sealed interface TrainingWork {
     data object Downloading : TrainingWork
+
+    /** A sample dataset coming in: bytes so far, and its size if known. */
+    data class DownloadingSample(val received: Long, val total: Long?) : TrainingWork
+    data object Unpacking : TrainingWork
     data class Reading(val done: Int, val total: Int) : TrainingWork
     data class Learning(val epoch: Int, val maxEpochs: Int) : TrainingWork
     data object Calculating : TrainingWork
@@ -66,7 +73,7 @@ sealed interface TrainingWork {
     data object Uploading : TrainingWork
 }
 
-enum class TrainingError { READ_PHOTOS, DOWNLOAD, TRAIN, NO_LABELS, IMPORT, TOO_FEW_SPECIES, OPEN_MODEL, SHARE, COMMUNITY }
+enum class TrainingError { READ_PHOTOS, DOWNLOAD, TRAIN, NO_LABELS, IMPORT, TOO_FEW_SPECIES, OPEN_MODEL, SHARE, COMMUNITY, SAMPLE }
 
 /** What sharing a model with everyone needs from the user first. */
 sealed interface SharingStep {
@@ -105,6 +112,10 @@ data class TrainingState(
     val userId: String? = null,
     val sharing: SharingStep? = null,
     val message: TrainingMessage? = null,
+    /** Sample datasets to try and datasets to explore; null until loaded. */
+    val catalog: SampleCatalog? = null,
+    /** [model]'s held-out photos, when it was made from a sample. */
+    val samplePhotos: List<SamplePhoto> = emptyList(),
 ) {
     val hasChanges: Boolean get() = model?.hasChanges(lastPhoto) == true
 }
@@ -140,6 +151,12 @@ sealed interface TrainingAction {
     data class HideSharer(val uploaderId: String) : TrainingAction
     data class RemoveCommunityModel(val id: String) : TrainingAction
     data object DismissMessage : TrainingAction
+
+    /** Downloads a sample dataset and makes a new model, called [name], from its photos, ready to train. */
+    data class AddSample(val id: String, val name: String) : TrainingAction
+
+    /** A dataset link was opened (the screen opens it). */
+    data class DatasetLinkOpened(val url: String) : TrainingAction
 }
 
 /**
@@ -160,6 +177,7 @@ class TrainingViewModel(
     private val notifier: UploadNotifier,
     private val shareQueue: ModelShareQueue,
     private val scheduler: UploadScheduler,
+    private val samples: SampleDatasetRepository = NoSampleDatasets,
     private val analytics: Analytics = NoAnalytics,
 ) : MviViewModel<TrainingState, TrainingAction>(TrainingState()) {
 
@@ -172,6 +190,7 @@ class TrainingViewModel(
 
     init {
         refresh()
+        loadCatalog()
         followShares()
         auth.observeUserId()
             .onEach { setState { copy(userId = it) } }
@@ -242,6 +261,8 @@ class TrainingViewModel(
                 }
             }
             TrainingAction.DismissMessage -> setState { copy(message = null) }
+            is TrainingAction.AddSample -> addSample(action.id, action.name)
+            is TrainingAction.DatasetLinkOpened -> analytics.log(AnalyticsEvent.DatasetLinkOpened(action.url))
         }
     }
 
@@ -375,6 +396,47 @@ class TrainingViewModel(
         }
     }
 
+    private fun loadCatalog() = viewModelScope.launch {
+        val catalog = try {
+            samples.catalog()
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            log.w(e) { "Sample datasets unavailable" }
+            SampleCatalog()
+        }
+        setState { copy(catalog = catalog) }
+    }
+
+    /**
+     * Downloads the pack (checked against its SHA-256), makes a new model of its classes and reads
+     * its training photos into it, as importing a folder does, stopping at the Train button; the
+     * held-out photos stay with the model for "Try it".
+     */
+    private fun addSample(id: String, name: String) {
+        val sample = currentState.catalog?.samples?.firstOrNull { it.id == id } ?: return
+        if (currentState.work != null) return
+        launchWork(TrainingError.SAMPLE) {
+            setState { copy(work = TrainingWork.DownloadingSample(0, sample.sizeBytes.takeIf { it > 0 })) }
+            val bytes = samples.download(sample) { received, total -> setState { copy(work = TrainingWork.DownloadingSample(received, total)) } }
+            setState { copy(work = TrainingWork.Unpacking) }
+            // Only copies bytes out of the archive (no decompressing): quick enough here
+            val pack = SamplePack.read(bytes)
+            val staged = store.stagePhotos(pack.train)
+            try {
+                val origin = SampleOrigin(sample.id, sample.credit, sample.creditUrl)
+                val model = newModel(name, Quality.MOST_ACCURATE, pack.classes, origin)
+                store.saveSamplePhotos(model.id, pack.test)
+                val photos = store.samplePhotos(model.id)
+                setState { copy(samplePhotos = photos) }
+                analytics.log(AnalyticsEvent.SampleAdded(sample.id))
+                embed(model, staged)
+            } finally {
+                store.clearStaged()
+            }
+        }
+    }
+
     private fun refresh() = viewModelScope.launch {
         val models = store.list()
         setState { copy(models = models) }
@@ -413,24 +475,30 @@ class TrainingViewModel(
     private suspend fun load(id: String) {
         val model = store.load(id) ?: return
         val last = store.examples(id).maxOfOrNull { it.photo } ?: -1
-        setState { copy(model = model, lastPhoto = last, thumbnails = if (this.model?.id == id) thumbnails else emptyMap()) }
+        val photos = if (model.sample == null) emptyList() else if (currentState.model?.id == id && currentState.samplePhotos.isNotEmpty()) currentState.samplePhotos else store.samplePhotos(id)
+        setState { copy(model = model, lastPhoto = last, thumbnails = if (this.model?.id == id) thumbnails else emptyMap(), samplePhotos = photos) }
     }
 
     private fun create(name: String, quality: Quality, dataset: Dataset?) {
-        val id = "m" + Random.nextLong(1, Long.MAX_VALUE).toString(36)
-        val classes = dataset?.classes.orEmpty()
-        val model = UserModel(id, name.trim().ifEmpty { "Model" }, classes, settings = TrainingSettings(quality = quality))
         launchWork {
-            store.save(model)
-            setState { copy(model = model, lastPhoto = -1, thumbnails = emptyMap()) }
-            backStack.clear()
-            backStack += TrainingScreen.Models
-            setState { copy(screen = TrainingScreen.Edit(id)) }
+            val model = newModel(name, quality, dataset?.classes.orEmpty(), sample = null)
             if (dataset != null) {
                 val photos = dataset.images
                 embed(model, photos.map { it.className to it.image })
             }
         }
+    }
+
+    /** Saves a new model and opens it, with Models to go back to. */
+    private suspend fun newModel(name: String, quality: Quality, classes: List<String>, sample: SampleOrigin?): UserModel {
+        val id = "m" + Random.nextLong(1, Long.MAX_VALUE).toString(36)
+        val model = UserModel(id, name.trim().ifEmpty { "Model" }, classes, settings = TrainingSettings(quality = quality), sample = sample)
+        store.save(model)
+        setState { copy(model = model, lastPhoto = -1, thumbnails = emptyMap(), samplePhotos = emptyList()) }
+        backStack.clear()
+        backStack += TrainingScreen.Models
+        setState { copy(screen = TrainingScreen.Edit(id)) }
+        return model
     }
 
     private fun addSpecies(name: String) {
@@ -703,6 +771,11 @@ class TrainingViewModel(
     override fun onCleared() {
         embedder?.second?.close()
         classifier?.second?.close()
+    }
+
+    private object NoSampleDatasets : SampleDatasetRepository {
+        override suspend fun catalog() = SampleCatalog()
+        override suspend fun download(sample: SampleDataset, onProgress: (Long, Long?) -> Unit): ByteArray = error("No sample datasets")
     }
 
     private companion object {

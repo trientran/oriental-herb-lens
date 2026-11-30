@@ -38,6 +38,9 @@ import androidx.compose.material.icons.filled.FolderZip
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.PhotoCamera
 import androidx.compose.material.icons.filled.Psychology
+import androidx.compose.material.icons.filled.Collections
+import androidx.compose.material.icons.filled.ExpandLess
+import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material3.AlertDialog
@@ -94,6 +97,9 @@ import com.uri.lee.dl.domain.sharing.HuggingFaceStatus
 import com.uri.lee.dl.domain.sharing.ModelReportReason
 import com.uri.lee.dl.domain.sharing.SharingProblem
 import com.uri.lee.dl.domain.training.Dataset
+import com.uri.lee.dl.domain.training.DatasetLink
+import com.uri.lee.dl.domain.training.SampleCatalog
+import com.uri.lee.dl.domain.training.SampleDataset
 import kotlin.math.roundToInt
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.StringResource
@@ -280,6 +286,7 @@ private val TrainingError.message: StringResource
         TrainingError.OPEN_MODEL -> Res.string.train_error_open
         TrainingError.SHARE -> Res.string.train_error_share
         TrainingError.COMMUNITY -> Res.string.train_error_community
+        TrainingError.SAMPLE -> Res.string.train_error_sample
     }
 
 @Composable
@@ -311,6 +318,14 @@ private fun Work(work: TrainingWork?) {
         TrainingWork.Calculating -> Progress(stringResource(Res.string.train_calculating), null)
         TrainingWork.Saving -> Progress(stringResource(Res.string.train_saving), null)
         TrainingWork.Uploading -> Progress(stringResource(Res.string.train_sharing), null)
+        is TrainingWork.DownloadingSample -> {
+            val total = work.total
+            Progress(
+                stringResource(Res.string.train_sample_downloading, sizeMb(work.received), total?.let { sizeMb(it) } ?: "…"),
+                total?.let { work.received.toFloat() / it.coerceAtLeast(1) },
+            )
+        }
+        TrainingWork.Unpacking -> Progress(stringResource(Res.string.train_sample_unpacking), null)
     }
 }
 
@@ -403,8 +418,137 @@ private fun ModelsScreen(state: TrainingState, onAction: (TrainingAction) -> Uni
             Icon(Icons.Filled.Public, contentDescription = null)
             Text(stringResource(Res.string.train_community), Modifier.padding(start = HerbLensTheme.spacing.sm))
         }
+        state.catalog?.let { Samples(it, busy = state.work != null, onAction) }
     }
 }
+
+/**
+ * Ready-made datasets to make a first model from without collecting photos ("Try a sample"), and
+ * larger ones elsewhere to download and import.
+ */
+@Composable
+private fun Samples(catalog: SampleCatalog, busy: Boolean, onAction: (TrainingAction) -> Unit) {
+    val spacing = HerbLensTheme.spacing
+    var confirming by remember { mutableStateOf<SampleDataset?>(null) }
+    if (catalog.samples.isNotEmpty()) {
+        Column(verticalArrangement = Arrangement.spacedBy(spacing.xs)) {
+            Text(stringResource(Res.string.train_samples_title), style = MaterialTheme.typography.titleMedium)
+            Text(stringResource(Res.string.train_samples_body), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        catalog.samples.forEach { sample ->
+            ListItem(
+                headlineContent = { Text(sampleName(sample)) },
+                supportingContent = {
+                    Text(
+                        stringResource(Res.string.train_sample_summary, fieldName(sample.field), sample.classes, sample.photos, sizeMb(sample.sizeBytes)) +
+                            "\n" + stringResource(Res.string.train_licence, sample.licence),
+                    )
+                },
+                leadingContent = { Icon(Icons.Filled.Collections, contentDescription = null) },
+                trailingContent = { Icon(Icons.Filled.Download, contentDescription = null) },
+                colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+                modifier = Modifier.clip(RoundedCornerShape(12.dp)).clickable(enabled = !busy) { confirming = sample },
+            )
+        }
+    }
+    if (catalog.links.isNotEmpty()) ExploreDatasets(catalog.links, onAction)
+    confirming?.let { sample ->
+        val name = sampleName(sample)
+        val uriHandler = LocalUriHandler.current
+        DialogLayer {
+            AlertDialog(
+                onDismissRequest = { confirming = null },
+                icon = { Icon(Icons.Filled.Download, contentDescription = null) },
+                title = { Text(stringResource(Res.string.train_sample_confirm_title, name)) },
+                text = {
+                    Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(spacing.sm)) {
+                        Text(
+                            stringResource(
+                                Res.string.train_sample_confirm_body, sizeMb(sample.sizeBytes), sample.photos,
+                                stringResource(Res.string.train_train), sample.testPhotos,
+                            ),
+                            style = MaterialTheme.typography.bodyMedium,
+                        )
+                        Text(sample.credit, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(stringResource(Res.string.train_licence, sample.licence), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        sample.creditUrl?.let { url ->
+                            TextButton(onClick = { uriHandler.openUri(url) }) {
+                                Icon(Icons.AutoMirrored.Filled.OpenInNew, contentDescription = null)
+                                Text(stringResource(Res.string.train_sample_source), Modifier.padding(start = spacing.xs))
+                            }
+                        }
+                    }
+                },
+                confirmButton = {
+                    TextButton(onClick = { confirming = null; onAction(TrainingAction.AddSample(sample.id, name)) }) {
+                        Text(stringResource(Res.string.train_sample_download))
+                    }
+                },
+                dismissButton = { TextButton(onClick = { confirming = null }) { Text(stringResource(Res.string.cancel)) } },
+            )
+        }
+    }
+}
+
+/** Datasets on Kaggle, Hugging Face and the like, which the user downloads there and imports. */
+@Composable
+private fun ExploreDatasets(links: List<DatasetLink>, onAction: (TrainingAction) -> Unit) {
+    val spacing = HerbLensTheme.spacing
+    val uriHandler = LocalUriHandler.current
+    var open by remember { mutableStateOf(false) }
+    TextButton(onClick = { open = !open }, modifier = Modifier.fillMaxWidth()) {
+        Text(stringResource(Res.string.train_explore_title), Modifier.weight(1f))
+        Icon(if (open) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore, contentDescription = null)
+    }
+    if (!open) return
+    Text(
+        stringResource(Res.string.train_explore_body, stringResource(Res.string.train_new_model)),
+        style = MaterialTheme.typography.bodyMedium,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+    )
+    links.forEach { link ->
+        val counts = listOfNotNull(
+            link.classes?.let { stringResource(Res.string.train_categories_count, it) },
+            link.photos?.let { stringResource(Res.string.train_photos_total, it) },
+        )
+        ListItem(
+            headlineContent = { Text(link.name) },
+            supportingContent = {
+                Text(
+                    (listOf(fieldName(link.field), link.site) + counts).joinToString(" · ") +
+                        (link.licence?.let { "\n" + stringResource(Res.string.train_licence, it) } ?: ""),
+                )
+            },
+            trailingContent = { Icon(Icons.AutoMirrored.Filled.OpenInNew, contentDescription = null) },
+            colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+            modifier = Modifier.padding(bottom = spacing.xs).clip(RoundedCornerShape(12.dp)).clickable {
+                onAction(TrainingAction.DatasetLinkOpened(link.url))
+                uriHandler.openUri(link.url)
+            },
+        )
+    }
+}
+
+/** A sample's name in the interface's language where the app has one; the catalog's otherwise. */
+@Composable
+private fun sampleName(sample: SampleDataset): String = when (sample.id) {
+    "invasive-plants" -> stringResource(Res.string.train_sample_invasive_plants)
+    "birds-australia" -> stringResource(Res.string.train_sample_birds_australia)
+    else -> sample.name
+}
+
+@Composable
+private fun fieldName(field: String): String = when (field) {
+    "plants" -> stringResource(Res.string.train_field_plants)
+    "birds" -> stringResource(Res.string.train_field_birds)
+    "medicinal_plants" -> stringResource(Res.string.train_field_medicinal_plants)
+    "plant_diseases" -> stringResource(Res.string.train_field_plant_diseases)
+    "pets" -> stringResource(Res.string.train_field_pets)
+    else -> field.replace('_', ' ').replaceFirstChar { it.uppercase() }
+}
+
+@Composable
+private fun sizeMb(bytes: Long): String = stringResource(Res.string.train_size_mb, megabytes(bytes))
 
 /**
  * What the Train tab is for, at its top: a new user can't tell otherwise what it trains, or that
@@ -635,7 +779,9 @@ private val ModelReportReason.label: StringResource
     }
 
 /** "12.3": one decimal, without platform number formatting (not on every target). */
-private fun megabytes(bytes: Int): String {
+private fun megabytes(bytes: Int): String = megabytes(bytes.toLong())
+
+private fun megabytes(bytes: Long): String {
     val tenths = (bytes / 104_857.6).roundToInt()
     return "${tenths / 10}.${tenths % 10}"
 }
@@ -772,6 +918,7 @@ private fun EditScreen(state: TrainingState, onAction: (TrainingAction) -> Unit,
             }
         },
     ) {
+        model.sample?.let { SampleCredit(it, ready = !model.isTrained) }
         model.classes.forEach { species ->
             val count = model.photoCounts[species] ?: 0
             Column(
@@ -826,6 +973,26 @@ private fun EditScreen(state: TrainingState, onAction: (TrainingAction) -> Unit,
         }
     }
     if (adding) AddSpeciesDialog(onDismiss = { adding = false }) { onAction(TrainingAction.AddSpecies(it)); adding = false }
+}
+
+/** Whom a sample model's photos are by; before it's trained, what to do next. */
+@Composable
+private fun SampleCredit(sample: SampleOrigin, ready: Boolean) {
+    val spacing = HerbLensTheme.spacing
+    val uriHandler = LocalUriHandler.current
+    Column(
+        Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(MaterialTheme.colorScheme.surfaceContainerLow).padding(spacing.md),
+        verticalArrangement = Arrangement.spacedBy(spacing.xs),
+    ) {
+        if (ready) Text(stringResource(Res.string.train_sample_ready, stringResource(Res.string.train_train)), style = MaterialTheme.typography.bodyMedium)
+        Text(sample.credit, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        sample.creditUrl?.let { url ->
+            TextButton(onClick = { uriHandler.openUri(url) }) {
+                Icon(Icons.AutoMirrored.Filled.OpenInNew, contentDescription = null)
+                Text(stringResource(Res.string.train_sample_source), Modifier.padding(start = spacing.xs))
+            }
+        }
+    }
 }
 
 @Composable
@@ -1091,6 +1258,11 @@ private fun UseScreen(state: TrainingState, onAction: (TrainingAction) -> Unit, 
             camera != null && viewModel != null -> camera({ image, _ -> viewModel.classify(image) }, view)
             else -> Text(stringResource(Res.string.train_use_hint), style = MaterialTheme.typography.bodyMedium)
         }
+        val shown = photo?.let { uri -> state.samplePhotos.firstOrNull { it.image.uri == uri } }
+        shown?.let {
+            Text(stringResource(Res.string.train_sample_actual, it.className), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            it.credit?.let { credit -> Text(stringResource(Res.string.train_photo_credit, listOf(credit.photographer, credit.licence).filter(String::isNotEmpty).joinToString(", ")), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+        }
         state.predictions.forEach { (species, probability) ->
             Row(
                 Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp)).padding(vertical = spacing.xs),
@@ -1108,6 +1280,19 @@ private fun UseScreen(state: TrainingState, onAction: (TrainingAction) -> Unit, 
             if (photo != null && camera != null) {
                 OutlinedButton(onClick = { onAction(TrainingAction.BackToCamera) }, modifier = Modifier.weight(1f)) {
                     Text(stringResource(Res.string.train_use_camera))
+                }
+            }
+        }
+        if (state.samplePhotos.isNotEmpty()) {
+            Text(stringResource(Res.string.train_sample_photos_title), style = MaterialTheme.typography.titleSmall)
+            Text(stringResource(Res.string.train_sample_photos_body), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(spacing.xs), verticalArrangement = Arrangement.spacedBy(spacing.xs)) {
+                state.samplePhotos.forEach { sample ->
+                    RemoteImage(
+                        sample.image.uri,
+                        contentDescription = null,
+                        modifier = Modifier.size(64.dp).clip(RoundedCornerShape(8.dp)).clickable { onAction(TrainingAction.ClassifyPhoto(sample.image)) },
+                    )
                 }
             }
         }

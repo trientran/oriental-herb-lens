@@ -22,6 +22,7 @@ import com.uri.lee.dl.domain.upload.UploadScheduler
 import com.uri.lee.dl.domain.model.AppLanguages
 import com.uri.lee.dl.domain.model.LanguageSwitchStore
 import com.uri.lee.dl.shared.training.LocalBackbones
+import com.uri.lee.dl.shared.training.LocalSamples
 import org.koin.dsl.module
 import org.w3c.dom.HTMLAnchorElement
 import org.w3c.dom.HTMLInputElement
@@ -88,6 +89,7 @@ fun startWebApp(config: WebConfig) {
                 single<LanguageSwitchStore> { WebLanguageSwitch }
                 single<UploadScheduler> { InProcessUploadScheduler(get(), get()) }
                 if (config.isDebug) single<LocalBackbones> { WebLocalBackbones() }
+                if (config.isDebug) single<LocalSamples> { WebLocalSamples() }
             },
         )
     }.koin
