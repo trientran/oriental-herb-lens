@@ -1,0 +1,22 @@
+{
+  "format": "herblens-analysis",
+  "version": 1,
+  "name": "Invasive plants",
+  "backbone": "dinov2_vits14",
+  "input": {"size": 224, "crop": "centre square", "resize": "bilinear", "colour": "RGB", "scale": "pixel / 255"},
+  "head": {"dimensions": 384, "hidden": 0, "classes": 10},
+  "labels": ["Cyperus iria", "Echinochloa colonum", "Imperata cylindrica", "Ipomoea aquatica", "Mimosa pigra", "Nelumbo nucifera", "Phragmites karka", "Phyllanthus reticulatus", "Praxelis clematidea", "Tropaeolum majus"],
+  "update": "calculate",
+  "slda_shrinkage": 1.0E-4,
+  "settings": {"learning_rate": 0.01, "batch_size": 16, "max_epochs": 300, "patience": 15, "l2": 0.001, "validation_share": 0.15, "test_share": 0.15, "seed": 42, "class_balanced": true, "hidden_units": 0, "replay_per_class": 20, "augment": false},
+  "trained_through_photo": 199,
+  "report": {
+    "accuracy": 0.96666664,
+    "test_photos": 30,
+    "held_out": true,
+    "epochs": 0,
+    "train_millis": 1455,
+    "per_class_recall": {"Cyperus iria": 1.0, "Echinochloa colonum": 1.0, "Imperata cylindrica": 0.6666667, "Ipomoea aquatica": 1.0, "Mimosa pigra": 1.0, "Nelumbo nucifera": 1.0, "Phragmites karka": 1.0, "Phyllanthus reticulatus": 1.0, "Praxelis clematidea": 1.0, "Tropaeolum majus": 1.0},
+    "confusion": [[3, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 3, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 2, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 2, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 4, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 3, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 3, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 3, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 2, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 4]]
+  }
+}

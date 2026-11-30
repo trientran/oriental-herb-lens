@@ -165,6 +165,24 @@ jobs:
           node-version: 22
       - run: npm test
 
+  # The Python scripts that "Export with Python scripts" puts in the zip, on the oldest and newest
+  # Python they support (requirements.txt); LiteRT is replaced by a stand-in in the tests
+  analysis-scripts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v5
+      # uv, not setup-python: GitHub's current Ubuntu image no longer offers Python 3.9
+      - uses: astral-sh/setup-uv@v6
+      - run: >
+          uv run --no-project --python ${{ matrix.python }}
+          --with "numpy>=1.23" --with "pillow>=9.1"
+          python -m unittest discover -v tools/analysis_tests
+
   firestore-rules:
     runs-on: ubuntu-latest
     timeout-minutes: 15
