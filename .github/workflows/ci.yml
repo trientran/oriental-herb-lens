@@ -178,10 +178,10 @@ jobs:
       - uses: actions/checkout@v5
       # uv, not setup-python: GitHub's current Ubuntu image no longer offers Python 3.9
       - uses: astral-sh/setup-uv@v6
-        with:
-          python-version: ${{ matrix.python }}
-      - run: uv pip install "numpy>=1.23" "pillow>=9.1"
-      - run: python -m unittest discover -v tools/analysis_tests
+      - run: >
+          uv run --no-project --python ${{ matrix.python }}
+          --with "numpy>=1.23" --with "pillow>=9.1"
+          python -m unittest discover -v tools/analysis_tests
 
   firestore-rules:
     runs-on: ubuntu-latest
