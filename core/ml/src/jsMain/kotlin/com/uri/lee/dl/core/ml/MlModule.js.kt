@@ -10,6 +10,9 @@ import com.uri.lee.dl.domain.ml.ImageEmbedderLoader
 import com.uri.lee.dl.domain.ml.ObjectFinder
 import com.uri.lee.dl.domain.ml.PhotoReader
 import com.uri.lee.dl.domain.moderation.PlantCheck
+import com.uri.lee.dl.domain.training.PhotoFiles
+import org.w3c.files.Blob
+import org.w3c.files.BlobPropertyBag
 import org.koin.core.module.Module
 import org.koin.dsl.module
 
@@ -24,6 +27,13 @@ actual val mlModule: Module = module {
     single<ImageCropper> { WebImageCropper() }
     single<PlantCheck> { NoPlantCheck }
     single<PhotoReader> { WebPhotoReader() }
+    // A Blob of the file, as a picked photo is
+    single<PhotoFiles> {
+        PhotoFiles { files, name ->
+            val bytes = files.read(name) ?: error("No $name")
+            WebLocalImage(Blob(arrayOf(bytes), BlobPropertyBag(type = "image/jpeg")))
+        }
+    }
     single<ImageCompressor> { WebImageCompressor() }
     single<ImageEmbedderLoader> { LiteRtEmbedderLoader() }
 }

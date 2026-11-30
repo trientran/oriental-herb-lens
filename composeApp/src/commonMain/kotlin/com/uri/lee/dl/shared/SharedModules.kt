@@ -39,6 +39,9 @@ import com.uri.lee.dl.feature.scan.scanModule
 import com.uri.lee.dl.feature.training.trainingModule
 import com.uri.lee.dl.domain.training.Backbones
 import com.uri.lee.dl.shared.training.DefaultBackbones
+import com.uri.lee.dl.shared.training.DefaultSampleDatasets
+import com.uri.lee.dl.domain.training.SampleDatasetRepository
+import com.uri.lee.dl.core.firebase.RemoteConfigClient
 import org.koin.core.module.dsl.factoryOf
 import org.koin.core.module.dsl.viewModelOf
 import org.koin.dsl.module
@@ -90,6 +93,20 @@ fun sharedModules(app: AppInfo): List<Module> = listOf(
     module { single { AddressLine { get<AddressLookup>().addressLine(it.latitude, it.longitude) } } },
     // User-trained models: each platform binds AppFiles, and LocalBackbones on developers' builds
     module { single<Backbones> { DefaultBackbones(get(), get(), getOrNull()) } },
+    // Sample datasets: Remote Config's list, or the built-in one; LocalSamples on developers' builds
+    module {
+        single<SampleDatasetRepository> {
+            val remoteConfig = get<RemoteConfigClient>()
+            DefaultSampleDatasets(
+                config = {
+                    remoteConfig.fetchAndActivate()
+                    remoteConfig.string(DefaultSampleDatasets.KEY)
+                },
+                http = get(),
+                local = getOrNull(),
+            )
+        }
+    },
 )
 
 /** The SQLite database on Android and iOS; nothing in the browser, which keeps the catalog in memory. */

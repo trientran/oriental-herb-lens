@@ -8,7 +8,7 @@ import org.koin.dsl.bind
 import org.koin.dsl.module
 
 val trainingModule = module {
-    single { UserModelStore(get()) }
+    single { UserModelStore(get(), get()) }
     single { ModelShareQueue(get<AppFiles>().scoped("uploads/models"), get(), get(), get(), get()) } bind UploadQueue::class
     viewModelOf(::TrainingViewModel)
 }

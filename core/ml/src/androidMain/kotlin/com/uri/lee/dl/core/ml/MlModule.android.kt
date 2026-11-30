@@ -8,6 +8,9 @@ import com.uri.lee.dl.domain.ml.ImageEmbedderLoader
 import com.uri.lee.dl.domain.ml.ObjectFinder
 import com.uri.lee.dl.domain.ml.PhotoReader
 import com.uri.lee.dl.domain.moderation.PlantCheck
+import com.uri.lee.dl.domain.training.PhotoFiles
+import android.net.Uri
+import java.io.File
 import org.koin.android.ext.koin.androidContext
 import org.koin.core.module.Module
 import org.koin.dsl.module
@@ -18,6 +21,8 @@ actual val mlModule: Module = module {
     single<ImageCropper> { AndroidImageCropper() }
     single<PlantCheck> { MlKitPlantCheck(androidContext()) }
     single<PhotoReader> { AndroidPhotoReader(androidContext()) }
+    // A file:// URI, which the photo reader and Coil open like a picked photo
+    single<PhotoFiles> { PhotoFiles { files, name -> UriImage(Uri.fromFile(File(files.location(name)))) } }
     single<ImageCompressor> { AndroidImageCompressor(androidContext()) }
     single<ImageEmbedderLoader> { LiteRtEmbedderLoader() }
     single<ClassifierFileLoader> { MlKitClassifierFileLoader() }

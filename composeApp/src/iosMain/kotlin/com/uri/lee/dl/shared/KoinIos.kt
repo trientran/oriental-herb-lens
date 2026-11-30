@@ -14,6 +14,7 @@ import org.koin.core.context.startKoin
 import com.uri.lee.dl.domain.training.AppFiles
 import com.uri.lee.dl.domain.upload.UploadScheduler
 import com.uri.lee.dl.shared.training.LocalBackbones
+import com.uri.lee.dl.shared.training.LocalSamples
 import org.koin.dsl.module
 
 /**
@@ -46,6 +47,7 @@ fun startKoinIos(
             single<LanguageSwitchStore> { IosLanguageSwitch }
             single<UploadScheduler> { InProcessUploadScheduler(get(), get()) }
             if (isDebug) single<LocalBackbones> { IosLocalBackbones() }
+            if (isDebug) single<LocalSamples> { IosLocalSamples() }
         })
     }.koin
     koin.runStartupTasks()
