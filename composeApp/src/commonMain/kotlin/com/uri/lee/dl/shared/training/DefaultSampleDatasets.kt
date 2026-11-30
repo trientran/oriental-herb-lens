@@ -37,7 +37,12 @@ class DefaultSampleDatasets(
 ) : SampleDatasetRepository {
 
     override suspend fun catalog(): SampleCatalog {
-        val developer = runCatching { local?.read(LOCAL_CATALOG)?.decodeToString() }.getOrNull()
+        val developer = local?.let {
+            runCatching { it.read(LOCAL_CATALOG)?.decodeToString() }
+                .onFailure { e -> log.w(e) { "Local $LOCAL_CATALOG unreadable" } }
+                .getOrNull()
+                .also { found -> log.i { if (found != null) "Using the local $LOCAL_CATALOG" else "No local $LOCAL_CATALOG" } }
+        }
         val value = developer ?: try {
             config()
         } catch (e: CancellationException) {

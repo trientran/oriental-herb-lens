@@ -39,7 +39,8 @@ internal class AndroidAppFiles(private val root: File) : AppFiles {
 internal class AndroidLocalSamples(private val context: Context) : LocalSamples {
     override suspend fun read(name: String): ByteArray? = withContext(Dispatchers.IO) {
         if ('/' in name) return@withContext null
-        val folder = File(context.getExternalFilesDir(null) ?: return@withContext null, "samples")
+        // Made by the app so that files adb pushes into it are readable (a folder adb creates isn't)
+        val folder = File(context.getExternalFilesDir(null) ?: return@withContext null, "samples").apply { mkdirs() }
         File(folder, name).takeIf { it.isFile }?.readBytes()
     }
 }

@@ -285,7 +285,9 @@ release, or into the Remote Config key `sample_datasets` to add or change packs 
 **Trying a pack before it's uploaded** (debug builds): put `samples.json` (`{"samples": [<id>.json's
 entry, with "url": "<id>.zip">]}`) and the pack in the developer folder, which then replaces the list.
 
-- Android: `adb push build/samples/. /sdcard/Android/data/com.uri.lee.dl/files/samples/`
+- Android: open the Train tab once first (the app makes the `samples` folder: one adb creates
+  can't be read by the app on Android 15), then
+  `adb push build/samples/. /sdcard/Android/data/com.uri.lee.dl/files/samples/`
 - iOS: `xcrun devicectl device copy to … --destination Documents/samples` (simulator: the app's
   data container, `xcrun simctl get_app_container booted com.uri.lee.dl data`, then `Documents/samples/`)
 - Web: a `samples/` folder in the local test-photo server's folder (port 8767, above)
