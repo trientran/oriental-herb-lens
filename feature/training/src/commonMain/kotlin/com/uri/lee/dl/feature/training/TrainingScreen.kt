@@ -952,10 +952,12 @@ private fun EditScreen(state: TrainingState, onAction: (TrainingAction) -> Unit,
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
                         Text(species, style = MaterialTheme.typography.bodyLarge)
+                        // Not while photos are being read: the counts update when they're done
+                        val tooFew = count < MIN_PHOTOS && state.work !is TrainingWork.Reading
                         Text(
-                            if (count < MIN_PHOTOS) stringResource(Res.string.train_add_at_least, count, MIN_PHOTOS) else stringResource(Res.string.train_photos_count, count),
+                            if (tooFew) stringResource(Res.string.train_add_at_least, count, MIN_PHOTOS) else stringResource(Res.string.train_photos_count, count),
                             style = MaterialTheme.typography.bodySmall,
-                            color = if (count < MIN_PHOTOS) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant,
+                            color = if (tooFew) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant,
                         )
                     }
                     IconButton(
