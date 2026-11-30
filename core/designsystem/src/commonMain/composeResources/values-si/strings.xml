@@ -519,4 +519,6 @@
     <string name="train_field_pets">සුරතල් සතුන්</string>
     <string name="train_sample_invasive_plants">ආක්‍රමණශීලී ශාක</string>
     <string name="train_sample_birds_australia">ඕස්ට්‍රේලියාවේ පක්ෂීන්</string>
+    <string name="train_field_fruits">පලතුරු සහ එළවළු</string>
+    <string name="train_field_land_cover">භූමි ආවරණය</string>
 </resources>

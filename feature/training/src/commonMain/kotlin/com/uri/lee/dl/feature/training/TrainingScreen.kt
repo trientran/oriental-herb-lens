@@ -104,6 +104,9 @@ import kotlin.math.roundToInt
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.StringResource
 import org.jetbrains.compose.resources.pluralStringResource
+import org.jetbrains.compose.resources.painterResource
+import androidx.compose.foundation.Image
+import androidx.compose.ui.layout.ContentScale
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
 
@@ -436,19 +439,23 @@ private fun Samples(catalog: SampleCatalog, busy: Boolean, onAction: (TrainingAc
             Text(stringResource(Res.string.train_samples_body), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
         catalog.samples.forEach { sample ->
-            ListItem(
-                headlineContent = { Text(sampleName(sample)) },
-                supportingContent = {
-                    Text(
-                        stringResource(Res.string.train_sample_summary, fieldName(sample.field), sample.classes, sample.photos, sizeMb(sample.sizeBytes)) +
-                            "\n" + stringResource(Res.string.train_licence, sample.licence),
-                    )
-                },
-                leadingContent = { Icon(Icons.Filled.Collections, contentDescription = null) },
-                trailingContent = { Icon(Icons.Filled.Download, contentDescription = null) },
-                colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
-                modifier = Modifier.clip(RoundedCornerShape(12.dp)).clickable(enabled = !busy) { confirming = sample },
-            )
+            val card = Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
+                .background(MaterialTheme.colorScheme.surfaceContainerLow).clickable(enabled = !busy) { confirming = sample }
+            Column(card) {
+                SamplePreview(sample, Modifier.fillMaxWidth().aspectRatio(2.5f))
+                ListItem(
+                    headlineContent = { Text(sampleName(sample)) },
+                    supportingContent = {
+                        Text(
+                            stringResource(Res.string.train_sample_summary, fieldName(sample.field), sample.classes, sample.photos, sizeMb(sample.sizeBytes)) +
+                                "\n" + stringResource(Res.string.train_licence, sample.licence),
+                        )
+                    },
+                    leadingContent = { Icon(Icons.Filled.Collections, contentDescription = null) },
+                    trailingContent = { Icon(Icons.Filled.Download, contentDescription = null) },
+                    colors = ListItemDefaults.colors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+                )
+            }
         }
     }
     if (catalog.links.isNotEmpty()) ExploreDatasets(catalog.links, onAction)
@@ -529,6 +536,21 @@ private fun ExploreDatasets(links: List<DatasetLink>, onAction: (TrainingAction)
     }
 }
 
+/** Some of a sample's photos, one per category: built into the app for its own packs, else from the catalog's link. */
+@Composable
+private fun SamplePreview(sample: SampleDataset, modifier: Modifier) {
+    val builtIn = when (sample.id) {
+        "invasive-plants" -> Res.drawable.sample_invasive_plants
+        "birds-australia" -> Res.drawable.sample_birds_australia
+        else -> null
+    }
+    val url = sample.previewUrl
+    when {
+        builtIn != null -> Image(painterResource(builtIn), contentDescription = null, contentScale = ContentScale.Crop, modifier = modifier)
+        url != null -> RemoteImage(url, contentDescription = null, modifier = modifier)
+    }
+}
+
 /** A sample's name in the interface's language where the app has one; the catalog's otherwise. */
 @Composable
 private fun sampleName(sample: SampleDataset): String = when (sample.id) {
@@ -544,6 +566,8 @@ private fun fieldName(field: String): String = when (field) {
     "medicinal_plants" -> stringResource(Res.string.train_field_medicinal_plants)
     "plant_diseases" -> stringResource(Res.string.train_field_plant_diseases)
     "pets" -> stringResource(Res.string.train_field_pets)
+    "fruits" -> stringResource(Res.string.train_field_fruits)
+    "land_cover" -> stringResource(Res.string.train_field_land_cover)
     else -> field.replace('_', ' ').replaceFirstChar { it.uppercase() }
 }
 

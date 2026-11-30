@@ -514,4 +514,6 @@
     <string name="train_field_pets">Hewan peliharaan</string>
     <string name="train_sample_invasive_plants">Tumbuhan invasif</string>
     <string name="train_sample_birds_australia">Burung di Australia</string>
+    <string name="train_field_fruits">Buah dan sayur</string>
+    <string name="train_field_land_cover">Tutupan lahan</string>
 </resources>

@@ -519,4 +519,6 @@
     <string name="train_field_pets">Kæledyr</string>
     <string name="train_sample_invasive_plants">Invasive planter</string>
     <string name="train_sample_birds_australia">Fugle i Australien</string>
+    <string name="train_field_fruits">Frugt og grøntsager</string>
+    <string name="train_field_land_cover">Arealdække</string>
 </resources>

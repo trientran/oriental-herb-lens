@@ -519,4 +519,6 @@
     <string name="train_field_pets">پالتو جانور</string>
     <string name="train_sample_invasive_plants">حملہ آور پودے</string>
     <string name="train_sample_birds_australia">آسٹریلیا کے پرندے</string>
+    <string name="train_field_fruits">پھل اور سبزیاں</string>
+    <string name="train_field_land_cover">زمینی احاطہ</string>
 </resources>

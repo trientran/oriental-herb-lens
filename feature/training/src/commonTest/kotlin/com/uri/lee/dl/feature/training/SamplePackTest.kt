@@ -52,6 +52,13 @@ class SamplePackTest {
     }
 
     @Test
+    fun `preview photos come by class`() {
+        val read = SamplePack.read(pack("train/Mimosa pigra/1.jpg", "train/Lantana camara/2.jpg", "preview/Mimosa pigra/0.jpg", "preview/Cyperus iria/0.jpg"))
+        assertEquals(listOf("Mimosa pigra"), read.previews.map { it.className })
+        assertEquals(2, read.train.size)
+    }
+
+    @Test
     fun `a pack needs two classes`() {
         assertFailsWith<IllegalArgumentException> { SamplePack.read(pack("train/Mimosa pigra/1.jpg", "test/Lantana camara/2.jpg")) }
     }

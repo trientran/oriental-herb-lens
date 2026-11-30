@@ -524,4 +524,6 @@
     <string name="train_field_pets">Kućni ljubimci</string>
     <string name="train_sample_invasive_plants">Invazivne biljke</string>
     <string name="train_sample_birds_australia">Ptice Australije</string>
+    <string name="train_field_fruits">Voće i povrće</string>
+    <string name="train_field_land_cover">Pokrov zemljišta</string>
 </resources>

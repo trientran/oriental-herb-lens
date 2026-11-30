@@ -524,4 +524,6 @@
     <string name="train_field_pets">Mascotas</string>
     <string name="train_sample_invasive_plants">Plantas invasoras</string>
     <string name="train_sample_birds_australia">Aves de Australia</string>
+    <string name="train_field_fruits">Frutas y verduras</string>
+    <string name="train_field_land_cover">Cobertura del suelo</string>
 </resources>

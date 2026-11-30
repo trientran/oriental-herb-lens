@@ -54,6 +54,9 @@ class SampleDatasetsTest : MainDispatcherTest() {
             "train/Lantana camara/4.jpg" to byteArrayOf(4),
             "test/Mimosa pigra/9.jpg" to byteArrayOf(9),
             "test/Lantana camara/8.jpg" to byteArrayOf(8),
+            "preview/Mimosa pigra/0.jpg" to byteArrayOf(10),
+            "preview/Lantana camara/0.jpg" to byteArrayOf(11),
+            "preview/Lantana camara/1.jpg" to byteArrayOf(12),
         ),
     )
 
@@ -131,6 +134,8 @@ class SampleDatasetsTest : MainDispatcherTest() {
         // The held-out photos stay with the model, for Try it
         assertEquals(listOf("Lantana camara", "Mimosa pigra"), state.samplePhotos.map { it.className }.sorted())
         assertEquals("Trien Phat Tran", state.samplePhotos.first { it.className == "Mimosa pigra" }.credit?.photographer)
+        // A few of each category's photos are shown on it
+        assertEquals(mapOf("Lantana camara" to 2, "Mimosa pigra" to 1), state.thumbnails.mapValues { it.value.size })
         // The photos read into the model aren't kept
         assertTrue(files.files.keys.none { it.startsWith("samples/") })
         assertTrue(events.any { it.name == "add_sample_dataset" })
@@ -145,6 +150,7 @@ class SampleDatasetsTest : MainDispatcherTest() {
         val again = viewModel(Samples())
         again.onAction(TrainingAction.Open(TrainingScreen.Use(id)))
         assertEquals(2, again.state.value.samplePhotos.size)
+        assertEquals(setOf("Lantana camara", "Mimosa pigra"), again.state.value.thumbnails.keys)
 
         again.onAction(TrainingAction.DeleteModel(id))
         assertTrue(files.files.keys.none { it.startsWith("models/$id/") })

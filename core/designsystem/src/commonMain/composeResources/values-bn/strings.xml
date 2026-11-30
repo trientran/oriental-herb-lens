@@ -519,4 +519,6 @@
     <string name="train_field_pets">পোষা প্রাণী</string>
     <string name="train_sample_invasive_plants">আগ্রাসী উদ্ভিদ</string>
     <string name="train_sample_birds_australia">অস্ট্রেলিয়ার পাখি</string>
+    <string name="train_field_fruits">ফল ও সবজি</string>
+    <string name="train_field_land_cover">ভূমি আচ্ছাদন</string>
 </resources>

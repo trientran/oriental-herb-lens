@@ -529,4 +529,6 @@
     <string name="train_field_pets">Zwierzęta domowe</string>
     <string name="train_sample_invasive_plants">Rośliny inwazyjne</string>
     <string name="train_sample_birds_australia">Ptaki Australii</string>
+    <string name="train_field_fruits">Owoce i warzywa</string>
+    <string name="train_field_land_cover">Pokrycie terenu</string>
 </resources>

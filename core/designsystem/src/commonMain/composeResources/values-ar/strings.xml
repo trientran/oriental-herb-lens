@@ -539,4 +539,6 @@
     <string name="train_field_pets">حيوانات أليفة</string>
     <string name="train_sample_invasive_plants">نباتات غازية</string>
     <string name="train_sample_birds_australia">طيور أستراليا</string>
+    <string name="train_field_fruits">فواكه وخضراوات</string>
+    <string name="train_field_land_cover">الغطاء الأرضي</string>
 </resources>

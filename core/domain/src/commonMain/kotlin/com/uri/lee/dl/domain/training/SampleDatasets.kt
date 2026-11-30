@@ -24,6 +24,8 @@ data class SampleDataset(
     val creditUrl: String? = null,
     val url: String,
     val sha256: String,
+    /** A picture of some of its photos, shown before it's downloaded (the built-in packs have theirs in the app). */
+    val previewUrl: String? = null,
 )
 
 /** A larger dataset elsewhere (Kaggle, Hugging Face) the user downloads themselves and imports as a zip or folder. */
@@ -43,6 +45,8 @@ data class DatasetLink(
                 host == "kaggle.com" -> "Kaggle"
                 host == "huggingface.co" -> "Hugging Face"
                 host == "zenodo.org" || url.contains("10.5281/zenodo") -> "Zenodo"
+                host == "github.com" -> "GitHub"
+                host == "data.mendeley.com" -> "Mendeley Data"
                 else -> host
             }
         }

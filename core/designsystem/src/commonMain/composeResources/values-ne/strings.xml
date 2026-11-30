@@ -519,4 +519,6 @@
     <string name="train_field_pets">घरपालुवा जनावर</string>
     <string name="train_sample_invasive_plants">मिचाहा वनस्पति</string>
     <string name="train_sample_birds_australia">अस्ट्रेलियाका चराचुरुङ्गी</string>
+    <string name="train_field_fruits">फलफूल र तरकारी</string>
+    <string name="train_field_land_cover">भू-आवरण</string>
 </resources>

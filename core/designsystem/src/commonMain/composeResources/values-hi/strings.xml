@@ -519,4 +519,6 @@
     <string name="train_field_pets">पालतू जानवर</string>
     <string name="train_sample_invasive_plants">आक्रामक पौधे</string>
     <string name="train_sample_birds_australia">ऑस्ट्रेलिया के पक्षी</string>
+    <string name="train_field_fruits">फल और सब्ज़ियाँ</string>
+    <string name="train_field_land_cover">भूमि आवरण</string>
 </resources>

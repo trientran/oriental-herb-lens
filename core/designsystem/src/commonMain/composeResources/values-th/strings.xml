@@ -514,4 +514,6 @@
     <string name="train_field_pets">สัตว์เลี้ยง</string>
     <string name="train_sample_invasive_plants">พืชรุกราน</string>
     <string name="train_sample_birds_australia">นกในออสเตรเลีย</string>
+    <string name="train_field_fruits">ผักและผลไม้</string>
+    <string name="train_field_land_cover">สิ่งปกคลุมดิน</string>
 </resources>

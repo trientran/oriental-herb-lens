@@ -29,6 +29,10 @@ side and saved as a JPEG with no metadata (no GPS, no camera details). The pack 
     README.txt
     train/<class>/<photo>.jpg       the photos the new model is made from
     test/<class>/<photo>.jpg        held-out photos for "Try it"
+    preview/<class>/<n>.jpg         3 of each class's training photos, 256 px squares, shown on the new model
+
+It also writes <id>-preview.jpg, one photo of each class in a grid, which the app shows in the list
+before the pack is downloaded (built in as a drawable, or published with previewUrl).
 
 It also writes <id>.json: the pack's entry for the Remote Config key `sample_datasets`, with its size
 and SHA-256; tools/publish_content.py sample adds the URL once the pack is uploaded.
@@ -49,6 +53,7 @@ from PIL import Image, ImageCms, ImageOps
 
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp", ".heic", ".heif"}
 SEED = 2026
+PREVIEWS = 3
 
 
 def fail(message):
@@ -115,6 +120,32 @@ def prepared(path, max_side, quality):
     return out.getvalue(), image.size
 
 
+def square(path, side):
+    image = ImageOps.exif_transpose(Image.open(path))
+    profile = image.info.get("icc_profile")
+    if profile:
+        try:
+            image = ImageCms.profileToProfile(image, ImageCms.ImageCmsProfile(io.BytesIO(profile)), _srgb, outputMode="RGB")
+        except ImageCms.PyCMSError:
+            pass
+    return ImageOps.fit(image.convert("RGB"), (side, side), Image.LANCZOS)
+
+
+def jpeg(image, quality):
+    out = io.BytesIO()
+    image.save(out, "JPEG", quality=quality, optimize=True)
+    return out.getvalue()
+
+
+def mosaic(chosen, tile=160, columns=5):
+    names = sorted(chosen)
+    rows = (len(names) + columns - 1) // columns
+    sheet = Image.new("RGB", (tile * min(columns, len(names)), tile * rows), "white")
+    for i, name in enumerate(names):
+        sheet.paste(square(chosen[name][0][0], tile), ((i % columns) * tile, (i // columns) * tile))
+    return sheet
+
+
 def choose(spec):
     """Train and test photos per class: lists of absolute paths."""
     rng = random.Random(SEED)
@@ -178,6 +209,12 @@ def build(spec, out_dir, max_side, quality):
                 data, _ = prepared(path, max_side, quality)
                 entries.append((file, data))
                 writer.writerow([file, name] + [split] + list(credit_row(spec, credits, path)))
+    previews = []
+    for name, (train, _) in chosen.items():
+        for n, path in enumerate(train[:PREVIEWS]):
+            previews.append(("preview/%s/%d.jpg" % (name, n), jpeg(square(path, 256), 80)))
+    with open(os.path.join(out_dir, spec["id"] + "-preview.jpg"), "wb") as f:
+        f.write(jpeg(mosaic(chosen), 82))
     classes = sorted(chosen)
     manifest = {
         "format": 1,
@@ -200,7 +237,7 @@ def build(spec, out_dir, max_side, quality):
     )
     with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_STORED) as z:
         for name, data in [("pack.json", json.dumps(manifest, indent=2, ensure_ascii=False).encode()),
-                           ("CREDITS.csv", credit_lines.getvalue().encode()), ("README.txt", readme.encode())] + entries:
+                           ("CREDITS.csv", credit_lines.getvalue().encode()), ("README.txt", readme.encode())] + entries + previews:
             info = zipfile.ZipInfo(name, date_time=(2026, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_STORED
             z.writestr(info, data)

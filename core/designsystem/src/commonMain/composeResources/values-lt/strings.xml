@@ -529,4 +529,6 @@
     <string name="train_field_pets">Gyvūnai augintiniai</string>
     <string name="train_sample_invasive_plants">Invaziniai augalai</string>
     <string name="train_sample_birds_australia">Australijos paukščiai</string>
+    <string name="train_field_fruits">Vaisiai ir daržovės</string>
+    <string name="train_field_land_cover">Žemės danga</string>
 </resources>

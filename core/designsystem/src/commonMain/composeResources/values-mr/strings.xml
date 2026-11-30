@@ -519,4 +519,6 @@
     <string name="train_field_pets">पाळीव प्राणी</string>
     <string name="train_sample_invasive_plants">आक्रमक वनस्पती</string>
     <string name="train_sample_birds_australia">ऑस्ट्रेलियातील पक्षी</string>
+    <string name="train_field_fruits">फळे आणि भाज्या</string>
+    <string name="train_field_land_cover">भूआच्छादन</string>
 </resources>

@@ -247,8 +247,13 @@ SHA-256, makes a new model named after it (Most accurate) and reads its training
 Import a folder does. It stops at the Train button: the user trains it. Each pack also holds a few
 photos per category that the model never trains on; they stay with the model (`models/<id>/sample/`),
 and Try it shows them under **Photos it hasn't seen** with the category each really is and its credit.
+The list shows a strip of each pack's photos (one per category) before it's downloaded, and the new
+model shows three of each category's photos under its name, so the user sees what the pack holds.
 The credit line stays on the model's page. **Explore more datasets** links to larger datasets on
-Kaggle and Hugging Face (with their licences), which the user downloads there and imports.
+Kaggle, Hugging Face, GitHub and other sites, each with a licence that allows reuse (the two
+Kaggle datasets of this project, Beans, Oxford-IIIT Pet, DeepWeeds, PlantDoc, the augmented
+PlantVillage leaves on Mendeley, Plant Seedlings, Fruits-360, EuroSAT), which the user downloads
+there and imports. Some need rearranging into one folder per category first.
 
 | Pack | Photos | Size | Licence | Check (DINOv2, trained on the pack) |
 |---|---|---|---|---|
@@ -266,7 +271,10 @@ material, not for diagnosis.
 Photos are turned upright, converted to sRGB, scaled to 1024 px on the longer side and saved
 without metadata (no GPS). With per-photo credits, only the licences listed are kept. The pack is
 a zip of stored files (`pack.json`, `CREDITS.csv`, `README.txt`, `train/<category>/`,
-`test/<category>/`), read in common code by `StoredArchive`; it also writes `<id>.json`.
+`test/<category>/`, `preview/<category>/`: three 256 px squares), read in common code by
+`StoredArchive`; it also writes `<id>.json` and `<id>-preview.jpg`, the strip for the list. The
+built-in packs' strips are drawables (`core/designsystem/.../drawable/sample_<id>.jpg`); a pack
+added through Remote Config can give one as `previewUrl`.
 
 **Publishing:** `tools/publish_content.py sample build/samples/<id>.zip` uploads it to R2 as
 `samples/<id>-<first 8 of its SHA-256>.zip`, checks it, and prints its catalog entry. The app has

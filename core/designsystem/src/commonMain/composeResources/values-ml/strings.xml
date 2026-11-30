@@ -519,4 +519,6 @@
     <string name="train_field_pets">വളർത്തുമൃഗങ്ങൾ</string>
     <string name="train_sample_invasive_plants">അധിനിവേശ സസ്യങ്ങൾ</string>
     <string name="train_sample_birds_australia">ഓസ്ട്രേലിയയിലെ പക്ഷികൾ</string>
+    <string name="train_field_fruits">പഴങ്ങളും പച്ചക്കറികളും</string>
+    <string name="train_field_land_cover">ഭൂവിനിയോഗ ആവരണം</string>
 </resources>

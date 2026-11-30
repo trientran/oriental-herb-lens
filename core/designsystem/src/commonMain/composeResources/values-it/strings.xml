@@ -524,4 +524,6 @@
     <string name="train_field_pets">Animali domestici</string>
     <string name="train_sample_invasive_plants">Piante invasive</string>
     <string name="train_sample_birds_australia">Uccelli dell’Australia</string>
+    <string name="train_field_fruits">Frutta e verdura</string>
+    <string name="train_field_land_cover">Copertura del suolo</string>
 </resources>

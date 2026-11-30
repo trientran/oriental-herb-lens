@@ -519,4 +519,6 @@
     <string name="train_field_pets">Etxeko animaliak</string>
     <string name="train_sample_invasive_plants">Landare inbaditzaileak</string>
     <string name="train_sample_birds_australia">Australiako hegaztiak</string>
+    <string name="train_field_fruits">Frutak eta barazkiak</string>
+    <string name="train_field_land_cover">Lurzoruaren estaldura</string>
 </resources>

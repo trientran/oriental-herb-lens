@@ -519,4 +519,6 @@
     <string name="train_field_pets">حیوانات خانگی</string>
     <string name="train_sample_invasive_plants">گیاهان مهاجم</string>
     <string name="train_sample_birds_australia">پرندگان استرالیا</string>
+    <string name="train_field_fruits">میوه و سبزی</string>
+    <string name="train_field_land_cover">پوشش زمین</string>
 </resources>

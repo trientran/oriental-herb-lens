@@ -224,6 +224,28 @@ class UserModelStore(private val files: AppFiles, private val photoFiles: PhotoF
         files.write("$ROOT/$id/$SAMPLE/photos.txt", index.toString().encodeToByteArray())
     }
 
+    /** Keeps a few small photos of each class of a sample with model [id], to show on it. */
+    suspend fun saveSamplePreviews(id: String, photos: List<PackPhoto>) {
+        val index = StringBuilder()
+        photos.forEachIndexed { i, photo ->
+            val file = "$i.${photo.path.substringAfterLast('.', "jpg")}"
+            files.write("$ROOT/$id/$SAMPLE/$PREVIEW/$file", photo.bytes)
+            index.append(file).append(SEPARATOR).append(photo.className.replace(SEPARATOR, " ")).append('\n')
+        }
+        files.write("$ROOT/$id/$SAMPLE/$PREVIEW/photos.txt", index.toString().encodeToByteArray())
+    }
+
+    /** Where to show model [id]'s sample previews from, by class (none for a model not made from a sample). */
+    suspend fun samplePreviews(id: String): Map<String, List<String>> {
+        val opener = photoFiles ?: return emptyMap()
+        val index = files.read("$ROOT/$id/$SAMPLE/$PREVIEW/photos.txt")?.decodeToString() ?: return emptyMap()
+        return index.lines().mapNotNull { line ->
+            val p = line.split(SEPARATOR)
+            if (p.size < 2) return@mapNotNull null
+            runCatching { p[1] to opener.photo(files, "$ROOT/$id/$SAMPLE/$PREVIEW/${p[0]}").uri }.getOrNull()
+        }.groupBy({ it.first }, { it.second })
+    }
+
     /** Model [id]'s held-out sample photos (none for a model not made from a sample). */
     suspend fun samplePhotos(id: String): List<SamplePhoto> {
         val opener = photoFiles ?: return emptyList()
@@ -347,6 +369,7 @@ class UserModelStore(private val files: AppFiles, private val photoFiles: PhotoF
         private const val ROOT = "models"
         private const val SEPARATOR = "\t"
         private const val SAMPLE = "sample"
+        private const val PREVIEW = "preview"
 
         /** Sample photos waiting to be read into a new model. */
         private const val STAGING = "samples/staging"

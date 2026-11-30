@@ -529,4 +529,6 @@
     <string name="train_field_pets">Домашние животные</string>
     <string name="train_sample_invasive_plants">Инвазивные растения</string>
     <string name="train_sample_birds_australia">Птицы Австралии</string>
+    <string name="train_field_fruits">Фрукты и овощи</string>
+    <string name="train_field_land_cover">Земной покров</string>
 </resources>

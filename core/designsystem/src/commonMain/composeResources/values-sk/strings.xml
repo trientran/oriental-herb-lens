@@ -529,4 +529,6 @@
     <string name="train_field_pets">Domáce zvieratá</string>
     <string name="train_sample_invasive_plants">Invázne rastliny</string>
     <string name="train_sample_birds_australia">Vtáky Austrálie</string>
+    <string name="train_field_fruits">Ovocie a zelenina</string>
+    <string name="train_field_land_cover">Krajinná pokrývka</string>
 </resources>

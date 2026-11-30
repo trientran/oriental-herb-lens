@@ -11,9 +11,9 @@ class PackPhoto(val path: String, val className: String, val bytes: ByteArray, v
 /**
  * A downloaded sample dataset (`tools/make_sample_pack.py`): a zip of stored files with `pack.json`
  * (the class names), `CREDITS.csv` (every photo's photographer and licence), and the photos in
- * `train/<class>/` and `test/<class>/`.
+ * `train/<class>/`, `test/<class>/` and, small, `preview/<class>/`.
  */
-class SamplePack(val classes: List<String>, val train: List<PackPhoto>, val test: List<PackPhoto>) {
+class SamplePack(val classes: List<String>, val train: List<PackPhoto>, val test: List<PackPhoto>, val previews: List<PackPhoto> = emptyList()) {
 
     companion object {
         private val IMAGE_EXTENSIONS = setOf("jpg", "jpeg", "png", "webp")
@@ -27,7 +27,7 @@ class SamplePack(val classes: List<String>, val train: List<PackPhoto>, val test
                 val extension = parts.last().substringAfterLast('.', "").lowercase()
                 // A zip can name paths like "../x" or hidden files: only split/class/photo
                 if (parts.size != 3 || parts.any { it.isEmpty() || it.startsWith('.') || it == ".." } || extension !in IMAGE_EXTENSIONS) return@mapNotNull null
-                if (parts[0] != "train" && parts[0] != "test") return@mapNotNull null
+                if (parts[0] != "train" && parts[0] != "test" && parts[0] != "preview") return@mapNotNull null
                 PackPhoto(path, parts[1], data, credits[path])
             }
             val train = photos.filter { it.path.startsWith("train/") }
@@ -35,7 +35,9 @@ class SamplePack(val classes: List<String>, val train: List<PackPhoto>, val test
             require(classes.size >= 2) { "A sample needs photos of at least two classes" }
             // Test photos of a class the model won't know are left out
             val test = photos.filter { it.path.startsWith("test/") && it.className in classes }
-            return SamplePack(classes, train, test)
+            // A few small photos of each class to show on the new model (packs made before them have none)
+            val previews = photos.filter { it.path.startsWith("preview/") && it.className in classes }
+            return SamplePack(classes, train, test, previews)
         }
 
         /** CREDITS.csv: file, class, split, photographer, licence, source; fields may be quoted. */

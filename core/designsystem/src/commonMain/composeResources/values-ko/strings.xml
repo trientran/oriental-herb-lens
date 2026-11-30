@@ -514,4 +514,6 @@
     <string name="train_field_pets">반려동물</string>
     <string name="train_sample_invasive_plants">침입 식물</string>
     <string name="train_sample_birds_australia">오스트레일리아의 새</string>
+    <string name="train_field_fruits">과일과 채소</string>
+    <string name="train_field_land_cover">토지 피복</string>
 </resources>

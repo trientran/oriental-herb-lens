@@ -519,4 +519,6 @@
     <string name="train_field_pets">Banyama ya ndako</string>
     <string name="train_sample_invasive_plants">Milona oyo ebotanaka mingi</string>
     <string name="train_sample_birds_australia">Bandeke ya Australie</string>
+    <string name="train_field_fruits">Mbuma mpe ndunda</string>
+    <string name="train_field_land_cover">Oyo ezipi mabele</string>
 </resources>

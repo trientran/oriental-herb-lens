@@ -524,4 +524,6 @@
     <string name="train_field_pets">Animais de estimação</string>
     <string name="train_sample_invasive_plants">Plantas invasoras</string>
     <string name="train_sample_birds_australia">Aves da Austrália</string>
+    <string name="train_field_fruits">Frutas e legumes</string>
+    <string name="train_field_land_cover">Ocupação do solo</string>
 </resources>

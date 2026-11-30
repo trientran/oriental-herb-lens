@@ -519,4 +519,6 @@
     <string name="train_field_pets">Huisdieren</string>
     <string name="train_sample_invasive_plants">Invasieve planten</string>
     <string name="train_sample_birds_australia">Vogels in Australië</string>
+    <string name="train_field_fruits">Groente en fruit</string>
+    <string name="train_field_land_cover">Landbedekking</string>
 </resources>

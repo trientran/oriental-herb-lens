@@ -519,4 +519,6 @@
     <string name="train_field_pets">Animalia domestica</string>
     <string name="train_sample_invasive_plants">Plantae invasivae</string>
     <string name="train_sample_birds_australia">Aves Australiae</string>
+    <string name="train_field_fruits">Fructus et holera</string>
+    <string name="train_field_land_cover">Tegmen terrae</string>
 </resources>

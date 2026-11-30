@@ -519,4 +519,6 @@
     <string name="train_field_pets">Wanyama vipenzi</string>
     <string name="train_sample_invasive_plants">Mimea vamizi</string>
     <string name="train_sample_birds_australia">Ndege wa Australia</string>
+    <string name="train_field_fruits">Matunda na mboga</string>
+    <string name="train_field_land_cover">Uoto wa ardhi</string>
 </resources>

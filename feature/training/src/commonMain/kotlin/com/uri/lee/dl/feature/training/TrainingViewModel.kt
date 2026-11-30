@@ -427,8 +427,11 @@ class TrainingViewModel(
                 val origin = SampleOrigin(sample.id, sample.credit, sample.creditUrl)
                 val model = newModel(name, Quality.MOST_ACCURATE, pack.classes, origin)
                 store.saveSamplePhotos(model.id, pack.test)
+                store.saveSamplePreviews(model.id, pack.previews)
                 val photos = store.samplePhotos(model.id)
-                setState { copy(samplePhotos = photos) }
+                val previews = store.samplePreviews(model.id)
+                // Shown under each category, as photos the user adds are
+                setState { copy(samplePhotos = photos, thumbnails = previews) }
                 analytics.log(AnalyticsEvent.SampleAdded(sample.id))
                 embed(model, staged)
             } finally {
@@ -476,7 +479,12 @@ class TrainingViewModel(
         val model = store.load(id) ?: return
         val last = store.examples(id).maxOfOrNull { it.photo } ?: -1
         val photos = if (model.sample == null) emptyList() else if (currentState.model?.id == id && currentState.samplePhotos.isNotEmpty()) currentState.samplePhotos else store.samplePhotos(id)
-        setState { copy(model = model, lastPhoto = last, thumbnails = if (this.model?.id == id) thumbnails else emptyMap(), samplePhotos = photos) }
+        val thumbnails = when {
+            currentState.model?.id == id -> currentState.thumbnails
+            model.sample != null -> store.samplePreviews(id)
+            else -> emptyMap()
+        }
+        setState { copy(model = model, lastPhoto = last, thumbnails = thumbnails, samplePhotos = photos) }
     }
 
     private fun create(name: String, quality: Quality, dataset: Dataset?) {

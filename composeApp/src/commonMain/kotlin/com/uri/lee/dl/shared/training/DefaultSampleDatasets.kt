@@ -88,6 +88,7 @@ class DefaultSampleDatasets(
         val creditUrl: String? = null,
         val url: String = "",
         val sha256: String = "",
+        val previewUrl: String? = null,
     )
 
     @Serializable
@@ -117,12 +118,12 @@ class DefaultSampleDatasets(
                 classes = 10,
                 photos = 200,
                 testPhotos = 40,
-                sizeBytes = 33_171_679,
+                sizeBytes = 33_803_511,
                 licence = "CC BY 4.0",
                 credit = "Photos: Tran, T. P., Ud Din, F., Brankovic, L., Sanin, C. & Hester, S. M. (2026). Invasive Plants of Vietnam and Australia: Smartphone Images. Zenodo.",
                 creditUrl = "https://doi.org/10.5281/zenodo.23473624",
-                url = "$R2/samples/invasive-plants-046e9bb2.zip",
-                sha256 = "046e9bb26ee9e86c1c630087bde2cf08247e97309a48bb03995a9b87177237d8",
+                url = "$R2/samples/invasive-plants-7155e15f.zip",
+                sha256 = "7155e15fcd99c7ed8b679ab29709892967bb485eabbf70447563f2a77820d1e4",
             ),
             SampleDataset(
                 id = "birds-australia",
@@ -131,12 +132,12 @@ class DefaultSampleDatasets(
                 classes = 10,
                 photos = 200,
                 testPhotos = 40,
-                sizeBytes = 33_462_854,
+                sizeBytes = 33_924_295,
                 licence = "CC BY 4.0 and CC0",
                 credit = "Photos: iNaturalist observers, through GBIF; each photographer is named in the pack's CREDITS.csv.",
                 creditUrl = null,
-                url = "$R2/samples/birds-australia-085b1583.zip",
-                sha256 = "085b1583f044e95ed2bc67810d96c303fe3f8222c0d06fb8ccd692e03f054b59",
+                url = "$R2/samples/birds-australia-854916ab.zip",
+                sha256 = "854916ab2a3eddce83f226c1f803d07611bd33d4a29a9fa905b6c29e8c0f33e2",
             ),
         )
 
@@ -149,6 +150,18 @@ class DefaultSampleDatasets(
             DatasetLink("Viet Medi Species 2026", "medicinal_plants", "https://www.kaggle.com/datasets/trientran/viet-medi-species-2026"),
             DatasetLink("Beans", "plant_diseases", "https://huggingface.co/datasets/AI-Lab-Makerere/beans", "MIT", classes = 3, photos = 1_295),
             DatasetLink("Oxford-IIIT Pet", "pets", "https://huggingface.co/datasets/timm/oxford-iiit-pet", "CC BY-SA 4.0", classes = 37, photos = 7_349),
+            DatasetLink(
+                "DeepWeeds: A Multiclass Weed Species Image Dataset", "plants",
+                "https://github.com/AlexOlsen/DeepWeeds", "CC BY 4.0", classes = 9, photos = 17_509,
+            ),
+            DatasetLink("PlantDoc", "plant_diseases", "https://github.com/pratikkayal/PlantDoc-Dataset", "CC BY 4.0", photos = 2_598),
+            DatasetLink(
+                "Identification of Plant Leaf Diseases (PlantVillage, augmented)", "plant_diseases",
+                "https://data.mendeley.com/datasets/tywbtsjrjv/1", "CC0 1.0", classes = 39, photos = 61_486,
+            ),
+            DatasetLink("Plant Seedlings Dataset", "plants", "https://vision.eng.au.dk/plant-seedlings-dataset/", "CC BY-SA", classes = 12),
+            DatasetLink("Fruits-360", "fruits", "https://github.com/fruits-360/fruits-360-100x100", "CC BY-SA 4.0", classes = 278, photos = 200_201),
+            DatasetLink("EuroSAT", "land_cover", "https://github.com/phelber/EuroSAT", "MIT", classes = 10, photos = 27_000),
         )
 
         /** The catalog in a `sample_datasets` value; built-in parts for what it leaves out, or all built in if it isn't valid. */
@@ -180,6 +193,7 @@ class DefaultSampleDatasets(
             return SampleDataset(
                 id, name.trim(), field.trim(), classes, photos, testPhotos, size, licence.trim(), credit.trim(),
                 creditUrl?.trim()?.takeIf { it.startsWith("https://") || it.startsWith("http://") }, url.trim(), sha256.lowercase(),
+                previewUrl?.trim()?.takeIf { it.startsWith("https://") },
             )
         }
 
