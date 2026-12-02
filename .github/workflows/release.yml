@@ -139,7 +139,9 @@ jobs:
         env:
           ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+        # pipefail: without it the step takes tail's exit code and a failed archive looks green
         run: |
+          set -o pipefail
           pod install
           # Automatic signing in the cloud: the API key lets Xcode create the distribution
           # certificate and profile, so no certificates are kept in secrets
@@ -155,6 +157,7 @@ jobs:
           ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
         run: |
+          set -o pipefail
           xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/HerbLens.xcarchive" \
             -exportOptionsPlist iosApp/ExportOptions.plist -exportPath "$RUNNER_TEMP/export" \
             -allowProvisioningUpdates \

@@ -147,10 +147,11 @@ jobs:
       - name: Build the iOS app
         working-directory: iosApp
         run: |
+          set -o pipefail  # the default shell (bash -e) doesn't fail on a failed xcodebuild before tail
           pod install
           xcodebuild -workspace iosApp.xcworkspace -scheme iosApp -configuration Debug \
             -destination 'generic/platform=iOS' -derivedDataPath build/DerivedData \
-            CODE_SIGNING_ALLOWED=NO build | tail -n 40  # the default shell fails the step if xcodebuild does
+            CODE_SIGNING_ALLOWED=NO build | tail -n 40
 
   photo-upload-worker:
     runs-on: ubuntu-latest
