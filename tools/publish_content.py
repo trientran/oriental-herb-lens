@@ -3,6 +3,12 @@
 
     tools/publish_content.py catalog path/to/species_list.csv
     tools/publish_content.py model path/to/herb_model.tflite --catalog path/to/species_list.csv
+    tools/publish_content.py sample build/samples/invasive-plants.zip
+
+A sample is a Train tab sample dataset made by tools/make_sample_pack.py; its <id>.json must sit next to
+the zip. It is uploaded as samples/<id>-<first 8 of its SHA-256>.zip, the name the app's built-in list
+(DefaultSampleDatasets.BUILT_IN) expects, and the script prints its entry for the Remote Config key
+sample_datasets, which is needed only to add or change samples without a release.
 
 Each run:
   1. validates the file the way the app will (catalog columns; every model label in the catalog)
@@ -24,6 +30,7 @@ import csv
 import datetime
 import hashlib
 import io
+import json
 import os
 import shutil
 import subprocess
@@ -98,6 +105,32 @@ def prepare_model(path, catalog_path):
     return data, "models/herb_model", ".tflite", "application/octet-stream"
 
 
+def prepare_sample(path):
+    data = open(path, "rb").read()
+    entry_path = os.path.splitext(path)[0] + ".json"
+    if not os.path.exists(entry_path):
+        fail("no %s next to the pack (tools/make_sample_pack.py writes it)" % os.path.basename(entry_path))
+    entry = json.load(open(entry_path))
+    try:
+        with zipfile.ZipFile(io.BytesIO(data)) as pack:
+            infos = pack.infolist()
+            manifest = json.loads(pack.read("pack.json"))
+            pack.read("CREDITS.csv")
+    except (zipfile.BadZipFile, KeyError, ValueError) as e:
+        fail("not a sample pack (%s)" % e)
+    compressed = [i.filename for i in infos if i.compress_type != zipfile.ZIP_STORED]
+    if compressed:
+        fail("the app reads stored files only; compressed: %s" % compressed[:3])
+    classes = sorted({i.filename.split("/")[1] for i in infos if i.filename.startswith("train/") and i.filename.count("/") == 2})
+    if len(classes) < 2 or classes != sorted(manifest.get("classes", [])):
+        fail("pack.json's classes don't match the train/ folders")
+    digest = sha256_hex(data)
+    if entry.get("sha256") != digest or entry.get("size") != len(data):
+        fail("%s doesn't match the pack (rebuild both with make_sample_pack.py)" % os.path.basename(entry_path))
+    print("sample %s: %d classes, %.1f MB" % (entry["id"], len(classes), len(data) / 1e6))
+    return data, "samples/%s" % entry["id"], ".zip", "application/zip", entry
+
+
 def wrangler_command():
     if shutil.which("wrangler"):
         return ["wrangler"]
@@ -135,7 +168,7 @@ def verify_public(url, expected_sha256):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("kind", choices=["catalog", "model"])
+    parser.add_argument("kind", choices=["catalog", "model", "sample"])
     parser.add_argument("file")
     parser.add_argument("--catalog", help="catalog CSV the model will be used with (model only)")
     parser.add_argument("--bucket", default=os.environ.get("HERB_CONTENT_BUCKET"), help="R2 bucket name")
@@ -144,13 +177,20 @@ def main():
     parser.add_argument("--dry-run", action="store_true", help="validate and print what would happen")
     args = parser.parse_args()
 
+    entry = None
     if args.kind == "catalog":
         data, prefix, suffix, content_type = prepare_catalog(args.file)
-    else:
+    elif args.kind == "model":
         data, prefix, suffix, content_type = prepare_model(args.file, args.catalog)
+    else:
+        data, prefix, suffix, content_type, entry = prepare_sample(args.file)
 
     digest = sha256_hex(data)
-    key = "%s-%s-%s%s" % (prefix, datetime.date.today().strftime("%Y%m%d"), digest[:8], suffix)
+    if entry is not None:
+        # No date: the app's built-in list names the file by its checksum alone
+        key = "%s-%s%s" % (prefix, digest[:8], suffix)
+    else:
+        key = "%s-%s-%s%s" % (prefix, datetime.date.today().strftime("%Y%m%d"), digest[:8], suffix)
     remote_config_prefix = "herb_catalog" if args.kind == "catalog" else "herb_model"
 
     if args.dry_run:
@@ -162,6 +202,13 @@ def main():
     url = "%s/%s" % (args.base_url.rstrip("/"), key)
     upload(args.bucket, key, data, content_type)
     verify_public(url, digest)
+    if entry is not None:
+        entry["url"] = url
+        print("\nUploaded and verified: %s" % url)
+        print("The app's built-in list already offers it. To change the list without a release, set the")
+        print("Remote Config string sample_datasets to {\"samples\": [...]} with this entry among them:")
+        print(json.dumps(entry, indent=2, ensure_ascii=False))
+        return
     print("\nUploaded and verified. Now set in Firebase Remote Config, then publish the changes:")
     print("  %s_url    = %s" % (remote_config_prefix, url))
     print("  %s_sha256 = %s" % (remote_config_prefix, digest))

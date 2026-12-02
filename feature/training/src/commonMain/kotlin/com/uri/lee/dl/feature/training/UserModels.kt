@@ -8,7 +8,9 @@ import com.uri.lee.dl.core.training.HeadTrainer
 import com.uri.lee.dl.core.training.ModelPack
 import com.uri.lee.dl.core.training.SldaClassifier
 import com.uri.lee.dl.core.training.TrainingOptions
+import com.uri.lee.dl.domain.media.LocalImage
 import com.uri.lee.dl.domain.training.AppFiles
+import com.uri.lee.dl.domain.training.PhotoFiles
 import kotlin.random.Random
 
 /**
@@ -103,6 +105,12 @@ data class ModelReport(
     val trainMillis: Long = 0,
 )
 
+/** The sample dataset a model was made from: its id, and whom the photos are by (kept with the model, to credit them). */
+data class SampleOrigin(val id: String, val credit: String, val creditUrl: String? = null)
+
+/** A photo held out of a sample dataset, kept with the model made from it so "Try it" has photos to test. */
+class SamplePhoto(val image: LocalImage, val className: String, val credit: PhotoCredit?)
+
 /** A model on the device: one the user trains here, or an imported .tflite. */
 data class UserModel(
     val id: String,
@@ -122,6 +130,8 @@ data class UserModel(
     /** Time spent reading (decoding and embedding) photos on this device, and how many, since timing began. */
     val readMillis: Long = 0,
     val readPhotos: Int = 0,
+    /** Made from a sample dataset ("Try a sample"); null otherwise. */
+    val sample: SampleOrigin? = null,
 ) {
     val backbone: String get() = settings.quality.backbone
     val isTrained: Boolean get() = imported || trainedClasses.isNotEmpty()
@@ -134,9 +144,11 @@ data class UserModel(
 /**
  * Models in the app's files, one folder each under models/: settings (meta.txt), species
  * (classes.txt), every photo's embedding (embeddings.bin), the trained layers (head.json), the
- * standalone classifier (model.tflite) and the last report (report.txt).
+ * standalone classifier (model.tflite), the last report (report.txt) and, for a model made from a
+ * sample dataset, its held-out photos (sample/). [photoFiles] opens those photos; without it (tests)
+ * none are listed.
  */
-class UserModelStore(private val files: AppFiles) {
+class UserModelStore(private val files: AppFiles, private val photoFiles: PhotoFiles? = null) {
 
     suspend fun list(): List<UserModel> = files.list(ROOT).mapNotNull { load(it) }.sortedBy { it.name.lowercase() }
 
@@ -158,6 +170,9 @@ class UserModelStore(private val files: AppFiles) {
             sharedId = meta["sharedId"]?.takeIf { it.isNotEmpty() },
             readMillis = meta["readMillis"]?.toLongOrNull() ?: 0,
             readPhotos = meta["readPhotos"]?.toIntOrNull() ?: 0,
+            sample = meta["sample"]?.takeIf { it.isNotEmpty() }?.let {
+                SampleOrigin(it, meta["sampleCredit"].orEmpty(), meta["sampleCreditUrl"]?.takeIf { url -> url.isNotEmpty() })
+            },
         )
     }
 
@@ -198,6 +213,67 @@ class UserModelStore(private val files: AppFiles) {
 
     suspend fun tflite(id: String): ByteArray? = files.read("$ROOT/$id/model.tflite")
 
+    /** Keeps a sample's held-out photos with model [id], with their classes and credits. */
+    suspend fun saveSamplePhotos(id: String, photos: List<PackPhoto>) {
+        val index = StringBuilder()
+        photos.forEachIndexed { i, photo ->
+            val file = "$i.${photo.path.substringAfterLast('.', "jpg")}"
+            files.write("$ROOT/$id/$SAMPLE/$file", photo.bytes)
+            index.append(listOf(file, photo.className, photo.credit?.photographer.orEmpty(), photo.credit?.licence.orEmpty()).joinToString(SEPARATOR) { it.replace(SEPARATOR, " ").replace('\n', ' ') }).append('\n')
+        }
+        files.write("$ROOT/$id/$SAMPLE/photos.txt", index.toString().encodeToByteArray())
+    }
+
+    /** Keeps a few small photos of each class of a sample with model [id], to show on it. */
+    suspend fun saveSamplePreviews(id: String, photos: List<PackPhoto>) {
+        val index = StringBuilder()
+        photos.forEachIndexed { i, photo ->
+            val file = "$i.${photo.path.substringAfterLast('.', "jpg")}"
+            files.write("$ROOT/$id/$SAMPLE/$PREVIEW/$file", photo.bytes)
+            index.append(file).append(SEPARATOR).append(photo.className.replace(SEPARATOR, " ")).append('\n')
+        }
+        files.write("$ROOT/$id/$SAMPLE/$PREVIEW/photos.txt", index.toString().encodeToByteArray())
+    }
+
+    /** Where to show model [id]'s sample previews from, by class (none for a model not made from a sample). */
+    suspend fun samplePreviews(id: String): Map<String, List<String>> {
+        val opener = photoFiles ?: return emptyMap()
+        val index = files.read("$ROOT/$id/$SAMPLE/$PREVIEW/photos.txt")?.decodeToString() ?: return emptyMap()
+        return index.lines().mapNotNull { line ->
+            val p = line.split(SEPARATOR)
+            if (p.size < 2) return@mapNotNull null
+            runCatching { p[1] to opener.photo(files, "$ROOT/$id/$SAMPLE/$PREVIEW/${p[0]}").uri }.getOrNull()
+        }.groupBy({ it.first }, { it.second })
+    }
+
+    /** Model [id]'s held-out sample photos (none for a model not made from a sample). */
+    suspend fun samplePhotos(id: String): List<SamplePhoto> {
+        val opener = photoFiles ?: return emptyList()
+        val index = files.read("$ROOT/$id/$SAMPLE/photos.txt")?.decodeToString() ?: return emptyList()
+        return index.lines().filter { it.isNotEmpty() }.mapNotNull { line ->
+            val p = line.split(SEPARATOR)
+            if (p.size < 2) return@mapNotNull null
+            val credit = PhotoCredit(p.getOrElse(2) { "" }, p.getOrElse(3) { "" }).takeIf { it.photographer.isNotEmpty() || it.licence.isNotEmpty() }
+            runCatching { SamplePhoto(opener.photo(files, "$ROOT/$id/$SAMPLE/${p[0]}"), p[1], credit) }.getOrNull()
+        }
+    }
+
+    /**
+     * Saves a sample's photos aside to be read like picked ones (the reader opens files, not bytes);
+     * [clearStaged] removes them once read. Needs [photoFiles].
+     */
+    suspend fun stagePhotos(photos: List<PackPhoto>): List<Pair<String, LocalImage>> {
+        val opener = requireNotNull(photoFiles) { "No PhotoFiles" }
+        files.delete(STAGING)
+        return photos.mapIndexed { i, photo ->
+            val file = "$STAGING/$i.${photo.path.substringAfterLast('.', "jpg")}"
+            files.write(file, photo.bytes)
+            photo.className to opener.photo(files, file)
+        }
+    }
+
+    suspend fun clearStaged() = files.delete(STAGING)
+
     /** Where the embedder loader can open the model's .tflite. */
     suspend fun tfliteLocation(id: String): String = files.location("$ROOT/$id/model.tflite")
 
@@ -212,6 +288,11 @@ class UserModelStore(private val files: AppFiles) {
         appendLine("trainedClasses=${model.trainedClasses.joinToString(SEPARATOR)}")
         appendLine("readMillis=${model.readMillis}")
         appendLine("readPhotos=${model.readPhotos}")
+        model.sample?.let {
+            appendLine("sample=${it.id}")
+            appendLine("sampleCredit=${it.credit.replace('\n', ' ')}")
+            appendLine("sampleCreditUrl=${it.creditUrl.orEmpty()}")
+        }
         val s = model.settings
         val e = s.expert
         appendLine("quality=${s.quality.name}")
@@ -287,6 +368,11 @@ class UserModelStore(private val files: AppFiles) {
     companion object {
         private const val ROOT = "models"
         private const val SEPARATOR = "\t"
+        private const val SAMPLE = "sample"
+        private const val PREVIEW = "preview"
+
+        /** Sample photos waiting to be read into a new model. */
+        private const val STAGING = "samples/staging"
 
         /** Little-endian: "HLU1", count, dimensions, then per example its class, photo, original flag and values. */
         fun encodeExamples(examples: List<StoredExample>): ByteArray {

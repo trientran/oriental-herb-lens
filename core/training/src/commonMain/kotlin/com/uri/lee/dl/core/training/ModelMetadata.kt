@@ -126,6 +126,31 @@ internal object StoredZip {
         return null
     }
 
+    /** Every file of the zip at the end of [bytes] (folders left out); an error if there's no zip or a file is compressed. */
+    fun entries(bytes: ByteArray): List<Pair<String, ByteArray>> {
+        val r = FlatBufferReader(bytes)
+        require(bytes.size >= 22) { "Not a zip" }
+        val end = (bytes.size - 22 downTo maxOf(0, bytes.size - 65_557)).firstOrNull { r.int(it) == 0x06054b50 }
+            ?: throw IllegalArgumentException("Not a zip")
+        var entry = r.int(end + 16)
+        val files = mutableListOf<Pair<String, ByteArray>>()
+        repeat(r.short(end + 10)) {
+            require(r.int(entry) == 0x02014b50) { "Damaged zip" }
+            val nameLength = r.short(entry + 28)
+            val name = bytes.decodeToString(entry + 46, entry + 46 + nameLength)
+            if (!name.endsWith('/')) {
+                require(r.short(entry + 10) == 0) { "$name is compressed: the archive must store its files (zip -0)" }
+                val size = r.int(entry + 20)
+                val local = r.int(entry + 42)
+                val start = local + 30 + r.short(local + 26) + r.short(local + 28)
+                require(size >= 0 && start + size <= bytes.size) { "Damaged zip" }
+                files += name to bytes.copyOfRange(start, start + size)
+            }
+            entry += 46 + nameLength + r.short(entry + 30) + r.short(entry + 32)
+        }
+        return files
+    }
+
     private val table = IntArray(256) { n ->
         var c = n
         repeat(8) { c = if (c and 1 != 0) (c ushr 1) xor 0xEDB88320.toInt() else c ushr 1 }

@@ -9,6 +9,7 @@ import com.uri.lee.dl.domain.training.Dataset
 import com.uri.lee.dl.domain.training.scoped
 import com.uri.lee.dl.feature.training.PickedFile
 import com.uri.lee.dl.shared.training.LocalBackbones
+import com.uri.lee.dl.shared.training.LocalSamples
 import org.koin.mp.KoinPlatform
 import com.uri.lee.dl.shared.research.ResearchPlatform
 import kotlinx.cinterop.ExperimentalForeignApi
@@ -251,6 +252,17 @@ private class IosResourceMonitor : ResourceMonitor {
         val usage = alloc<rusage>()
         if (getrusage(RUSAGE_SELF, usage.ptr) != 0) return@memScoped null
         usage.ru_utime.tv_sec * 1000 + usage.ru_utime.tv_usec / 1000 + usage.ru_stime.tv_sec * 1000 + usage.ru_stime.tv_usec / 1000
+    }
+}
+
+/** Sample packs copied into Documents/samples with devicectl or Finder (developers; see docs/user-trained-models.md). */
+@OptIn(ExperimentalForeignApi::class)
+internal class IosLocalSamples : LocalSamples {
+    override suspend fun read(name: String): ByteArray? = withContext(Dispatchers.IO) {
+        if ('/' in name) return@withContext null
+        val documents = NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, true).first() as String
+        val data = NSData.dataWithContentsOfFile("$documents/samples/$name") ?: return@withContext null
+        ByteArray(data.length.toInt()).apply { if (isNotEmpty()) usePinned { memcpy(it.addressOf(0), data.bytes, data.length) } }
     }
 }
 

@@ -3,6 +3,7 @@ package com.uri.lee.dl.di
 import com.uri.lee.dl.AndroidAppFiles
 import com.uri.lee.dl.AndroidLanguageSwitch
 import com.uri.lee.dl.AndroidLocalBackbones
+import com.uri.lee.dl.AndroidLocalSamples
 import com.uri.lee.dl.AndroidUploadNotifier
 import com.uri.lee.dl.BuildConfig
 import com.uri.lee.dl.core.common.AppInfo
@@ -13,6 +14,7 @@ import com.uri.lee.dl.domain.notification.UploadNotifier
 import com.uri.lee.dl.domain.training.AppFiles
 import com.uri.lee.dl.shared.sharedModules
 import com.uri.lee.dl.shared.training.LocalBackbones
+import com.uri.lee.dl.shared.training.LocalSamples
 import java.io.File
 import org.koin.android.ext.koin.androidContext
 import org.koin.androidx.workmanager.dsl.workerOf
@@ -39,6 +41,7 @@ val androidModule = module {
     single<AppFiles> { AndroidAppFiles(File(androidContext().filesDir, "app")) }
     single<LanguageSwitchStore> { AndroidLanguageSwitch(androidContext()) }
     if (BuildConfig.DEBUG) single<LocalBackbones> { AndroidLocalBackbones(androidContext()) }
+    if (BuildConfig.DEBUG) single<LocalSamples> { AndroidLocalSamples(androidContext()) }
 }
 
 val appModules = sharedModules(appInfo) + androidModule

@@ -141,6 +141,18 @@ A value that isn't valid (any address without `@` and a domain, or a link that i
 ignored and the built-in value is used; the app logs a warning. Opening the dataset is counted as the
 `open_dataset` event, and Kaggle counts the downloads.
 
+## Sample datasets
+
+The Train tab's **Try a sample** list is built into the app (`DefaultSampleDatasets`), each pack
+on R2 under `samples/` with its SHA-256 (see [user-trained-models.md](user-trained-models.md)).
+The Remote Config string `sample_datasets` replaces it without a release: a JSON object with
+`samples` (entries as `tools/publish_content.py sample` prints them) and `links` (`name`, `field`,
+`url`, and optionally `licence`, `classes`, `photos`). Leave either out to keep the built-in one;
+`{"samples": []}` hides the samples. Entries without an id, a web link or a 64-character checksum
+are ignored, and a value that isn't valid JSON leaves the built-in list. A pack whose download
+doesn't match its checksum is refused. Downloads are counted as `add_sample_dataset` (`id`), link
+openings as `open_dataset_link` (`url`).
+
 ## Research survey
 
 The app invites people to the research survey (Qualtrics) with the recruitment letter approved by
