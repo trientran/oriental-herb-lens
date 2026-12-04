@@ -24,12 +24,19 @@ plugins.withType<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnPlugin> {
         resolution("diff", "8.0.3")
         resolution("undici", "6.29.1")
         resolution("@grpc/grpc-js", "1.13.6")
-        resolution("ws", "8.21.3")
+        resolution("ws", "8.23.1")
         // webpack-dev-server: launch-editor, follow-redirects, fast-uri, qs. body-parser (Karma and
         // Express 5) is updated in the lock file instead, as each needs a different major.
         resolution("launch-editor", "2.14.2")
         resolution("follow-redirects", "1.16.2")
         resolution("fast-uri", "3.1.9")
         resolution("qs", "6.16.1")
+        // December 2026 advisories. webpack-dev-server: http-proxy-middleware, websocket-driver (via
+        // sockjs). Karma: engine.io. Webpack: terser. cross-spawn for the test and build tooling.
+        resolution("http-proxy-middleware", "4.2.2")
+        resolution("websocket-driver", "0.8.3")
+        resolution("engine.io", "6.6.13")
+        resolution("terser", "5.51.4")
+        resolution("cross-spawn", "7.1.2")
     }
 }
