@@ -90,7 +90,8 @@ jobs:
     concurrency:
       group: release-ios
       cancel-in-progress: false
-    runs-on: macos-latest
+    # Xcode 27 (iOS 27 SDK): App Store uploads need it from April 2027 (ITMS-90725)
+    runs-on: xcode-27
     # An optimised Kotlin/Native release link alone takes most of an hour on a hosted runner
     timeout-minutes: 150
     steps:
@@ -143,8 +144,9 @@ jobs:
         run: |
           set -o pipefail
           pod install
-          # Automatic signing in the cloud: the API key lets Xcode create the distribution
-          # certificate and profile, so no certificates are kept in secrets
+          # Automatic signing in the cloud: the API key lets Xcode create the certificates and
+          # profiles, so none are kept in secrets. The development certificate it makes for the
+          # archive is revoked after the upload (below)
           xcodebuild archive -workspace iosApp.xcworkspace -scheme iosApp -configuration Release \
             -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/HerbLens.xcarchive" \
             -allowProvisioningUpdates \
@@ -163,6 +165,16 @@ jobs:
             -allowProvisioningUpdates \
             -authenticationKeyPath "$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8" \
             -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" | tail -n 40
+
+      # Cloud signing creates a new development certificate on every run (the runner's keychain
+      # starts empty) and Apple caps how many an account may have
+      - name: Revoke this run's development certificate
+        if: always()
+        continue-on-error: true
+        env:
+          ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+        run: ASC_KEY_PATH="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8" python3 tools/revoke_ci_certificates.py
 
       - name: Remove the key
         if: always()
