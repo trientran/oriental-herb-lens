@@ -60,7 +60,7 @@ jobs:
 
   # Every shared module must keep compiling for iOS; the pure ones also run their tests there.
   ios:
-    runs-on: macos-latest
+    runs-on: xcode-27  # the same Xcode as the release
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
@@ -107,7 +107,7 @@ jobs:
   # runnable build needs. Its own job, beside the iOS tests: compiling the pods (Firestore's C++
   # among them) takes about 20 minutes.
   ios-app:
-    runs-on: macos-latest
+    runs-on: xcode-27  # the same Xcode as the release
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
