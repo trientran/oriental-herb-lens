@@ -1,7 +1,8 @@
 # Updates the App Store listing in every language at once (description, keywords, subtitle, What's
 # New, promotional text) from the text files in the repository: tools/publish_app_store_listing.py.
 # Run it from the Actions tab (App Store listing > Run workflow). Leave "apply" off first: the log
-# then shows what would change, and nothing is written. It never submits for review.
+# then shows what would change, and nothing is written. Tick "submit" (with "apply") to submit the
+# version for review afterwards.
 name: App Store listing
 
 on:
@@ -15,6 +16,10 @@ on:
         required: false
       apply:
         description: Write the changes (off = dry run)
+        type: boolean
+        default: false
+      submit:
+        description: Then submit the version for review (needs apply)
         type: boolean
         default: false
 
@@ -37,6 +42,7 @@ jobs:
           VERSION: ${{ inputs.version }}
           BUILD: ${{ inputs.build }}
           APPLY: ${{ inputs.apply }}
+          SUBMIT: ${{ inputs.submit }}
         run: |
           export ASC_KEY_PATH="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"
           echo "$ASC_KEY_P8" > "$ASC_KEY_PATH"
@@ -44,4 +50,5 @@ jobs:
           args=(--version "$VERSION")
           if [ -n "$BUILD" ]; then args+=(--build "$BUILD"); fi
           if [ "$APPLY" = "true" ]; then args+=(--apply); fi
+          if [ "$SUBMIT" = "true" ]; then args+=(--submit); fi
           python3 tools/publish_app_store_listing.py "${args[@]}"
