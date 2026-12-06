@@ -1,0 +1,160 @@
+App Store subtitle (30 characters max) and keywords (100 characters max, commas, no spaces), Med Herb Lens
+One block per App Store language; a line naming several languages serves each. English and Vietnamese
+come from listing.md; the others are machine translated and not checked by native speakers.
+tools/publish_app_store_listing.py reads this file.
+
+=== Arabic ===
+subtitle: أعشاب طبية وذكاء اصطناعي
+keywords: أعشاب,نباتات طبية,تعرف على النباتات,فيتنام,علم النبات,GBIF,أنواع,ذكاء اصطناعي,طب الأعشاب
+
+=== Bangla ===
+subtitle: ঔষধি গাছ শনাক্তকরণ ও এআই
+keywords: ঔষধি গাছ,ভেষজ,গাছ শনাক্ত,ভিয়েতনাম,উদ্ভিদবিদ্যা,GBIF,প্রজাতি,এআই,AI
+
+=== Catalan ===
+subtitle: Herbes medicinals i IA
+keywords: herbes,plantes medicinals,identificar plantes,Vietnam,botànica,GBIF,espècies,flora,IA,ML
+
+=== Chinese (Simplified) ===
+subtitle: 药用植物识别与本地AI
+keywords: 草药,药用植物,植物识别,中药,越南,植物学,GBIF,物种,AI,机器学习
+
+=== Chinese (Traditional) ===
+subtitle: 藥用植物辨識與本機AI
+keywords: 草藥,藥用植物,植物辨識,中藥,越南,植物學,GBIF,物種,AI,機器學習
+
+=== Croatian ===
+subtitle: Ljekovito bilje uz AI
+keywords: ljekovito bilje,biljke,prepoznavanje biljaka,Vijetnam,botanika,GBIF,vrste,flora,AI,ML
+
+=== Czech ===
+subtitle: Léčivé byliny a AI v zařízení
+keywords: byliny,léčivé rostliny,určování rostlin,Vietnam,botanika,GBIF,druhy,flóra,AI,ML
+
+=== Danish ===
+subtitle: Lægeurter og AI på enheden
+keywords: urter,lægeplanter,plantegenkendelse,Vietnam,botanik,GBIF,arter,flora,AI,ML
+
+=== Dutch ===
+subtitle: Geneeskrachtige kruiden en AI
+keywords: kruiden,geneeskrachtige planten,plantherkenning,Vietnam,botanie,GBIF,soorten,flora,AI,ML
+
+=== English (Australia, Canada, U.K., U.S.) ===
+subtitle: Herb ID and on-device AI
+keywords: herb,medicinal plant,plant identifier,Vietnam,botany,GBIF,species,flora,AI,thảo dược,ML,classifier
+
+=== Finnish ===
+subtitle: Lääkekasvit ja AI laitteessa
+keywords: yrtit,lääkekasvit,kasvien tunnistus,Vietnam,kasvitiede,GBIF,lajit,kasvisto,tekoäly,AI
+
+=== French, French (Canada) ===
+subtitle: Plantes médicinales et IA
+keywords: herbes,plantes médicinales,identifier plantes,Vietnam,botanique,GBIF,espèces,flore,IA,ML
+
+=== German ===
+subtitle: Heilpflanzen erkennen mit KI
+keywords: Kräuter,Heilpflanzen,Pflanzenbestimmung,Vietnam,Botanik,GBIF,Arten,Flora,KI,ML
+
+=== Greek ===
+subtitle: Βότανα και AI στη συσκευή
+keywords: βότανα,φαρμακευτικά φυτά,αναγνώριση φυτών,Βιετνάμ,βοτανική,GBIF,είδη,χλωρίδα,AI
+
+=== Hebrew ===
+subtitle: צמחי מרפא ובינה מלאכותית
+keywords: צמחי מרפא,עשבי תיבול,זיהוי צמחים,וייטנאם,בוטניקה,GBIF,מינים,צמחייה,בינה מלאכותית
+
+=== Hindi ===
+subtitle: औषधीय पौधे और ऑन-डिवाइस AI
+keywords: जड़ी बूटी,औषधीय पौधे,पौधे की पहचान,वियतनाम,वनस्पति विज्ञान,GBIF,प्रजाति,आयुर्वेद,AI
+
+=== Hungarian ===
+subtitle: Gyógynövények és AI
+keywords: gyógynövény,növényhatározó,növényfelismerés,Vietnám,botanika,GBIF,fajok,flóra,MI,AI
+
+=== Indonesian ===
+subtitle: Tanaman obat & AI di perangkat
+keywords: herbal,tanaman obat,identifikasi tanaman,Vietnam,botani,GBIF,spesies,flora,AI,jamu
+
+=== Italian ===
+subtitle: Erbe medicinali e IA
+keywords: erbe,piante medicinali,riconoscere piante,Vietnam,botanica,GBIF,specie,flora,IA,ML
+
+=== Japanese ===
+subtitle: 薬草の識別と端末内AI
+keywords: 薬草,ハーブ,薬用植物,植物識別,ベトナム,植物学,GBIF,種,AI,機械学習
+
+=== Korean ===
+subtitle: 약초 식별과 온디바이스 AI
+keywords: 약초,허브,약용식물,식물 식별,베트남,식물학,GBIF,종,AI,머신러닝
+
+=== Malay ===
+subtitle: Herba ubatan dan AI
+keywords: herba,tumbuhan ubatan,kenal pasti tumbuhan,Vietnam,botani,GBIF,spesies,flora,AI
+
+=== Malayalam ===
+subtitle: ഔഷധസസ്യങ്ങളും AI-യും
+keywords: ഔഷധസസ്യം,ആയുർവേദം,സസ്യം തിരിച്ചറിയൽ,വിയറ്റ്നാം,സസ്യശാസ്ത്രം,GBIF,AI
+
+=== Marathi ===
+subtitle: औषधी वनस्पती आणि AI
+keywords: औषधी वनस्पती,जडीबुटी,वनस्पती ओळख,व्हिएतनाम,वनस्पतीशास्त्र,GBIF,प्रजाती,आयुर्वेद,AI
+
+=== Norwegian ===
+subtitle: Medisinplanter og AI
+keywords: urter,medisinplanter,plantegjenkjenning,Vietnam,botanikk,GBIF,arter,flora,KI,AI
+
+=== Polish ===
+subtitle: Zioła lecznicze i AI
+keywords: zioła,rośliny lecznicze,rozpoznawanie roślin,Wietnam,botanika,GBIF,gatunki,flora,AI
+
+=== Portuguese (Brazil) ===
+subtitle: Plantas medicinais e IA
+keywords: ervas,plantas medicinais,identificar plantas,Vietnã,botânica,GBIF,espécies,flora,IA,ML
+
+=== Portuguese (Portugal) ===
+subtitle: Plantas medicinais e IA
+keywords: ervas,plantas medicinais,identificar plantas,Vietname,botânica,GBIF,espécies,flora,IA,ML
+
+=== Romanian ===
+subtitle: Plante medicinale și AI
+keywords: plante medicinale,ierburi,identificare plante,Vietnam,botanică,GBIF,specii,floră,AI,IA
+
+=== Russian ===
+subtitle: Лекарственные травы и ИИ
+keywords: травы,лекарственные растения,определитель растений,Вьетнам,ботаника,GBIF,виды,ИИ
+
+=== Slovak ===
+subtitle: Liečivé byliny a AI
+keywords: byliny,liečivé rastliny,určovanie rastlín,Vietnam,botanika,GBIF,druhy,flóra,AI,ML
+
+=== Slovenian ===
+subtitle: Zdravilne rastline in UI
+keywords: zelišča,zdravilne rastline,prepoznavanje rastlin,Vietnam,botanika,GBIF,vrste,UI,AI
+
+=== Spanish (Mexico), Spanish (Spain) ===
+subtitle: Plantas medicinales e IA
+keywords: hierbas,plantas medicinales,identificar plantas,Vietnam,botánica,GBIF,especies,flora,IA
+
+=== Swedish ===
+subtitle: Medicinalväxter och AI
+keywords: örter,medicinalväxter,växtigenkänning,Vietnam,botanik,GBIF,arter,flora,AI,ML
+
+=== Thai ===
+subtitle: ระบุสมุนไพรด้วย AI ในเครื่อง
+keywords: สมุนไพร,พืชสมุนไพร,ระบุพืช,เวียดนาม,พฤกษศาสตร์,GBIF,สายพันธุ์,AI,ยาสมุนไพร
+
+=== Turkish ===
+subtitle: Şifalı bitkiler ve yapay zekâ
+keywords: şifalı bitkiler,bitki tanıma,bitki bilimi,Vietnam,botanik,GBIF,türler,flora,AI,yapay zeka
+
+=== Ukrainian ===
+subtitle: Лікарські трави та ШІ
+keywords: трави,лікарські рослини,визначник рослин,В'єтнам,ботаніка,GBIF,види,ШІ,AI
+
+=== Urdu ===
+subtitle: جڑی بوٹیاں اور مصنوعی ذہانت
+keywords: جڑی بوٹیاں,طبی پودے,پودوں کی شناخت,ویتنام,نباتیات,GBIF,انواع,مصنوعی ذہانت,AI
+
+=== Vietnamese ===
+subtitle: Nhận dạng cây thuốc bằng AI
+keywords: cây thuốc,thảo dược,nhận dạng cây,cây thuốc nam,dược liệu,thực vật,AI
