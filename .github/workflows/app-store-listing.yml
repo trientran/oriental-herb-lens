@@ -1,0 +1,47 @@
+# Updates the App Store listing in every language at once (description, keywords, subtitle, What's
+# New, promotional text) from the text files in the repository: tools/publish_app_store_listing.py.
+# Run it from the Actions tab (App Store listing > Run workflow). Leave "apply" off first: the log
+# then shows what would change, and nothing is written. It never submits for review.
+name: App Store listing
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: App Store version, e.g. 2.6
+        required: true
+      build:
+        description: Build number to select for the version, e.g. 310 (optional)
+        required: false
+      apply:
+        description: Write the changes (off = dry run)
+        type: boolean
+        default: false
+
+concurrency:
+  group: app-store-listing
+  cancel-in-progress: false
+
+jobs:
+  listing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Update the listing
+        env:
+          ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.APP_STORE_CONNECT_KEY_P8 }}
+          VERSION: ${{ inputs.version }}
+          BUILD: ${{ inputs.build }}
+          APPLY: ${{ inputs.apply }}
+        run: |
+          export ASC_KEY_PATH="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"
+          echo "$ASC_KEY_P8" > "$ASC_KEY_PATH"
+          trap 'rm -f "$ASC_KEY_PATH"' EXIT
+          args=(--version "$VERSION")
+          if [ -n "$BUILD" ]; then args+=(--build "$BUILD"); fi
+          if [ "$APPLY" = "true" ]; then args+=(--apply); fi
+          python3 tools/publish_app_store_listing.py "${args[@]}"
