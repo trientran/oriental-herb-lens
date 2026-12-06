@@ -1,0 +1,35 @@
+Thank you for reviewing Med Herb Lens 2.6. No demo account is needed: everything except contributing works without an account.
+
+NEW SINCE 2.4 (Train tab, all optional)
+- Try a sample: tap Try a sample, choose Invasive plants or Birds of Australia, tap Download. The photo set comes from our own storage (Cloudflare R2) and is checked before use. A new model is made from it; when the photos have been read, tap Train. Held-back photos can be tapped to see what the model says.
+- More datasets: links to public datasets (Kaggle, Hugging Face, GitHub, Zenodo) open in the browser.
+- Export with Python scripts: on a trained model, creates a zip of the model and scripts and opens the share sheet.
+
+PURPOSE AND AUDIENCE
+Med Herb Lens identifies herbal plants, focusing on herbs used in Vietnam, and lets people browse 4,799 species with Vietnamese, English and scientific names. Identification and training run on the device and work offline. Free, no ads, no in-app purchases. Part of a PhD research project at the University of New England, Australia. For ages 13 and over: herbalists, students, researchers, gardeners. It gives no medical advice and says results must be checked with an expert.
+
+HOW TO USE IT
+- Identify: point the camera at a plant, or pick a photo. Sample photos with instructions: https://medherblens.com/sample-photos
+- Browse: search by name (e.g. "Mentha") and open a species for photos, a map and details.
+- Train: follow the steps to collect photos and train a model on the device.
+- Contribute: Profile > Sign in > Continue with Apple. On a species page, tap Add photos. On any shared photo, tap Report photo or Hide this contributor's photos (also hides their models; on the Train tab, Hide this person's models does the same).
+- Delete the account: Profile > Delete account.
+Moderation: photos upload only if the device finds a plant; model names are checked; reports are acted on within 24 hours by removing the content and banning the uploader.
+
+EXTERNAL SERVICES
+- On-device AI: our model with Google ML Kit and TensorFlow Lite; training with a MediaPipe or DINOv2 base model downloaded once. No image is sent to any AI service.
+- Sign in with Apple, Google Sign-In: accounts.
+- Firebase (Authentication, Firestore, Remote Config, App Check, Analytics): accounts, shared photo lists, settings, anonymous usage statistics (can be turned off in Profile).
+- Cloudflare R2 and Workers: shared photos, models, sample sets, the species catalog.
+- GBIF and iNaturalist: species data and reference photos, credited with author and licence.
+- Apple Maps: where photos were taken.
+- Hugging Face: models users choose to share.
+- Qualtrics: optional anonymous research survey (Profile > Research survey).
+
+REGIONS
+Works the same everywhere; on devices set to Vietnamese or the Vietnam region, Vietnamese names come first.
+
+REGULATED INDUSTRY / THIRD-PARTY MATERIAL
+Not a regulated industry; no medical or health services. Species data from GBIF (open licences); reference photos from GBIF and iNaturalist contributors under Creative Commons, each credited.
+
+Contact: Trien Tran (email as in App Store Connect)

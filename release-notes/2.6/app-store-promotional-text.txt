@@ -1,0 +1,134 @@
+Promotional Text, Med Herb Lens 2.6 (App Store Connect, 170 characters max; can change any time without review)
+Only the languages your App Store listing has need one; the others can be ignored.
+
+=== Arabic (148) ===
+جديد: درّب نموذج ذكاء اصطناعي خاصًا بك بنقرة واحدة بمجموعة صور جاهزة. تعرّف على الأعشاب الطبية على جهازك واستكشف 4,799 نوعًا بالصور والخرائط. مجاني.
+
+=== Bangla (148) ===
+নতুন: তৈরি ছবির সেট দিয়ে এক ট্যাপে নিজের এআই মডেল প্রশিক্ষণ দিন। ডিভাইসেই ঔষধি গাছ শনাক্ত করুন, ছবি ও মানচিত্রসহ ৪,৭৯৯টি প্রজাতি দেখুন। বিনামূল্যে।
+
+=== Catalan (157) ===
+Novetat: entrena el teu model d'IA amb un toc amb un conjunt de fotos de mostra. Identifica herbes medicinals al dispositiu i explora 4.799 espècies. Gratis.
+
+=== Chinese (Simplified) (58) ===
+新功能：用示例照片集一键训练你自己的 AI 模型。在设备上识别药用植物，浏览 4,799 个物种的照片和地图。免费。
+
+=== Chinese (Traditional) (58) ===
+新功能：用範例相片集一鍵訓練你自己的 AI 模型。在裝置上辨識藥用植物，瀏覽 4,799 個物種的相片和地圖。免費。
+
+=== Croatian (155) ===
+Novo: istrenirajte vlastiti AI model jednim dodirom uz ogledni skup fotografija. Prepoznajte ljekovito bilje na uređaju i istražite 4.799 vrsta. Besplatno.
+
+=== Czech (159) ===
+Novinka: natrénujte si vlastní model AI jedním klepnutím s ukázkovou sadou fotek. Poznávejte léčivé byliny přímo v zařízení a prozkoumejte 4 799 druhů. Zdarma.
+
+=== Danish (150) ===
+Nyt: træn din egen AI-model med ét tryk med et eksempelsæt af fotos. Genkend lægeurter på din enhed, og udforsk 4.799 arter med fotos og kort. Gratis.
+
+=== Dutch (150) ===
+Nieuw: train met één tik je eigen AI-model met een voorbeeldset foto's. Herken geneeskrachtige kruiden op je apparaat en ontdek 4.799 soorten. Gratis.
+
+=== English (Australia) (158) ===
+New: train your own AI model in one tap with a sample photo set. Identify medicinal herbs on your device and explore 4,799 species with photos and maps. Free.
+
+=== English (Canada) (158) ===
+New: train your own AI model in one tap with a sample photo set. Identify medicinal herbs on your device and explore 4,799 species with photos and maps. Free.
+
+=== English (U.K.) (158) ===
+New: train your own AI model in one tap with a sample photo set. Identify medicinal herbs on your device and explore 4,799 species with photos and maps. Free.
+
+=== English (U.S.) (158) ===
+New: train your own AI model in one tap with a sample photo set. Identify medicinal herbs on your device and explore 4,799 species with photos and maps. Free.
+
+=== Finnish (148) ===
+Uutta: kouluta oma tekoälymallisi yhdellä napautuksella esimerkkikuvasarjalla. Tunnista lääkekasveja laitteellasi ja tutustu 4 799 lajiin. Ilmainen.
+
+=== French (158) ===
+Nouveau : entraînez votre modèle d'IA d'un toucher avec un jeu de photos d'exemple. Identifiez les plantes médicinales sur l'appareil, 4 799 espèces. Gratuit.
+
+=== French (Canada) (156) ===
+Nouveau : entraînez votre modèle d'IA d'un geste avec un jeu de photos d'exemple. Identifiez les plantes médicinales sur l'appareil, 4 799 espèces. Gratuit.
+
+=== German (151) ===
+Neu: Trainiere dein eigenes KI-Modell mit einem Tipp und einem Beispiel-Fotoset. Erkenne Heilkräuter auf dem Gerät und entdecke 4.799 Arten. Kostenlos.
+
+=== Greek (147) ===
+Νέο: εκπαιδεύστε το δικό σας μοντέλο ΤΝ με ένα πάτημα με δείγμα φωτογραφιών. Αναγνωρίστε βότανα στη συσκευή σας και εξερευνήστε 4.799 είδη. Δωρεάν.
+
+=== Hebrew (127) ===
+חדש: אמנו מודל בינה מלאכותית משלכם בהקשה אחת עם סט תמונות לדוגמה. זהו צמחי מרפא במכשיר וגלו 4,799 מינים עם תמונות ומפות. בחינם.
+
+=== Hindi (156) ===
+नया: नमूना फ़ोटो सेट से एक टैप में अपना एआई मॉडल प्रशिक्षित करें। डिवाइस पर ही औषधीय पौधे पहचानें और फ़ोटो व नक्शों के साथ 4,799 प्रजातियाँ देखें। निःशुल्क।
+
+=== Hungarian (147) ===
+Új: taníts saját MI-modellt egy koppintással egy mintafotókészlettel. Ismerd fel a gyógynövényeket a készüléken, és fedezz fel 4799 fajt. Ingyenes.
+
+=== Indonesian (144) ===
+Baru: latih model AI Anda sendiri sekali ketuk dengan set foto contoh. Kenali tanaman obat di perangkat Anda dan jelajahi 4.799 spesies. Gratis.
+
+=== Italian (162) ===
+Novità: addestra il tuo modello di IA con un tocco usando un set di foto di esempio. Riconosci le erbe medicinali sul dispositivo ed esplora 4.799 specie. Gratis.
+
+=== Japanese (72) ===
+新機能：サンプル写真セットでワンタップで自分の AI モデルをトレーニング。端末上で薬草を識別し、写真と地図で 4,799 種を探せます。無料。
+
+=== Korean (83) ===
+새 기능: 샘플 사진 세트로 한 번에 나만의 AI 모델을 학습시키세요. 기기에서 약용 식물을 식별하고 사진과 지도로 4,799종을 살펴보세요. 무료.
+
+=== Malay (157) ===
+Baharu: latih model AI anda sendiri dengan satu ketikan menggunakan set foto sampel. Kenal pasti herba ubatan pada peranti dan teroka 4,799 spesies. Percuma.
+
+=== Malayalam (151) ===
+പുതിയത്: സാമ്പിൾ ഫോട്ടോ സെറ്റ് ഉപയോഗിച്ച് ഒറ്റ ടാപ്പിൽ സ്വന്തം എഐ മോഡൽ പരിശീലിപ്പിക്കൂ. ഉപകരണത്തിൽ ഔഷധസസ്യങ്ങൾ തിരിച്ചറിയൂ, 4,799 ഇനങ്ങൾ കാണൂ. സൗജന്യം.
+
+=== Marathi (146) ===
+नवीन: नमुना फोटो संचासह एका टॅपमध्ये स्वतःचे एआय मॉडेल प्रशिक्षित करा. डिव्हाइसवरच औषधी वनस्पती ओळखा आणि फोटो व नकाशांसह 4,799 प्रजाती पाहा. मोफत.
+
+=== Norwegian (145) ===
+Nytt: tren din egen KI-modell med ett trykk med et eksempelsett med bilder. Gjenkjenn medisinske urter på enheten og utforsk 4 799 arter. Gratis.
+
+=== Polish (159) ===
+Nowość: wytrenuj własny model AI jednym dotknięciem na przykładowym zestawie zdjęć. Rozpoznawaj zioła lecznicze na urządzeniu i poznaj 4799 gatunków. Za darmo.
+
+=== Portuguese (Brazil) (165) ===
+Novo: treine seu próprio modelo de IA com um toque usando um conjunto de fotos de exemplo. Identifique ervas medicinais no aparelho e explore 4.799 espécies. Grátis.
+
+=== Portuguese (Portugal) (168) ===
+Novo: treine o seu modelo de IA com um toque, usando um conjunto de fotografias de exemplo. Identifique ervas medicinais no dispositivo e explore 4799 espécies. Grátis.
+
+=== Romanian (166) ===
+Nou: antrenează-ți modelul AI cu o atingere, folosind un set de fotografii exemplu. Identifică plante medicinale pe dispozitiv și explorează 4.799 de specii. Gratuit.
+
+=== Russian (159) ===
+Новое: обучите свою модель ИИ одним касанием на примере готового набора фото. Распознавайте лекарственные травы на устройстве и изучайте 4799 видов. Бесплатно.
+
+=== Slovak (162) ===
+Novinka: natrénujte si vlastný model AI jedným ťuknutím s ukážkovou sadou fotiek. Rozpoznávajte liečivé byliny priamo v zariadení a objavte 4 799 druhov. Zadarmo.
+
+=== Slovenian (150) ===
+Novo: z enim dotikom naučite svoj model UI na vzorčnem naboru fotografij. Prepoznajte zdravilna zelišča v napravi in raziščite 4.799 vrst. Brezplačno.
+
+=== Spanish (Mexico) (165) ===
+Nuevo: entrena tu propio modelo de IA con un toque con un set de fotos de muestra. Identifica hierbas medicinales en el dispositivo y explora 4,799 especies. Gratis.
+
+=== Spanish (Spain) (165) ===
+Nuevo: entrena tu propio modelo de IA con un toque con un set de fotos de muestra. Identifica hierbas medicinales en el dispositivo y explora 4.799 especies. Gratis.
+
+=== Swedish (148) ===
+Nytt: träna din egen AI-modell med ett tryck med en exempeluppsättning foton. Känn igen medicinalväxter på enheten och utforska 4 799 arter. Gratis.
+
+=== Thai (134) ===
+ใหม่: ฝึกโมเดล AI ของคุณเองในแตะเดียวด้วยชุดรูปภาพตัวอย่าง ระบุสมุนไพรบนอุปกรณ์ของคุณ และสำรวจ 4,799 สายพันธุ์พร้อมรูปภาพและแผนที่ ฟรี
+
+=== Turkish (149) ===
+Yeni: örnek fotoğraf setiyle tek dokunuşta kendi yapay zekâ modelinizi eğitin. Şifalı bitkileri cihazınızda tanıyın ve 4.799 türü keşfedin. Ücretsiz.
+
+=== Ukrainian (153) ===
+Нове: навчіть власну модель ШІ одним дотиком на зразковому наборі фото. Розпізнавайте лікарські трави на пристрої та досліджуйте 4799 видів. Безкоштовно.
+
+=== Urdu (148) ===
+نیا: نمونہ تصویری سیٹ کے ساتھ ایک ٹیپ میں اپنا AI ماڈل تربیت دیں۔ اپنے آلے پر جڑی بوٹیاں پہچانیں اور تصاویر و نقشوں کے ساتھ 4,799 انواع دیکھیں۔ مفت۔
+
+=== Vietnamese (155) ===
+Mới: tự huấn luyện mô hình AI chỉ với một lần chạm bằng bộ ảnh mẫu. Nhận dạng cây thuốc ngay trên thiết bị, tra cứu 4.799 loài với ảnh và bản đồ. Miễn phí.

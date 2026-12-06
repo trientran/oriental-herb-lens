@@ -1,0 +1,354 @@
+What's New in This Version, Med Herb Lens 2.6 (App Store Connect)
+Only the languages your App Store listing has need one; the others can be ignored.
+
+=== Arabic ===
+الجديد في 2.6:
+• جرّب عيّنة: درّب نموذج ذكاء اصطناعي خاصًا بك بنقرة واحدة باستخدام مجموعة صور جاهزة.
+• معاينة صور كل عيّنة، وروابط إلى مجموعات بيانات أخرى.
+• صدّر نموذجًا مدرّبًا مع سكربتات Python لاستخدامه وفحصه على الكمبيوتر.
+• لم يعد يظهر تحذير "صور قليلة جدًا" أثناء قراءة صورك.
+• إصلاحات وتحسينات.
+
+=== Bangla ===
+২.৬-এ নতুন:
+• নমুনা চেষ্টা করুন: তৈরি ছবির সেট দিয়ে এক ট্যাপে নিজের এআই মডেল প্রশিক্ষণ দিন।
+• প্রতিটি নমুনার ছবির প্রিভিউ এবং আরও ডেটাসেটের লিংক।
+• প্রশিক্ষিত মডেল Python স্ক্রিপ্টসহ এক্সপোর্ট করুন, যাতে কম্পিউটারে ব্যবহার ও যাচাই করা যায়।
+• আপনার ছবি পড়া চলাকালীন আর "খুব কম ছবি" সতর্কবার্তা দেখাবে না।
+• ত্রুটি সংশোধন ও উন্নতি।
+
+=== Catalan ===
+Novetats de la versió 2.6:
+• Prova una mostra: entrena el teu propi model d'IA amb un sol toc amb un conjunt de fotos ja preparat.
+• Previsualització de les fotos de cada mostra i enllaços a més conjunts de dades.
+• Exporta un model entrenat amb scripts de Python per fer-lo servir i comprovar-lo en un ordinador.
+• Ja no apareix l'avís de "massa poques fotos" mentre es llegeixen les teves fotos.
+• Correccions i millores.
+
+=== Chinese (Simplified) ===
+2.6 版新功能：
+• 试用示例：使用现成的照片集，一键训练你自己的 AI 模型。
+• 每个示例都有照片预览，并提供更多数据集的链接。
+• 可将训练好的模型连同 Python 脚本一起导出，在电脑上使用和检验。
+• 读取照片时不再显示“照片太少”的警告。
+• 问题修复与改进。
+
+=== Chinese (Traditional) ===
+2.6 版新功能：
+• 試用範例：使用現成的相片集，一鍵訓練你自己的 AI 模型。
+• 每個範例都有相片預覽，並提供更多資料集的連結。
+• 可將訓練好的模型連同 Python 指令碼一起匯出，在電腦上使用和檢驗。
+• 讀取相片時不再顯示「相片太少」的警告。
+• 問題修正與改進。
+
+=== Croatian ===
+Novo u verziji 2.6:
+• Isprobajte uzorak: istrenirajte vlastiti AI model jednim dodirom uz gotov skup fotografija.
+• Pregled fotografija za svaki uzorak i poveznice na dodatne skupove podataka.
+• Izvezite istrenirani model s Python skriptama kako biste ga koristili i provjerili na računalu.
+• Više nema upozorenja „premalo fotografija” dok se vaše fotografije učitavaju.
+• Ispravci i poboljšanja.
+
+=== Czech ===
+Novinky ve verzi 2.6:
+• Vyzkoušejte ukázku: natrénujte si vlastní model AI jedním klepnutím s hotovou sadou fotek.
+• Náhledy fotek u každé ukázky a odkazy na další datové sady.
+• Export natrénovaného modelu se skripty v Pythonu pro použití a ověření na počítači.
+• Už žádné upozornění „příliš málo fotek“, zatímco se vaše fotky načítají.
+• Opravy a vylepšení.
+
+=== Danish ===
+Nyt i 2.6:
+• Prøv et eksempel: træn din egen AI-model med ét tryk med et færdigt fotosæt.
+• Forhåndsvisning af fotos for hvert eksempel og links til flere datasæt.
+• Eksportér en trænet model med Python-scripts, så du kan bruge og tjekke den på en computer.
+• Ingen advarsel om "for få fotos" længere, mens dine fotos stadig indlæses.
+• Rettelser og forbedringer.
+
+=== Dutch ===
+Nieuw in 2.6:
+• Probeer een voorbeeld: train met één tik je eigen AI-model met een kant-en-klare fotoset.
+• Fotovoorbeelden bij elk voorbeeld en links naar meer datasets.
+• Exporteer een getraind model met Python-scripts om het op een computer te gebruiken en te controleren.
+• Geen waarschuwing "te weinig foto's" meer terwijl je foto's nog worden ingelezen.
+• Oplossingen en verbeteringen.
+
+=== English (Australia) ===
+New in 2.6:
+• Try a sample: train your own AI model in one tap with a ready-made photo set (invasive plants or birds of Australia).
+• Photo previews for each sample, and links to more datasets to explore.
+• Export a trained model with ready-to-run Python scripts to use and check it on a computer.
+• No more "too few photos" warning while your photos are still being read.
+• Fixes and improvements.
+
+=== English (Canada) ===
+New in 2.6:
+• Try a sample: train your own AI model in one tap with a ready-made photo set (invasive plants or birds of Australia).
+• Photo previews for each sample, and links to more datasets to explore.
+• Export a trained model with ready-to-run Python scripts to use and check it on a computer.
+• No more "too few photos" warning while your photos are still being read.
+• Fixes and improvements.
+
+=== English (U.K.) ===
+New in 2.6:
+• Try a sample: train your own AI model in one tap with a ready-made photo set (invasive plants or birds of Australia).
+• Photo previews for each sample, and links to more datasets to explore.
+• Export a trained model with ready-to-run Python scripts to use and check it on a computer.
+• No more "too few photos" warning while your photos are still being read.
+• Fixes and improvements.
+
+=== English (U.S.) ===
+New in 2.6:
+• Try a sample: train your own AI model in one tap with a ready-made photo set (invasive plants or birds of Australia).
+• Photo previews for each sample, and links to more datasets to explore.
+• Export a trained model with ready-to-run Python scripts to use and check it on a computer.
+• No more "too few photos" warning while your photos are still being read.
+• Fixes and improvements.
+
+=== Finnish ===
+Uutta versiossa 2.6:
+• Kokeile esimerkkiä: kouluta oma tekoälymallisi yhdellä napautuksella valmiilla kuvasarjalla.
+• Kuvien esikatselu jokaiselle esimerkille ja linkkejä muihin aineistoihin.
+• Vie koulutettu malli Python-skriptien kanssa, niin voit käyttää ja tarkistaa sitä tietokoneella.
+• Ei enää "liian vähän kuvia" -varoitusta, kun kuviasi vielä luetaan.
+• Korjauksia ja parannuksia.
+
+=== French ===
+Nouveautés de la version 2.6 :
+• Essayez un exemple : entraînez votre propre modèle d'IA d'un simple toucher avec un ensemble de photos prêt à l'emploi.
+• Aperçu des photos de chaque exemple et liens vers d'autres jeux de données.
+• Exportez un modèle entraîné avec des scripts Python pour l'utiliser et le vérifier sur un ordinateur.
+• Fini l'avertissement « trop peu de photos » pendant la lecture de vos photos.
+• Corrections et améliorations.
+
+=== French (Canada) ===
+Nouveautés de la version 2.6 :
+• Essayez un exemple : entraînez votre propre modèle d'IA en un seul geste avec un ensemble de photos prêt à l'emploi.
+• Aperçu des photos de chaque exemple et liens vers d'autres jeux de données.
+• Exportez un modèle entraîné avec des scripts Python pour l'utiliser et le vérifier sur un ordinateur.
+• Fini l'avertissement « trop peu de photos » pendant la lecture de vos photos.
+• Corrections et améliorations.
+
+=== German ===
+Neu in 2.6:
+• Beispiel ausprobieren: Trainiere mit einem Fertig-Fotoset dein eigenes KI-Modell mit nur einem Tipp.
+• Fotovorschau für jedes Beispiel und Links zu weiteren Datensätzen.
+• Exportiere ein trainiertes Modell mit Python-Skripten, um es am Computer zu nutzen und zu prüfen.
+• Keine Warnung „zu wenige Fotos“ mehr, während deine Fotos noch eingelesen werden.
+• Fehlerbehebungen und Verbesserungen.
+
+=== Greek ===
+Νέα στην έκδοση 2.6:
+• Δοκιμάστε ένα δείγμα: εκπαιδεύστε το δικό σας μοντέλο ΤΝ με ένα πάτημα, με έτοιμο σετ φωτογραφιών.
+• Προεπισκόπηση φωτογραφιών για κάθε δείγμα και σύνδεσμοι σε περισσότερα σύνολα δεδομένων.
+• Εξαγωγή εκπαιδευμένου μοντέλου με σενάρια Python, για χρήση και έλεγχο σε υπολογιστή.
+• Δεν εμφανίζεται πλέον η προειδοποίηση «πολύ λίγες φωτογραφίες» όσο διαβάζονται οι φωτογραφίες σας.
+• Διορθώσεις και βελτιώσεις.
+
+=== Hebrew ===
+מה חדש בגרסה 2.6:
+• נסו דוגמה: אמנו מודל בינה מלאכותית משלכם בהקשה אחת עם סט תמונות מוכן.
+• תצוגה מקדימה של התמונות בכל דוגמה וקישורים למאגרי נתונים נוספים.
+• ייצוא מודל מאומן עם סקריפטים של Python, לשימוש ולבדיקה במחשב.
+• אין עוד אזהרת "מעט מדי תמונות" בזמן שהתמונות שלכם עדיין נקראות.
+• תיקונים ושיפורים.
+
+=== Hindi ===
+2.6 में नया:
+• नमूना आज़माएँ: तैयार फ़ोटो सेट से एक टैप में अपना एआई मॉडल प्रशिक्षित करें।
+• हर नमूने की फ़ोटो का प्रीव्यू और और डेटासेट के लिंक।
+• प्रशिक्षित मॉडल को Python स्क्रिप्ट के साथ एक्सपोर्ट करें, ताकि उसे कंप्यूटर पर इस्तेमाल किया और जाँचा जा सके।
+• आपकी फ़ोटो पढ़ी जाते समय अब "बहुत कम फ़ोटो" की चेतावनी नहीं दिखेगी।
+• सुधार और बेहतरी।
+
+=== Hungarian ===
+Újdonságok a 2.6-os verzióban:
+• Próbálj ki egy mintát: taníts saját MI-modellt egyetlen koppintással egy kész fotókészlettel.
+• Fotóelőnézet minden mintához, és linkek további adatkészletekhez.
+• Exportáld a betanított modellt Python-szkriptekkel, hogy számítógépen használd és ellenőrizd.
+• Már nem jelenik meg a „túl kevés fotó” figyelmeztetés, amíg a fotóid beolvasása tart.
+• Javítások és fejlesztések.
+
+=== Indonesian ===
+Baru di versi 2.6:
+• Coba sampel: latih model AI Anda sendiri dengan sekali ketuk menggunakan set foto siap pakai.
+• Pratinjau foto untuk setiap sampel, dan tautan ke lebih banyak dataset.
+• Ekspor model yang sudah dilatih beserta skrip Python untuk digunakan dan diperiksa di komputer.
+• Tidak ada lagi peringatan "foto terlalu sedikit" saat foto Anda masih dibaca.
+• Perbaikan dan peningkatan.
+
+=== Italian ===
+Novità della versione 2.6:
+• Prova un esempio: addestra il tuo modello di IA con un solo tocco usando un set di foto già pronto.
+• Anteprima delle foto di ogni esempio e link ad altri set di dati.
+• Esporta un modello addestrato con script Python per usarlo e verificarlo su un computer.
+• Niente più avviso "troppe poche foto" mentre le tue foto vengono lette.
+• Correzioni e miglioramenti.
+
+=== Japanese ===
+バージョン 2.6 の新機能:
+• サンプルを試す：用意された写真セットで、ワンタップで自分だけの AI モデルをトレーニングできます。
+• 各サンプルの写真プレビューと、ほかのデータセットへのリンク。
+• トレーニング済みモデルを Python スクリプト付きで書き出し、パソコンで使ったり確かめたりできます。
+• 写真の読み込み中に「写真が少なすぎます」という警告が表示されなくなりました。
+• 不具合の修正と改善。
+
+=== Korean ===
+2.6 버전의 새로운 기능:
+• 샘플 사용해 보기: 준비된 사진 세트로 한 번의 탭으로 나만의 AI 모델을 학습시켜 보세요.
+• 샘플별 사진 미리보기와 더 많은 데이터 세트로 가는 링크.
+• 학습한 모델을 Python 스크립트와 함께 내보내 컴퓨터에서 사용하고 확인할 수 있습니다.
+• 사진을 읽는 동안 더 이상 '사진이 너무 적음' 경고가 표시되지 않습니다.
+• 버그 수정 및 개선.
+
+=== Malay ===
+Baharu dalam versi 2.6:
+• Cuba sampel: latih model AI anda sendiri dengan satu ketikan menggunakan set foto yang sedia ada.
+• Pratonton foto bagi setiap sampel, dan pautan ke lebih banyak set data.
+• Eksport model terlatih bersama skrip Python untuk digunakan dan disemak pada komputer.
+• Tiada lagi amaran "foto terlalu sedikit" semasa foto anda masih dibaca.
+• Pembetulan dan penambahbaikan.
+
+=== Malayalam ===
+പതിപ്പ് 2.6-ൽ പുതിയത്:
+• സാമ്പിൾ പരീക്ഷിക്കൂ: തയ്യാറായ ഫോട്ടോ സെറ്റ് ഉപയോഗിച്ച് ഒറ്റ ടാപ്പിൽ നിങ്ങളുടെ സ്വന്തം എഐ മോഡൽ പരിശീലിപ്പിക്കൂ.
+• ഓരോ സാമ്പിളിന്റെയും ഫോട്ടോ പ്രിവ്യൂ, കൂടുതൽ ഡാറ്റാസെറ്റുകളിലേക്കുള്ള ലിങ്കുകൾ.
+• പരിശീലിപ്പിച്ച മോഡൽ Python സ്ക്രിപ്റ്റുകൾക്കൊപ്പം എക്സ്പോർട്ട് ചെയ്ത് കമ്പ്യൂട്ടറിൽ ഉപയോഗിക്കാനും പരിശോധിക്കാനും കഴിയും.
+• നിങ്ങളുടെ ഫോട്ടോകൾ വായിക്കുന്നതിനിടെ ഇനി "ഫോട്ടോകൾ വളരെ കുറവ്" എന്ന മുന്നറിയിപ്പ് കാണിക്കില്ല.
+• പിശകുതിരുത്തലുകളും മെച്ചപ്പെടുത്തലുകളും.
+
+=== Marathi ===
+2.6 मध्ये नवीन:
+• नमुना वापरून पाहा: तयार फोटो संचासह एका टॅपमध्ये स्वतःचे एआय मॉडेल प्रशिक्षित करा.
+• प्रत्येक नमुन्याच्या फोटोंचे पूर्वावलोकन आणि आणखी डेटासेटच्या लिंक्स.
+• प्रशिक्षित मॉडेल Python स्क्रिप्टसह एक्सपोर्ट करा, म्हणजे संगणकावर वापरता आणि तपासता येईल.
+• तुमचे फोटो वाचले जात असताना आता "खूप कमी फोटो" अशी सूचना दिसणार नाही.
+• दुरुस्त्या आणि सुधारणा.
+
+=== Norwegian ===
+Nytt i 2.6:
+• Prøv et eksempel: tren din egen KI-modell med ett trykk med et ferdig fotosett.
+• Forhåndsvisning av bilder for hvert eksempel og lenker til flere datasett.
+• Eksporter en trent modell med Python-skript, så du kan bruke og sjekke den på en datamaskin.
+• Ingen advarsel om «for få bilder» lenger mens bildene dine leses inn.
+• Feilrettinger og forbedringer.
+
+=== Polish ===
+Nowości w wersji 2.6:
+• Wypróbuj próbkę: wytrenuj własny model AI jednym dotknięciem, korzystając z gotowego zestawu zdjęć.
+• Podgląd zdjęć każdej próbki i linki do kolejnych zbiorów danych.
+• Eksportuj wytrenowany model ze skryptami Python, aby używać go i sprawdzać na komputerze.
+• Koniec z ostrzeżeniem „za mało zdjęć”, gdy Twoje zdjęcia są jeszcze wczytywane.
+• Poprawki i ulepszenia.
+
+=== Portuguese (Brazil) ===
+Novidades da versão 2.6:
+• Experimente uma amostra: treine seu próprio modelo de IA com um toque usando um conjunto de fotos pronto.
+• Prévia das fotos de cada amostra e links para mais conjuntos de dados.
+• Exporte um modelo treinado com scripts em Python para usar e verificar no computador.
+• Não aparece mais o aviso de "poucas fotos" enquanto suas fotos ainda estão sendo lidas.
+• Correções e melhorias.
+
+=== Portuguese (Portugal) ===
+Novidades da versão 2.6:
+• Experimente uma amostra: treine o seu próprio modelo de IA com um toque, usando um conjunto de fotografias já preparado.
+• Pré-visualização das fotografias de cada amostra e ligações para mais conjuntos de dados.
+• Exporte um modelo treinado com scripts em Python para o usar e verificar no computador.
+• Deixa de aparecer o aviso de "poucas fotografias" enquanto as suas fotografias estão a ser lidas.
+• Correções e melhorias.
+
+=== Romanian ===
+Noutăți în versiunea 2.6:
+• Încearcă un exemplu: antrenează-ți propriul model AI cu o singură atingere, folosind un set de fotografii gata pregătit.
+• Previzualizarea fotografiilor fiecărui exemplu și linkuri către mai multe seturi de date.
+• Exportă un model antrenat cu scripturi Python, ca să-l folosești și să-l verifici pe computer.
+• Nu mai apare avertismentul „prea puține fotografii” cât timp fotografiile tale sunt încă citite.
+• Remedieri și îmbunătățiri.
+
+=== Russian ===
+Что нового в версии 2.6:
+• Попробуйте пример: обучите собственную модель ИИ одним касанием на готовом наборе фото.
+• Предпросмотр фото для каждого примера и ссылки на другие наборы данных.
+• Экспорт обученной модели со скриптами на Python, чтобы использовать и проверять её на компьютере.
+• Больше нет предупреждения «слишком мало фото», пока ваши фото ещё загружаются.
+• Исправления и улучшения.
+
+=== Slovak ===
+Novinky vo verzii 2.6:
+• Vyskúšajte ukážku: natrénujte si vlastný model AI jedným ťuknutím s hotovou sadou fotiek.
+• Náhľady fotiek pri každej ukážke a odkazy na ďalšie množiny údajov.
+• Export natrénovaného modelu so skriptmi v Pythone na použitie a overenie v počítači.
+• Už žiadne upozornenie „príliš málo fotiek“, kým sa vaše fotky načítavajú.
+• Opravy a vylepšenia.
+
+=== Slovenian ===
+Novo v različici 2.6:
+• Preizkusite vzorec: z enim dotikom naučite svoj model UI na pripravljenem naboru fotografij.
+• Predogled fotografij za vsak vzorec in povezave do dodatnih naborov podatkov.
+• Izvozite naučeni model s skripti Python, da ga uporabite in preverite v računalniku.
+• Ni več opozorila »premalo fotografij«, medtem ko se vaše fotografije še berejo.
+• Popravki in izboljšave.
+
+=== Spanish (Mexico) ===
+Novedades de la versión 2.6:
+• Prueba una muestra: entrena tu propio modelo de IA con un solo toque usando un conjunto de fotos listo.
+• Vista previa de las fotos de cada muestra y enlaces a más conjuntos de datos.
+• Exporta un modelo entrenado con scripts de Python para usarlo y comprobarlo en una computadora.
+• Ya no aparece el aviso de "muy pocas fotos" mientras se leen tus fotos.
+• Correcciones y mejoras.
+
+=== Spanish (Spain) ===
+Novedades de la versión 2.6:
+• Prueba una muestra: entrena tu propio modelo de IA con un solo toque usando un conjunto de fotos ya preparado.
+• Vista previa de las fotos de cada muestra y enlaces a más conjuntos de datos.
+• Exporta un modelo entrenado con scripts de Python para usarlo y comprobarlo en un ordenador.
+• Ya no aparece el aviso de "muy pocas fotos" mientras se leen tus fotos.
+• Correcciones y mejoras.
+
+=== Swedish ===
+Nytt i 2.6:
+• Prova ett exempel: träna din egen AI-modell med ett tryck med en färdig fotouppsättning.
+• Förhandsvisning av foton för varje exempel och länkar till fler dataset.
+• Exportera en tränad modell med Python-skript för att använda och kontrollera den på en dator.
+• Ingen varning om "för få foton" längre medan dina foton läses in.
+• Korrigeringar och förbättringar.
+
+=== Thai ===
+มีอะไรใหม่ในเวอร์ชัน 2.6:
+• ลองใช้ตัวอย่าง: ฝึกโมเดล AI ของคุณเองได้ในแตะเดียวด้วยชุดรูปภาพที่เตรียมไว้
+• ดูตัวอย่างรูปภาพของแต่ละชุด และลิงก์ไปยังชุดข้อมูลอื่นๆ อีกมากมาย
+• ส่งออกโมเดลที่ฝึกแล้วพร้อมสคริปต์ Python เพื่อใช้งานและตรวจสอบบนคอมพิวเตอร์
+• ไม่มีคำเตือน "รูปภาพน้อยเกินไป" ขณะที่ระบบกำลังอ่านรูปภาพของคุณอีกต่อไป
+• การแก้ไขและการปรับปรุง
+
+=== Turkish ===
+2.6 sürümündeki yenilikler:
+• Bir örneği deneyin: hazır bir fotoğraf setiyle tek dokunuşta kendi yapay zekâ modelinizi eğitin.
+• Her örnek için fotoğraf önizlemeleri ve daha fazla veri setine bağlantılar.
+• Eğitilmiş bir modeli Python betikleriyle dışa aktarın, bilgisayarda kullanın ve kontrol edin.
+• Fotoğraflarınız okunurken artık "çok az fotoğraf" uyarısı görünmüyor.
+• Düzeltmeler ve iyileştirmeler.
+
+=== Ukrainian ===
+Що нового у версії 2.6:
+• Спробуйте зразок: навчіть власну модель ШІ одним дотиком на готовому наборі фото.
+• Попередній перегляд фото для кожного зразка та посилання на інші набори даних.
+• Експорт навченої моделі зі скриптами Python, щоб використовувати й перевіряти її на комп'ютері.
+• Більше немає попередження «замало фото», поки ваші фото ще зчитуються.
+• Виправлення та покращення.
+
+=== Urdu ===
+ورژن 2.6 میں نیا:
+• نمونہ آزمائیں: تیار تصویری سیٹ کے ساتھ ایک ٹیپ میں اپنا AI ماڈل تربیت دیں۔
+• ہر نمونے کی تصاویر کا پیش منظر، اور مزید ڈیٹا سیٹس کے لنکس۔
+• تربیت یافتہ ماڈل کو Python اسکرپٹس کے ساتھ ایکسپورٹ کریں تاکہ اسے کمپیوٹر پر استعمال اور جانچا جا سکے۔
+• آپ کی تصاویر پڑھی جانے کے دوران اب "بہت کم تصاویر" کی وارننگ نہیں دکھائی دیتی۔
+• خرابیوں کی درستی اور بہتری۔
+
+=== Vietnamese ===
+Mới trong 2.6:
+• Thử mẫu: tự huấn luyện mô hình AI chỉ với một lần chạm bằng bộ ảnh có sẵn (cây xâm hại hoặc chim ở Úc).
+• Xem trước ảnh của từng bộ mẫu, cùng đường dẫn đến nhiều bộ dữ liệu khác.
+• Xuất mô hình đã huấn luyện kèm các tập lệnh Python để dùng và kiểm tra trên máy tính.
+• Không còn báo "quá ít ảnh" khi ảnh của bạn đang được đọc.
+• Sửa lỗi và cải thiện.
