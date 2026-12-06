@@ -1,0 +1,47 @@
+# Updates the Google Play listing in every language at once (name, short and full description) from
+# play-store-screenshots/listing.md, and optionally a draft release's notes from release-notes/:
+# tools/publish_play_listing.py. Run it from the Actions tab (Play listing > Run workflow). Leave
+# "apply" off first: the log then shows what would change, and the edit is thrown away.
+name: Play listing
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_notes:
+        description: Also set the release notes of this draft release, e.g. 2.7 (optional)
+        required: false
+      track:
+        description: Track of that release
+        type: choice
+        options: [internal, alpha, beta, production]
+        default: internal
+      apply:
+        description: Commit the changes (off = dry run)
+        type: boolean
+        default: false
+
+concurrency:
+  group: play-listing
+  cancel-in-progress: false
+
+jobs:
+  listing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Update the listing
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          RELEASE_NOTES: ${{ inputs.release_notes }}
+          TRACK: ${{ inputs.track }}
+          APPLY: ${{ inputs.apply }}
+        run: |
+          export PLAY_SERVICE_ACCOUNT_JSON_PATH="$RUNNER_TEMP/play.json"
+          (umask 077; echo "$PLAY_SERVICE_ACCOUNT_JSON" > "$PLAY_SERVICE_ACCOUNT_JSON_PATH")
+          trap 'rm -f "$PLAY_SERVICE_ACCOUNT_JSON_PATH"' EXIT
+          args=(--track "$TRACK")
+          if [ -n "$RELEASE_NOTES" ]; then args+=(--release-notes "$RELEASE_NOTES"); fi
+          if [ "$APPLY" = "true" ]; then args+=(--apply); fi
+          python3 tools/publish_play_listing.py "${args[@]}"

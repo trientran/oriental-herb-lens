@@ -11,3 +11,6 @@ The App Store texts go up in one go with the "App Store listing" workflow (Actio
 reads `app-store-screenshots/description-all-languages.txt` and
 `app-store-screenshots/subtitle-keywords-all-languages.txt`. Run it with "apply" off first to see
 what would change.
+
+The Play listing (play-store-screenshots/listing.md) and a draft release's notes go up with the
+"Play listing" workflow the same way.
