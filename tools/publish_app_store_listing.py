@@ -53,6 +53,9 @@ LOCALES = {
     "Ukrainian": "uk", "Urdu": "ur", "Vietnamese": "vi",
 }
 
+# Languages the app and its text files have that the App Store doesn't offer
+NOT_ON_APP_STORE = {"ml", "mr", "sl", "ur"}
+
 LIMITS = {"description": 4000, "keywords": 100, "whatsNew": 4000, "promotionalText": 170,
           "subtitle": 30, "name": 30}
 
@@ -272,6 +275,9 @@ def main():
     for locale in sorted(set(wanted) | set(version_locs)):
         texts = wanted.get(locale, {})
         print(f"{locale}:")
+        if locale in NOT_ON_APP_STORE:
+            print("  not an App Store language: skipped")
+            continue
         if locale not in wanted:
             print("  no text in the repository: left as it is")
             counts["unchanged"] += 1
@@ -296,14 +302,22 @@ def main():
                     "type": "appInfoLocalizations", "attributes": attributes,
                     "relationships": {"appInfo": {"data": {"type": "appInfos", "id": info["id"]}}}}},
                     f"add language: name {APP_NAME!r}, subtitle {texts.get('subtitle', '')!r}")
+                # Adding the language also adds an empty localization to the version: fill that in
+                if args.apply and version_id:
+                    for loc in store.get_all(f"/appStoreVersions/{version_id}/appStoreVersionLocalizations?limit=200"):
+                        version_locs.setdefault(loc["attributes"]["locale"], loc)
 
             # Description, keywords, What's New, promotional text
             if locale in version_locs:
                 current = version_locs[locale]["attributes"]
                 fields = plan_fields(current, texts, version_fields)
+                if version_editable and not current.get("supportUrl"):
+                    fields["supportUrl"] = SITE
                 if fields:
                     changed = True
                     for field, text in fields.items():
+                        if field == "supportUrl":
+                            continue
                         print(f"  {field}: {len(current.get(field) or '')} -> {len(text)} characters  {short(text)!r}")
                     store.write("PATCH", f"/appStoreVersionLocalizations/{version_locs[locale]['id']}",
                                 {"data": {"type": "appStoreVersionLocalizations",
