@@ -11,13 +11,16 @@ compares them with App Store Connect and prints what would change. Nothing is wr
 --apply is given. With --apply it creates the version if it doesn't exist yet, adds the languages
 the listing doesn't have (name "Med Herb Lens", the subtitle, the privacy policy and support URLs;
 screenshots fall back to the primary language's), updates the fields that differ, and with
---build selects that build for the version. It never submits for review.
+--build selects that build for the version. With --submit as well, it then submits the version
+for review, once every language went through and a build is selected; the review note and
+contact details are the ones already in App Store Connect.
 
 Environment: ASC_KEY_ID, ASC_ISSUER_ID and ASC_KEY_PATH (the .p8), as for
 revoke_ci_certificates.py. Standard library and the openssl command-line tool only.
 
   python3 tools/publish_app_store_listing.py --version 2.6              # dry run
   python3 tools/publish_app_store_listing.py --version 2.6 --build 310 --apply
+  python3 tools/publish_app_store_listing.py --version 2.6 --build 310 --apply --submit
 """
 
 import argparse
@@ -201,6 +204,8 @@ def main():
     parser.add_argument("--version", required=True, help="App Store version, e.g. 2.6")
     parser.add_argument("--build", help="build number to select for the version, e.g. 310")
     parser.add_argument("--apply", action="store_true", help="write the changes (default: dry run)")
+    parser.add_argument("--submit", action="store_true",
+                        help="then submit the version for review (with --apply; otherwise shows what would happen)")
     args = parser.parse_args()
 
     wanted = wanted_texts(args.version)
@@ -350,9 +355,74 @@ def main():
     print(f"\n{counts['added']} languages {verb}added, {counts['updated']} {verb}updated, "
           f"{counts['unchanged']} unchanged, {counts['failed']} failed"
           f"{'' if info_state is None else f' (app info: {info_state})'}")
+    if counts["failed"]:
+        if args.submit:
+            print("Not submitted for review: fix the failures first")
+        return 1
+    if args.submit:
+        submit(store, app_id, version_id, args)
     if not args.apply:
         print("Nothing was written. Run again with --apply to make these changes.")
-    return 1 if counts["failed"] else 0
+    return 0
+
+
+def submit(store, app_id, version_id, args):
+    """Submits the version for review, as Add for Review then Submit for Review do."""
+    print(f"\nSubmit {args.version} for review:")
+    if not version_id:
+        print(f"  would submit {args.version} once it exists")
+        return
+    version = store.call("GET", f"/appStoreVersions/{version_id}")["data"]["attributes"]
+    state = version.get("appVersionState") or version.get("appStoreState")
+    if state not in ("PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED"):
+        sys.exit(f"  not submitted: version {args.version} is {state}")
+    if not store.call("GET", f"/appStoreVersions/{version_id}/relationships/build")["data"] and args.apply:
+        sys.exit("  not submitted: no build selected (run with --build)")
+    try:
+        detail = store.call("GET", f"/appStoreVersions/{version_id}/appStoreReviewDetail")["data"]
+    except RuntimeError:
+        detail = None
+    attributes = (detail or {}).get("attributes", {})
+    missing = [name for name, key in (("contact first name", "contactFirstName"),
+                                       ("contact last name", "contactLastName"),
+                                       ("contact phone", "contactPhone"),
+                                       ("contact email", "contactEmail"))
+               if not attributes.get(key)]
+    if missing:
+        sys.exit(f"  not submitted: App Review Information lacks {', '.join(missing)}")
+    print(f"  review note: {len(attributes.get('notes') or '')} characters"
+          f"{' (empty)' if not attributes.get('notes') else ''}")
+
+    # A submission that is still being put together is reused rather than doubled
+    open_ones = store.call("GET", f"/reviewSubmissions?filter[app]={app_id}&filter[platform]=IOS"
+                                  "&filter[state]=READY_FOR_REVIEW&include=items")
+    submission = open_ones["data"][0] if open_ones["data"] else None
+    if submission is None:
+        created = store.write("POST", "/reviewSubmissions", {"data": {
+            "type": "reviewSubmissions", "attributes": {"platform": "IOS"},
+            "relationships": {"app": {"data": {"type": "apps", "id": app_id}}}}},
+            "start a review submission")
+        submission = created["data"] if created else None
+    else:
+        print("  reusing the review submission already started")
+    if submission is not None:
+        items = store.get_all(f"/reviewSubmissions/{submission['id']}/items?include=appStoreVersion")
+        has_version = any((item.get("relationships", {}).get("appStoreVersion", {}).get("data") or {}).get("id")
+                          == version_id for item in items)
+        if not has_version:
+            store.write("POST", "/reviewSubmissionItems", {"data": {
+                "type": "reviewSubmissionItems", "relationships": {
+                    "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": submission["id"]}},
+                    "appStoreVersion": {"data": {"type": "appStoreVersions", "id": version_id}}}}},
+                f"add {args.version} to it")
+        store.write("PATCH", f"/reviewSubmissions/{submission['id']}", {"data": {
+            "type": "reviewSubmissions", "id": submission["id"], "attributes": {"submitted": True}}},
+            f"submit {args.version} for review")
+    else:
+        print(f"  would add {args.version} to it")
+        print(f"  would submit {args.version} for review")
+    if args.apply:
+        print(f"Submitted {args.version} for review")
 
 
 if __name__ == "__main__":
