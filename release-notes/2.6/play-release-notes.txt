@@ -1,0 +1,280 @@
+<en-US>
+New in 2.6:
+• Try a sample: train your own AI model in one tap with a ready-made photo set.
+• Photo previews for each sample, and links to more datasets.
+• No more "too few photos" warning while your photos are still being read.
+• Fixes and improvements.
+</en-US>
+<ar>
+الجديد في 2.6:
+• جرّب عيّنة: درّب نموذج ذكاء اصطناعي خاصًا بك بنقرة واحدة باستخدام مجموعة صور جاهزة.
+• معاينة صور كل عيّنة، وروابط إلى مجموعات بيانات أخرى.
+• لم يعد يظهر تحذير "صور قليلة جدًا" أثناء قراءة صورك.
+• إصلاحات وتحسينات.
+</ar>
+<az-AZ>
+2.6 versiyasında yeniliklər:
+• Nümunəni sınayın: hazır foto dəsti ilə bir toxunuşla öz süni intellekt modelinizi öyrədin.
+• Hər nümunə üçün foto önizləmələri və daha çox məlumat dəstinə keçidlər.
+• Fotolarınız oxunarkən artıq "foto azdır" xəbərdarlığı görünmür.
+• Düzəlişlər və təkmilləşdirmələr.
+</az-AZ>
+<bg>
+Ново във версия 2.6:
+• Пробвайте образец: обучете свой собствен AI модел с едно докосване с готов набор от снимки.
+• Преглед на снимките на всеки образец и връзки към още набори от данни.
+• Вече няма предупреждение „твърде малко снимки“, докато снимките ви се зареждат.
+• Поправки и подобрения.
+</bg>
+<bn-BD>
+২.৬-এ নতুন:
+• নমুনা চেষ্টা করুন: তৈরি ছবির সেট দিয়ে এক ট্যাপে নিজের এআই মডেল প্রশিক্ষণ দিন।
+• প্রতিটি নমুনার ছবির প্রিভিউ এবং আরও ডেটাসেটের লিংক।
+• আপনার ছবি পড়া চলাকালীন আর "খুব কম ছবি" সতর্কবার্তা দেখাবে না।
+• ত্রুটি সংশোধন ও উন্নতি।
+</bn-BD>
+<cs-CZ>
+Novinky ve verzi 2.6:
+• Vyzkoušejte ukázku: natrénujte si vlastní model AI jedním klepnutím s hotovou sadou fotek.
+• Náhledy fotek u každé ukázky a odkazy na další datové sady.
+• Už žádné upozornění „příliš málo fotek“, zatímco se vaše fotky načítají.
+• Opravy a vylepšení.
+</cs-CZ>
+<de-DE>
+Neu in 2.6:
+• Beispiel ausprobieren: Trainiere mit einem Fertig-Fotoset dein eigenes KI-Modell mit nur einem Tipp.
+• Fotovorschau für jedes Beispiel und Links zu weiteren Datensätzen.
+• Keine Warnung „zu wenige Fotos“ mehr, während deine Fotos noch eingelesen werden.
+• Fehlerbehebungen und Verbesserungen.
+</de-DE>
+<el-GR>
+Νέα στην έκδοση 2.6:
+• Δοκιμάστε ένα δείγμα: εκπαιδεύστε το δικό σας μοντέλο ΤΝ με ένα πάτημα, με έτοιμο σετ φωτογραφιών.
+• Προεπισκόπηση φωτογραφιών για κάθε δείγμα και σύνδεσμοι σε περισσότερα σύνολα δεδομένων.
+• Δεν εμφανίζεται πλέον η προειδοποίηση «πολύ λίγες φωτογραφίες» όσο διαβάζονται οι φωτογραφίες σας.
+• Διορθώσεις και βελτιώσεις.
+</el-GR>
+<en-AU>
+New in 2.6:
+• Try a sample: train your own AI model in one tap with a ready-made photo set.
+• Photo previews for each sample, and links to more datasets.
+• No more "too few photos" warning while your photos are still being read.
+• Fixes and improvements.
+</en-AU>
+<en-GB>
+New in 2.6:
+• Try a sample: train your own AI model in one tap with a ready-made photo set.
+• Photo previews for each sample, and links to more datasets.
+• No more "too few photos" warning while your photos are still being read.
+• Fixes and improvements.
+</en-GB>
+<es-419>
+Novedades de la versión 2.6:
+• Prueba una muestra: entrena tu propio modelo de IA con un solo toque usando un conjunto de fotos listo.
+• Vista previa de las fotos de cada muestra y enlaces a más conjuntos de datos.
+• Ya no aparece el aviso de "muy pocas fotos" mientras se leen tus fotos.
+• Correcciones y mejoras.
+</es-419>
+<es-ES>
+Novedades de la versión 2.6:
+• Prueba una muestra: entrena tu propio modelo de IA con un solo toque usando un conjunto de fotos ya preparado.
+• Vista previa de las fotos de cada muestra y enlaces a más conjuntos de datos.
+• Ya no aparece el aviso de "muy pocas fotos" mientras se leen tus fotos.
+• Correcciones y mejoras.
+</es-ES>
+<es-US>
+Novedades de la versión 2.6:
+• Prueba una muestra: entrena tu propio modelo de IA con un solo toque usando un conjunto de fotos listo.
+• Vista previa de las fotos de cada muestra y enlaces a más conjuntos de datos.
+• Ya no aparece el aviso de "muy pocas fotos" mientras se leen tus fotos.
+• Correcciones y mejoras.
+</es-US>
+<fa>
+موارد جدید در نسخهٔ ۲٫۶:
+• نمونه را امتحان کنید: با یک مجموعه عکس آماده، با یک لمس مدل هوش مصنوعی خودتان را آموزش دهید.
+• پیش‌نمایش عکس‌های هر نمونه و پیوند به مجموعه‌داده‌های بیشتر.
+• دیگر هنگام خوانده شدن عکس‌هایتان هشدار «عکس‌ها خیلی کم است» نمایش داده نمی‌شود.
+• رفع اشکال و بهبودها.
+</fa>
+<fr-CA>
+Nouveautés de la version 2.6 :
+• Essayez un exemple : entraînez votre propre modèle d'IA en un seul geste avec un ensemble de photos prêt à l'emploi.
+• Aperçu des photos de chaque exemple et liens vers d'autres jeux de données.
+• Fini l'avertissement « trop peu de photos » pendant la lecture de vos photos.
+• Corrections et améliorations.
+</fr-CA>
+<fr-FR>
+Nouveautés de la version 2.6 :
+• Essayez un exemple : entraînez votre propre modèle d'IA d'un simple toucher avec un ensemble de photos prêt à l'emploi.
+• Aperçu des photos de chaque exemple et liens vers d'autres jeux de données.
+• Fini l'avertissement « trop peu de photos » pendant la lecture de vos photos.
+• Corrections et améliorations.
+</fr-FR>
+<hi-IN>
+2.6 में नया:
+• नमूना आज़माएँ: तैयार फ़ोटो सेट से एक टैप में अपना एआई मॉडल प्रशिक्षित करें।
+• हर नमूने की फ़ोटो का प्रीव्यू और और डेटासेट के लिंक।
+• आपकी फ़ोटो पढ़ी जाते समय अब "बहुत कम फ़ोटो" की चेतावनी नहीं दिखेगी।
+• सुधार और बेहतरी।
+</hi-IN>
+<hr>
+Novo u verziji 2.6:
+• Isprobajte uzorak: istrenirajte vlastiti AI model jednim dodirom uz gotov skup fotografija.
+• Pregled fotografija za svaki uzorak i poveznice na dodatne skupove podataka.
+• Više nema upozorenja „premalo fotografija” dok se vaše fotografije učitavaju.
+• Ispravci i poboljšanja.
+</hr>
+<hu-HU>
+Újdonságok a 2.6-os verzióban:
+• Próbálj ki egy mintát: taníts saját MI-modellt egyetlen koppintással egy kész fotókészlettel.
+• Fotóelőnézet minden mintához, és linkek további adatkészletekhez.
+• Már nem jelenik meg a „túl kevés fotó” figyelmeztetés, amíg a fotóid beolvasása tart.
+• Javítások és fejlesztések.
+</hu-HU>
+<it-IT>
+Novità della versione 2.6:
+• Prova un esempio: addestra il tuo modello di IA con un solo tocco usando un set di foto già pronto.
+• Anteprima delle foto di ogni esempio e link ad altri set di dati.
+• Niente più avviso "troppe poche foto" mentre le tue foto vengono lette.
+• Correzioni e miglioramenti.
+</it-IT>
+<ja-JP>
+バージョン 2.6 の新機能:
+• サンプルを試す：用意された写真セットで、ワンタップで自分だけの AI モデルをトレーニングできます。
+• 各サンプルの写真プレビューと、ほかのデータセットへのリンク。
+• 写真の読み込み中に「写真が少なすぎます」という警告が表示されなくなりました。
+• 不具合の修正と改善。
+</ja-JP>
+<ko-KR>
+2.6 버전의 새로운 기능:
+• 샘플 사용해 보기: 준비된 사진 세트로 한 번의 탭으로 나만의 AI 모델을 학습시켜 보세요.
+• 샘플별 사진 미리보기와 더 많은 데이터 세트로 가는 링크.
+• 사진을 읽는 동안 더 이상 '사진이 너무 적음' 경고가 표시되지 않습니다.
+• 버그 수정 및 개선.
+</ko-KR>
+<lt>
+Kas nauja 2.6 versijoje:
+• Išbandykite pavyzdį: vienu bakstelėjimu apmokykite savo DI modelį su paruoštu nuotraukų rinkiniu.
+• Kiekvieno pavyzdžio nuotraukų peržiūra ir nuorodos į daugiau duomenų rinkinių.
+• Nebėra įspėjimo „per mažai nuotraukų“, kol jūsų nuotraukos dar nuskaitomos.
+• Pataisymai ir patobulinimai.
+</lt>
+<mr-IN>
+2.6 मध्ये नवीन:
+• नमुना वापरून पाहा: तयार फोटो संचासह एका टॅपमध्ये स्वतःचे एआय मॉडेल प्रशिक्षित करा.
+• प्रत्येक नमुन्याच्या फोटोंचे पूर्वावलोकन आणि आणखी डेटासेटच्या लिंक्स.
+• तुमचे फोटो वाचले जात असताना आता "खूप कमी फोटो" अशी सूचना दिसणार नाही.
+• दुरुस्त्या आणि सुधारणा.
+</mr-IN>
+<ne-NP>
+२.६ मा नयाँ:
+• नमुना प्रयोग गर्नुहोस्: तयार फोटो सेटबाट एकै ट्यापमा आफ्नै एआई मोडेल तालिम दिनुहोस्।
+• हरेक नमुनाका फोटोहरूको पूर्वावलोकन र थप डेटासेटका लिङ्कहरू।
+• तपाईंका फोटो पढिँदै गर्दा अब "धेरै कम फोटो" भन्ने चेतावनी देखिँदैन।
+• सुधार र परिमार्जन।
+</ne-NP>
+<nl-NL>
+Nieuw in 2.6:
+• Probeer een voorbeeld: train met één tik je eigen AI-model met een kant-en-klare fotoset.
+• Fotovoorbeelden bij elk voorbeeld en links naar meer datasets.
+• Geen waarschuwing "te weinig foto's" meer terwijl je foto's nog worden ingelezen.
+• Oplossingen en verbeteringen.
+</nl-NL>
+<pl-PL>
+Nowości w wersji 2.6:
+• Wypróbuj próbkę: wytrenuj własny model AI jednym dotknięciem, korzystając z gotowego zestawu zdjęć.
+• Podgląd zdjęć każdej próbki i linki do kolejnych zbiorów danych.
+• Koniec z ostrzeżeniem „za mało zdjęć”, gdy Twoje zdjęcia są jeszcze wczytywane.
+• Poprawki i ulepszenia.
+</pl-PL>
+<pt-BR>
+Novidades da versão 2.6:
+• Experimente uma amostra: treine seu próprio modelo de IA com um toque usando um conjunto de fotos pronto.
+• Prévia das fotos de cada amostra e links para mais conjuntos de dados.
+• Não aparece mais o aviso de "poucas fotos" enquanto suas fotos ainda estão sendo lidas.
+• Correções e melhorias.
+</pt-BR>
+<pt-PT>
+Novidades da versão 2.6:
+• Experimente uma amostra: treine o seu próprio modelo de IA com um toque, usando um conjunto de fotografias já preparado.
+• Pré-visualização das fotografias de cada amostra e ligações para mais conjuntos de dados.
+• Deixa de aparecer o aviso de "poucas fotografias" enquanto as suas fotografias estão a ser lidas.
+• Correções e melhorias.
+</pt-PT>
+<ro>
+Noutăți în versiunea 2.6:
+• Încearcă un exemplu: antrenează-ți propriul model AI cu o singură atingere, folosind un set de fotografii gata pregătit.
+• Previzualizarea fotografiilor fiecărui exemplu și linkuri către mai multe seturi de date.
+• Nu mai apare avertismentul „prea puține fotografii” cât timp fotografiile tale sunt încă citite.
+• Remedieri și îmbunătățiri.
+</ro>
+<ru-RU>
+Что нового в версии 2.6:
+• Попробуйте пример: обучите собственную модель ИИ одним касанием на готовом наборе фото.
+• Предпросмотр фото для каждого примера и ссылки на другие наборы данных.
+• Больше нет предупреждения «слишком мало фото», пока ваши фото ещё загружаются.
+• Исправления и улучшения.
+</ru-RU>
+<si-LK>
+2.6 හි අලුත් දේ:
+• නියැදියක් උත්සාහ කරන්න: සූදානම් ඡායාරූප කට්ටලයක් සමඟ එක් තට්ටුවකින් ඔබේම AI මාදිලියක් පුහුණු කරන්න.
+• එක් එක් නියැදියේ ඡායාරූප පෙරදසුන් සහ තවත් දත්ත කට්ටලවලට සබැඳි.
+• ඔබේ ඡායාරූප කියවෙමින් පවතින විට තවදුරටත් "ඡායාරූප ඉතා අඩුයි" අනතුරු ඇඟවීම නොපෙන්වයි.
+• නිවැරදි කිරීම් සහ වැඩිදියුණු කිරීම්.
+</si-LK>
+<sr>
+Ново у верзији 2.6:
+• Испробајте узорак: обучите сопствени AI модел једним додиром уз готов скуп фотографија.
+• Преглед фотографија за сваки узорак и везе ка додатним скуповима података.
+• Више нема упозорења „премало фотографија“ док се ваше фотографије учитавају.
+• Исправке и побољшања.
+</sr>
+<sv-SE>
+Nytt i 2.6:
+• Prova ett exempel: träna din egen AI-modell med ett tryck med en färdig fotouppsättning.
+• Förhandsvisning av foton för varje exempel och länkar till fler dataset.
+• Ingen varning om "för få foton" längre medan dina foton läses in.
+• Korrigeringar och förbättringar.
+</sv-SE>
+<sw>
+Mapya katika toleo la 2.6:
+• Jaribu sampuli: funza modeli yako ya AI kwa mguso mmoja ukitumia seti ya picha iliyo tayari.
+• Onyesho la awali la picha za kila sampuli, na viungo vya seti zaidi za data.
+• Hakuna tena onyo la "picha chache mno" wakati picha zako bado zinasomwa.
+• Marekebisho na maboresho.
+</sw>
+<th>
+มีอะไรใหม่ในเวอร์ชัน 2.6:
+• ลองใช้ตัวอย่าง: ฝึกโมเดล AI ของคุณเองได้ในแตะเดียวด้วยชุดรูปภาพที่เตรียมไว้
+• ดูตัวอย่างรูปภาพของแต่ละชุด และลิงก์ไปยังชุดข้อมูลอื่นๆ อีกมากมาย
+• ไม่มีคำเตือน "รูปภาพน้อยเกินไป" ขณะที่ระบบกำลังอ่านรูปภาพของคุณอีกต่อไป
+• การแก้ไขและการปรับปรุง
+</th>
+<tr-TR>
+2.6 sürümündeki yenilikler:
+• Bir örneği deneyin: hazır bir fotoğraf setiyle tek dokunuşta kendi yapay zekâ modelinizi eğitin.
+• Her örnek için fotoğraf önizlemeleri ve daha fazla veri setine bağlantılar.
+• Fotoğraflarınız okunurken artık "çok az fotoğraf" uyarısı görünmüyor.
+• Düzeltmeler ve iyileştirmeler.
+</tr-TR>
+<uk>
+Що нового у версії 2.6:
+• Спробуйте зразок: навчіть власну модель ШІ одним дотиком на готовому наборі фото.
+• Попередній перегляд фото для кожного зразка та посилання на інші набори даних.
+• Більше немає попередження «замало фото», поки ваші фото ще зчитуються.
+• Виправлення та покращення.
+</uk>
+<vi>
+Mới trong 2.6:
+• Thử mẫu: tự huấn luyện mô hình AI chỉ với một lần chạm bằng bộ ảnh có sẵn.
+• Xem trước ảnh của từng bộ mẫu, cùng đường dẫn đến nhiều bộ dữ liệu khác.
+• Không còn báo "quá ít ảnh" khi ảnh của bạn đang được đọc.
+• Sửa lỗi và cải thiện.
+</vi>
+<zh-CN>
+2.6 版新功能：
+• 试用示例：使用现成的照片集，一键训练你自己的 AI 模型。
+• 每个示例都有照片预览，并提供更多数据集的链接。
+• 读取照片时不再显示“照片太少”的警告。
+• 问题修复与改进。
+</zh-CN>
