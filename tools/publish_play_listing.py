@@ -122,6 +122,17 @@ class Play:
             raise RuntimeError(f"{method} {path}: HTTP {error.code} {detail[:600]}") from None
 
 
+def find_release(releases, version):
+    """The release for a version name. Play names a release "2.6 (280)" (version name, then
+    version code) unless it was renamed; a plain "2.6" counts too. A draft wins over a release
+    already sent, since only drafts can change."""
+    def matches(name):
+        name = (name or "").strip()
+        return name == version or name.startswith(f"{version} (")
+    found = [r for r in releases if matches(r.get("name"))]
+    return next((r for r in found if r.get("status") == "draft"), found[0] if found else None)
+
+
 def short(text):
     text = (text or "").replace("\n", " ")
     return text if len(text) <= 60 else text[:57] + "..."
@@ -171,8 +182,7 @@ def main():
 
         if args.release_notes:
             track = play.call("GET", f"/edits/{edit}/tracks/{args.track}")
-            release = next((r for r in track.get("releases", []) if r.get("name") == args.release_notes
-                            or r.get("name", "").endswith(f"({args.release_notes})")), None)
+            release = find_release(track.get("releases", []), args.release_notes)
             print(f"\nRelease notes, {args.track} track:")
             if release is None:
                 names = ", ".join(f"{r.get('name')} ({r.get('status')})" for r in track.get("releases", []))
