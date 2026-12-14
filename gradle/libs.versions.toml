@@ -38,6 +38,8 @@ androidx-activity = "1.13.0"
 coil = "3.6.3"
 roborazzi = "1.76.0"
 robolectric = "4.17"
+# The Android jar Robolectric 4.17 runs the host tests on (API 36), fetched by Gradle: see composeApp
+robolectric-android-all = "16-robolectric-13921718-i7"
 
 junit4 = "4.13.2"
 turbine = "1.2.1"
@@ -131,6 +133,7 @@ roborazzi = { module = "io.github.takahirom.roborazzi:roborazzi", version.ref = 
 roborazzi-compose = { module = "io.github.takahirom.roborazzi:roborazzi-compose", version.ref = "roborazzi" }
 roborazzi-junit-rule = { module = "io.github.takahirom.roborazzi:roborazzi-junit-rule", version.ref = "roborazzi" }
 robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
+robolectric-android-all = { module = "org.robolectric:android-all-instrumented", version.ref = "robolectric-android-all" }
 
 junit4 = { module = "junit:junit", version.ref = "junit4" }
 turbine = { module = "app.cash.turbine:turbine", version.ref = "turbine" }

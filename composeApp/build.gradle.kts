@@ -84,8 +84,21 @@ roborazzi {
     outputDir.set(file("src/androidHostTest/screenshots"))
 }
 
+// Robolectric downloads its Android jar from Maven Central while the tests run, which fails now
+// and then in CI. Gradle fetches it instead (cached, retried like any dependency) and Robolectric
+// runs offline from that folder. Bump libs.robolectric.android.all with Robolectric or the test SDK.
+val robolectricRuntime: Configuration by configurations.creating { isTransitive = false }
+dependencies { robolectricRuntime(libs.robolectric.android.all) }
+val robolectricJars = tasks.register<Sync>("robolectricJars") {
+    from(robolectricRuntime)
+    into(layout.buildDirectory.dir("robolectric-jars"))
+}
+
 // Robolectric reaches into JDK internals that recent JDKs keep closed by default
 tasks.withType<Test>().configureEach {
+    dependsOn(robolectricJars)
+    systemProperty("robolectric.offline", "true")
+    systemProperty("robolectric.dependency.dir", layout.buildDirectory.dir("robolectric-jars").get().asFile.absolutePath)
     jvmArgs(
         "--add-exports=java.base/jdk.internal.access=ALL-UNNAMED",
         "--add-opens=java.base/java.io=ALL-UNNAMED",
