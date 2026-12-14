@@ -114,13 +114,31 @@ Store and the web.
 
 # AI usage disclosure
 
-TODO (author to complete): tools and models used, with versions; where they were used (code,
-tests, documentation, this paper); the nature of the assistance; and a statement that the
-authors reviewed, edited and validated all AI-assisted output and made the core design
-decisions.
+Version 1 of the app (Android only, developed from 2022) was written by the first author without
+AI coding tools. Version 2, which moved the app to Kotlin Multiplatform and added on-device
+training, model export, Research mode and the web app, was built with Claude Code (Anthropic),
+running Claude Opus 5 and then Claude Opus 5.5. The first author kept the requirements, the
+architecture and module structure, the choice of libraries and the data and model formats, and
+the tool implemented these on written instruction: application code in the shared and platform
+modules, the Swift and JavaScript bridges, tests, the continuous integration and release
+workflows, the exported Python scripts and parts of the documentation. Of the 455 commits in the
+repository at the time of writing, 218 were made with its help. The machine translations of the
+interface into 58 languages were produced with the same tool. Every change went through a pull
+request that had to pass the automated tests on the JVM, Android, the iOS simulator and the web,
+and was reviewed and merged by the first author, who also tested the app on Android, iOS and web
+devices. A first draft of this paper was prepared with Claude Code (Claude Opus 5.5) from the
+repository and the authors' publications; the authors checked every number against the
+repository and the cited papers and revised the text. No AI tool collected or labelled photos,
+generated data or measurements, or selected the results reported. The authors reviewed, edited
+and validated all AI-assisted output, made the core design decisions and take full
+responsibility for the software and the paper.
 
 # Acknowledgements
 
-TODO (author to complete): funding (for example a scholarship) and anyone to thank.
+This work was supported by an Australian Government Research Training Program (RTP) scholarship
+to the first author, administered by the University of New England. We thank Bi Van Tran, a
+traditional medicine practitioner and herbalist in Vietnam, for checking the identifications of
+the plant species photographed for the invasive plant study, and the participants of the 2024
+focus group, whose suggestions shaped version 2 and led to the Train tab.
 
 # References
