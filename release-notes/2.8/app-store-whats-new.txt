@@ -1,0 +1,270 @@
+What's New in This Version, Med Herb Lens 2.8 (App Store Connect)
+Only the languages your App Store listing has need one; the others can be ignored.
+
+=== Arabic ===
+الجديد في 2.8:
+• تعرض النماذج التي تدرّبها الآن نسبًا مئوية أكثر واقعية. أعد تدريب نموذجك الحالي للحصول عليها.
+• يظهر تحذير عندما لا تشبه الصورة الصور التي تعلّم منها نموذجك.
+• إصلاحات وتحسينات.
+
+=== Bangla ===
+২.৮-এ নতুন:
+• আপনার প্রশিক্ষিত মডেল এখন আরও বাস্তবসম্মত শতাংশ দেখায়। এটি পেতে আগের মডেলটি আবার প্রশিক্ষণ দিন।
+• আপনার মডেল যেসব ছবি থেকে শিখেছে, কোনো ছবি সেগুলোর মতো না হলে সতর্কবার্তা দেখায়।
+• ত্রুটি সংশোধন ও উন্নতি।
+
+=== Catalan ===
+Novetats de la versió 2.8:
+• Els models que entrenes ara mostren percentatges més realistes. Torna a entrenar un model existent per tenir-los.
+• Apareix un avís quan una foto no s'assembla a les que el teu model ha fet servir per aprendre.
+• Correccions i millores.
+
+=== Chinese (Simplified) ===
+2.8 版新功能：
+• 你训练的模型现在会显示更符合实际的百分比。重新训练现有模型即可生效。
+• 当照片与模型学习过的照片不相似时，会显示警告。
+• 问题修复与改进。
+
+=== Chinese (Traditional) ===
+2.8 版新功能：
+• 你訓練的模型現在會顯示更符合實際的百分比。重新訓練現有模型即可生效。
+• 當相片與模型學習過的相片不相似時，會顯示警告。
+• 問題修正與改進。
+
+=== Croatian ===
+Novo u verziji 2.8:
+• Modeli koje istrenirate sada prikazuju realnije postotke. Ponovno istrenirajte postojeći model da ih dobijete.
+• Prikazuje se upozorenje kada fotografija ne nalikuje onima iz kojih je vaš model učio.
+• Ispravci i poboljšanja.
+
+=== Czech ===
+Novinky ve verzi 2.8:
+• Modely, které natrénujete, nyní ukazují realističtější procenta. Stávající model stačí natrénovat znovu.
+• Když se fotka nepodobá těm, ze kterých se váš model učil, zobrazí se upozornění.
+• Opravy a vylepšení.
+
+=== Danish ===
+Nyt i 2.8:
+• Modeller, du træner, viser nu mere realistiske procenter. Træn en eksisterende model igen for at få dem.
+• Der vises en advarsel, når et foto ikke ligner dem, din model har lært af.
+• Rettelser og forbedringer.
+
+=== Dutch ===
+Nieuw in 2.8:
+• Modellen die je traint, tonen nu realistischere percentages. Train een bestaand model opnieuw om ze te krijgen.
+• Er verschijnt een waarschuwing als een foto niet lijkt op de foto's waarvan je model heeft geleerd.
+• Oplossingen en verbeteringen.
+
+=== English (Australia) ===
+New in 2.8:
+• Models you train now show more realistic percentages. Train an existing model again to get them.
+• A warning appears when a photo looks unlike the ones your model learned from.
+• The minimum confidence set in Profile now applies to your own models too.
+• Fixes and improvements.
+
+=== English (Canada) ===
+New in 2.8:
+• Models you train now show more realistic percentages. Train an existing model again to get them.
+• A warning appears when a photo looks unlike the ones your model learned from.
+• The minimum confidence set in Profile now applies to your own models too.
+• Fixes and improvements.
+
+=== English (U.K.) ===
+New in 2.8:
+• Models you train now show more realistic percentages. Train an existing model again to get them.
+• A warning appears when a photo looks unlike the ones your model learned from.
+• The minimum confidence set in Profile now applies to your own models too.
+• Fixes and improvements.
+
+=== English (U.S.) ===
+New in 2.8:
+• Models you train now show more realistic percentages. Train an existing model again to get them.
+• A warning appears when a photo looks unlike the ones your model learned from.
+• The minimum confidence set in Profile now applies to your own models too.
+• Fixes and improvements.
+
+=== Finnish ===
+Uutta versiossa 2.8:
+• Kouluttamasi mallit näyttävät nyt realistisempia prosentteja. Kouluta olemassa oleva malli uudelleen saadaksesi ne.
+• Näet varoituksen, kun kuva ei muistuta niitä, joista mallisi on oppinut.
+• Korjauksia ja parannuksia.
+
+=== French ===
+Nouveautés de la version 2.8 :
+• Les modèles que vous entraînez affichent désormais des pourcentages plus réalistes. Réentraînez un modèle existant pour en profiter.
+• Un avertissement s'affiche quand une photo ne ressemble pas à celles dont votre modèle a appris.
+• Corrections et améliorations.
+
+=== French (Canada) ===
+Nouveautés de la version 2.8 :
+• Les modèles que vous entraînez affichent désormais des pourcentages plus réalistes. Réentraînez un modèle existant pour en profiter.
+• Un avertissement s'affiche quand une photo ne ressemble pas à celles dont votre modèle a appris.
+• Corrections et améliorations.
+
+=== German ===
+Neu in 2.8:
+• Von dir trainierte Modelle zeigen jetzt realistischere Prozentwerte. Trainiere ein vorhandenes Modell dafür erneut.
+• Eine Warnung erscheint, wenn ein Foto denen, aus denen dein Modell gelernt hat, nicht ähnelt.
+• Fehlerbehebungen und Verbesserungen.
+
+=== Greek ===
+Νέα στην έκδοση 2.8:
+• Τα μοντέλα που εκπαιδεύετε δείχνουν πλέον πιο ρεαλιστικά ποσοστά. Εκπαιδεύστε ξανά ένα υπάρχον μοντέλο για να τα δείτε.
+• Εμφανίζεται προειδοποίηση όταν μια φωτογραφία δεν μοιάζει με εκείνες από τις οποίες έμαθε το μοντέλο σας.
+• Διορθώσεις και βελτιώσεις.
+
+=== Hebrew ===
+מה חדש בגרסה 2.8:
+• מודלים שאתם מאמנים מציגים כעת אחוזים מציאותיים יותר. אמנו מחדש מודל קיים כדי לקבל אותם.
+• מופיעה אזהרה כשתמונה אינה דומה לתמונות שמהן המודל שלכם למד.
+• תיקונים ושיפורים.
+
+=== Hindi ===
+2.8 में नया:
+• आपके प्रशिक्षित मॉडल अब अधिक यथार्थवादी प्रतिशत दिखाते हैं। इसके लिए मौजूदा मॉडल को फिर से प्रशिक्षित करें।
+• जब कोई फ़ोटो उन फ़ोटो जैसी न हो जिनसे आपके मॉडल ने सीखा है, तो चेतावनी दिखती है।
+• सुधार और बेहतरी।
+
+=== Hungarian ===
+Újdonságok a 2.8-os verzióban:
+• Az általad tanított modellek mostantól reálisabb százalékokat mutatnak. Ehhez tanítsd újra a meglévő modellt.
+• Figyelmeztetés jelenik meg, ha egy fotó nem hasonlít azokra, amelyekből a modelled tanult.
+• Javítások és fejlesztések.
+
+=== Indonesian ===
+Baru di versi 2.8:
+• Model yang Anda latih kini menampilkan persentase yang lebih realistis. Latih ulang model yang ada untuk mendapatkannya.
+• Peringatan muncul saat foto tidak mirip dengan foto yang dipelajari model Anda.
+• Perbaikan dan peningkatan.
+
+=== Italian ===
+Novità della versione 2.8:
+• I modelli che addestri ora mostrano percentuali più realistiche. Addestra di nuovo un modello esistente per ottenerle.
+• Compare un avviso quando una foto non somiglia a quelle da cui il tuo modello ha imparato.
+• Correzioni e miglioramenti.
+
+=== Japanese ===
+バージョン 2.8 の新機能:
+• トレーニングしたモデルの確率（%）が、より実態に近くなりました。既存のモデルは再トレーニングすると反映されます。
+• モデルが学習した写真と似ていない写真には、警告が表示されます。
+• 不具合の修正と改善。
+
+=== Korean ===
+2.8 버전의 새로운 기능:
+• 직접 학습시킨 모델이 이제 더 현실적인 확률(%)을 표시합니다. 기존 모델은 다시 학습시키면 적용됩니다.
+• 모델이 학습한 사진과 비슷하지 않은 사진에는 경고가 표시됩니다.
+• 버그 수정 및 개선.
+
+=== Malay ===
+Baharu dalam versi 2.8:
+• Model yang anda latih kini memaparkan peratusan yang lebih realistik. Latih semula model sedia ada untuk mendapatkannya.
+• Amaran dipaparkan apabila foto tidak serupa dengan foto yang dipelajari oleh model anda.
+• Pembetulan dan penambahbaikan.
+
+=== Malayalam ===
+പതിപ്പ് 2.8-ൽ പുതിയത്:
+• നിങ്ങൾ പരിശീലിപ്പിക്കുന്ന മോഡലുകൾ ഇപ്പോൾ കൂടുതൽ യാഥാർത്ഥ്യബോധമുള്ള ശതമാനം കാണിക്കുന്നു. ഇതിനായി നിലവിലുള്ള മോഡൽ വീണ്ടും പരിശീലിപ്പിക്കുക.
+• മോഡൽ പഠിച്ച ഫോട്ടോകളോട് സാമ്യമില്ലാത്ത ഫോട്ടോയ്ക്ക് മുന്നറിയിപ്പ് കാണിക്കും.
+• പിശകുതിരുത്തലുകളും മെച്ചപ്പെടുത്തലുകളും.
+
+=== Marathi ===
+2.8 मध्ये नवीन:
+• तुम्ही प्रशिक्षित केलेली मॉडेल आता अधिक वास्तववादी टक्केवारी दाखवतात. त्यासाठी सध्याचे मॉडेल पुन्हा प्रशिक्षित करा.
+• तुमचे मॉडेल ज्या फोटोंवरून शिकले त्यांच्यासारखा फोटो नसेल तर इशारा दिसतो.
+• दुरुस्त्या आणि सुधारणा.
+
+=== Norwegian ===
+Nytt i 2.8:
+• Modeller du trener, viser nå mer realistiske prosenter. Tren en eksisterende modell på nytt for å få dem.
+• Du får en advarsel når et bilde ikke ligner dem modellen din har lært av.
+• Feilrettinger og forbedringer.
+
+=== Polish ===
+Nowości w wersji 2.8:
+• Wytrenowane przez Ciebie modele pokazują teraz bardziej realistyczne wartości procentowe. Wytrenuj ponownie istniejący model, aby je uzyskać.
+• Pojawia się ostrzeżenie, gdy zdjęcie nie przypomina tych, z których uczył się Twój model.
+• Poprawki i ulepszenia.
+
+=== Portuguese (Brazil) ===
+Novidades da versão 2.8:
+• Os modelos que você treina agora mostram porcentagens mais realistas. Treine de novo um modelo existente para obtê-las.
+• Um aviso aparece quando uma foto não se parece com as que seu modelo usou para aprender.
+• Correções e melhorias.
+
+=== Portuguese (Portugal) ===
+Novidades da versão 2.8:
+• Os modelos que treina mostram agora percentagens mais realistas. Treine novamente um modelo existente para as obter.
+• É apresentado um aviso quando uma foto não se parece com aquelas com que o seu modelo aprendeu.
+• Correções e melhorias.
+
+=== Romanian ===
+Noutăți în versiunea 2.8:
+• Modelele pe care le antrenezi afișează acum procente mai realiste. Antrenează din nou un model existent pentru a le obține.
+• Apare un avertisment când o fotografie nu seamănă cu cele din care a învățat modelul tău.
+• Remedieri și îmbunătățiri.
+
+=== Russian ===
+Что нового в версии 2.8:
+• Обученные вами модели теперь показывают более реалистичные проценты. Чтобы получить их, обучите существующую модель заново.
+• Если фото не похоже на те, на которых училась ваша модель, появляется предупреждение.
+• Исправления и улучшения.
+
+=== Slovak ===
+Novinky vo verzii 2.8:
+• Modely, ktoré natrénujete, teraz ukazujú realistickejšie percentá. Existujúci model stačí natrénovať znova.
+• Keď sa fotka nepodobá na tie, z ktorých sa váš model učil, zobrazí sa upozornenie.
+• Opravy a vylepšenia.
+
+=== Slovenian ===
+Novo v različici 2.8:
+• Modeli, ki jih naučite, zdaj prikazujejo realnejše odstotke. Za to znova naučite obstoječi model.
+• Ko fotografija ni podobna tistim, iz katerih se je učil vaš model, se prikaže opozorilo.
+• Popravki in izboljšave.
+
+=== Spanish (Mexico) ===
+Novedades de la versión 2.8:
+• Los modelos que entrenas ahora muestran porcentajes más realistas. Vuelve a entrenar un modelo existente para obtenerlos.
+• Aparece un aviso cuando una foto no se parece a las que usó tu modelo para aprender.
+• Correcciones y mejoras.
+
+=== Spanish (Spain) ===
+Novedades de la versión 2.8:
+• Los modelos que entrenas ahora muestran porcentajes más realistas. Vuelve a entrenar un modelo existente para obtenerlos.
+• Aparece un aviso cuando una foto no se parece a las que usó tu modelo para aprender.
+• Correcciones y mejoras.
+
+=== Swedish ===
+Nytt i 2.8:
+• Modeller du tränar visar nu mer realistiska procenttal. Träna om en befintlig modell för att få dem.
+• En varning visas när ett foto inte liknar dem som din modell har lärt sig av.
+• Korrigeringar och förbättringar.
+
+=== Thai ===
+มีอะไรใหม่ในเวอร์ชัน 2.8:
+• โมเดลที่คุณฝึกแสดงเปอร์เซ็นต์ที่สมจริงยิ่งขึ้น ฝึกโมเดลเดิมอีกครั้งเพื่อให้ได้ผลนี้
+• มีคำเตือนเมื่อรูปภาพไม่คล้ายกับรูปที่โมเดลของคุณใช้เรียนรู้
+• การแก้ไขและการปรับปรุง
+
+=== Turkish ===
+2.8 sürümündeki yenilikler:
+• Eğittiğiniz modeller artık daha gerçekçi yüzdeler gösteriyor. Bunun için mevcut modeli yeniden eğitin.
+• Bir fotoğraf, modelinizin öğrendiği fotoğraflara benzemediğinde uyarı gösterilir.
+• Düzeltmeler ve iyileştirmeler.
+
+=== Ukrainian ===
+Що нового у версії 2.8:
+• Навчені вами моделі тепер показують реалістичніші відсотки. Щоб отримати їх, навчіть наявну модель знову.
+• Якщо фото не схоже на ті, на яких навчалася ваша модель, з’являється попередження.
+• Виправлення та покращення.
+
+=== Urdu ===
+ورژن 2.8 میں نیا:
+• آپ کے تربیت یافتہ ماڈل اب زیادہ حقیقت پسندانہ فیصد دکھاتے ہیں۔ اس کے لیے موجودہ ماڈل کو دوبارہ تربیت دیں۔
+• جب کوئی تصویر ان تصاویر جیسی نہ ہو جن سے آپ کے ماڈل نے سیکھا، تو انتباہ ظاہر ہوتا ہے۔
+• خرابیوں کی درستی اور بہتری۔
+
+=== Vietnamese ===
+Mới trong 2.8:
+• Mô hình bạn huấn luyện nay hiển thị tỷ lệ phần trăm sát thực tế hơn. Hãy huấn luyện lại mô hình hiện có để áp dụng.
+• Có cảnh báo khi ảnh không giống những ảnh mà mô hình của bạn đã học.
+• Sửa lỗi và cải thiện.
