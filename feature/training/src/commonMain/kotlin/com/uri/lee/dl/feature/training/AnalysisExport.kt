@@ -62,6 +62,7 @@ object AnalysisExport {
         append("  \"labels\": [${model.trainedClasses.joinToString(", ") { quote(it) }}],\n")
         append("  \"update\": ${quote(s.update.name.lowercase())},\n")
         append("  \"slda_shrinkage\": ${SldaClassifier(1).shrinkage},\n")
+        append("  \"temperature\": ${r?.temperature ?: 1f},\n")
         append("  \"settings\": {")
         append("\"learning_rate\": ${e.learningRate}, \"batch_size\": ${e.batchSize}, \"max_epochs\": ${e.maxEpochs}, ")
         append("\"patience\": ${e.patience}, \"l2\": ${e.l2}, \"validation_share\": ${e.validationShare}, ")
