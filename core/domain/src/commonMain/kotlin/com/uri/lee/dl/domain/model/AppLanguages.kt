@@ -9,8 +9,8 @@ data class AppLanguage(val code: String, val nativeName: String, val rightToLeft
 
 /**
  * The interface's languages: English and Vietnamese, written for the app, and the languages Pl@ntNet
- * offers, machine-translated (interface text only; species names, the privacy policy and the terms
- * stay as they are). Each has a `values-<code>` folder of strings in core/designsystem (`values-b+zh+Hant`
+ * offers, machine-translated (interface text only; species names are the catalog's, and the privacy
+ * policy and the terms stay as they are). Each has a `values-<code>` folder of strings in core/designsystem (`values-b+zh+Hant`
  * and `values-pt-rBR` for the two with a script or region); Android's locales_config.xml and iOS's
  * CFBundleLocalizations list the same codes.
  */
