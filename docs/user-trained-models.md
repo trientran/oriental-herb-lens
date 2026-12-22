@@ -190,6 +190,19 @@ hidden layer is a setting and an ablation in the study.
   from the last model, with new species starting from their mean embedding; "Retrain all" trains
   from scratch instead. Every training option is under Advanced.
 - **Try it:** the live camera, or a photo (which then replaces the camera with its own result).
+  **Unfamiliar photos** (`Familiarity`): with Most accurate models, a warning is shown with the
+  results when the photo is less like its 3 nearest training photos (mean cosine similarity) than
+  99 % of the training photos are like theirs, so each model has its own cutoff. Test photos and
+  crops don't count, and it needs at least 20 training photos. Measured in December 2026 on the
+  invasive plants and birds samples (simulated models of 2, 5 or 10 categories, 10 or 20 photos
+  each): it flags 1–3 % of good new photos with 5 or 10 categories and 2–8 % with only 2 (17.5 %
+  for the worst model), catches 98–100 % of everyday and generated pictures, but lets many
+  look-alikes through (it caught 32–86 % of plant species a plant model never learned). The small
+  MobileNet was too unreliable (1–35 % of plant photos caught by a bird model), so Fast models
+  don't warn, nor do imported .tflite files without Herb Lens's photo embeddings. The backbone runs
+  once: its embedding goes through the trained layers (`head.json`) and the check. A model shared
+  by someone else, on a device without the backbone, uses a copy of its .tflite that outputs the
+  embedding (`TfliteExport.embedder`), so nothing is downloaded.
   **Share .tflite:** the standalone model, with its labels inside, and, for Herb Lens, the trained
   layers (`herblens/model.json`) and up to 20 embeddings per species to replay
   (`herblens/replay.bin`), packed in the same way and ignored by TFLite tools.
@@ -249,6 +262,8 @@ SHA-256, makes a new model named after it (Most accurate) and reads its training
 Import a folder does. It stops at the Train button: the user trains it. Each pack also holds a few
 photos per category that the model never trains on; they stay with the model (`models/<id>/sample/`),
 and Try it shows them under **Photos it hasn't seen** with the category each really is and its credit.
+Try it opens on the first of them rather than the camera, and says above it that the model can only
+name its own categories: with nothing else to answer, it can give a photo of anything 100 %.
 The list shows a strip of each pack's photos (one per category) before it's downloaded, and the new
 model shows three of each category's photos under its name, so the user sees what the pack holds.
 The credit line stays on the model's page. **Explore more datasets** links to larger datasets on

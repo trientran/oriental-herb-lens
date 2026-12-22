@@ -1,6 +1,8 @@
 package com.uri.lee.dl.shared
 
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.UriHandler
@@ -96,6 +98,8 @@ fun startWebApp(config: WebConfig) {
     koin.runStartupTasks()
     val openHerbId = speciesInAddress()
     openHerbId?.let { koin.get<Analytics>().log(AnalyticsEvent.OpenedFromSpeciesPage(it)) }
+    // /app/#train, the website's link to the Train tab
+    val openTrain = window.location.hash == "#train"
     val actions = PlatformActions(
         // Photos are for identifying only: sharing them is in the apps (D19)
         pickPhotos = ::pickPhotos,
@@ -115,9 +119,18 @@ fun startWebApp(config: WebConfig) {
         // Names and details can be selected where they're shown (e.g. a herb's page), not app-wide:
         // a selectable label in a button takes the click as the start of a selection
         CompositionLocalProvider(LocalUriHandler provides WebUriHandler) {
-            WithFallbackFonts { App(actions, openHerbId = openHerbId) }
+            WithFallbackFonts {
+                App(actions, openHerbId = openHerbId, openTrain = openTrain)
+                LaunchedEffect(Unit) { removeLoadingScreen() }
+            }
         }
     }
+}
+
+/** Takes away the page's loading screen (webApp's index.html) once the app has drawn: the second frame starts after the first is on the canvas. */
+private suspend fun removeLoadingScreen() {
+    repeat(2) { withFrameNanos { } }
+    document.getElementById("loading")?.remove()
 }
 
 /** Shared with the site's pages (website/language.js), so a choice made on either applies to both. */

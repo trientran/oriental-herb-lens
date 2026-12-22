@@ -103,12 +103,12 @@ import com.uri.lee.dl.domain.training.SampleDataset
 import kotlin.math.roundToInt
 import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.StringResource
-import org.jetbrains.compose.resources.pluralStringResource
 import org.jetbrains.compose.resources.painterResource
 import androidx.compose.foundation.Image
 import androidx.compose.ui.layout.ContentScale
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
+import androidx.compose.material.icons.filled.Warning
 
 /** A file the user picked: its name and contents. */
 class PickedFile(val name: String, val bytes: ByteArray)
@@ -145,20 +145,17 @@ internal fun TrainingScreen(
     viewModel: TrainingViewModel?,
     modifier: Modifier = Modifier,
 ) {
-    val spacing = HerbLensTheme.spacing
     Box(modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
-        Column(Modifier.widthIn(max = spacing.maxContentWidth).fillMaxWidth()) {
-            when (val screen = state.screen) {
-                TrainingScreen.Models -> ModelsScreen(state, onAction, platform)
-                TrainingScreen.NewModel -> NewModelScreen(onAction, platform)
-                is TrainingScreen.Edit -> EditScreen(state, onAction, platform)
-                is TrainingScreen.Training -> TrainingProgressScreen(state, onAction)
-                is TrainingScreen.Result -> ResultScreen(state, onAction, platform, viewModel)
-                is TrainingScreen.Settings -> SettingsScreen(state, onAction)
-                is TrainingScreen.Use -> UseScreen(state, onAction, platform, viewModel)
-                TrainingScreen.Community -> CommunityScreen(state, onAction)
-                is TrainingScreen.CommunityModel -> CommunityModelScreen(state, screen.id, onAction)
-            }
+        when (val screen = state.screen) {
+            TrainingScreen.Models -> ModelsScreen(state, onAction, platform)
+            TrainingScreen.NewModel -> NewModelScreen(onAction, platform)
+            is TrainingScreen.Edit -> EditScreen(state, onAction, platform)
+            is TrainingScreen.Training -> TrainingProgressScreen(state, onAction)
+            is TrainingScreen.Result -> ResultScreen(state, onAction, platform, viewModel)
+            is TrainingScreen.Settings -> SettingsScreen(state, onAction)
+            is TrainingScreen.Use -> UseScreen(state, onAction, platform, viewModel)
+            TrainingScreen.Community -> CommunityScreen(state, onAction)
+            is TrainingScreen.CommunityModel -> CommunityModelScreen(state, screen.id, onAction)
         }
     }
     state.error?.let { error ->
@@ -292,11 +289,23 @@ private val TrainingError.message: StringResource
         TrainingError.SAMPLE -> Res.string.train_error_sample
     }
 
+/**
+ * A page of the tab: its title, then [content], which scrolls, then [bottomBar], which stays in view.
+ * On wide windows the content is a column in the middle, but the whole width scrolls: with a mouse
+ * over the empty sides, the wheel would otherwise do nothing.
+ */
 @Composable
-private fun Page(title: String, onBack: (() -> Unit)?, actions: @Composable () -> Unit = {}, content: @Composable ColumnScope.() -> Unit) {
+private fun Page(
+    title: String,
+    onBack: (() -> Unit)?,
+    actions: @Composable () -> Unit = {},
+    bottomBar: (@Composable ColumnScope.() -> Unit)? = null,
+    content: @Composable ColumnScope.() -> Unit,
+) {
     val spacing = HerbLensTheme.spacing
-    Column(Modifier.fillMaxSize()) {
-        Row(Modifier.fillMaxWidth().padding(horizontal = spacing.sm, vertical = spacing.sm), verticalAlignment = Alignment.CenterVertically) {
+    val middle = Modifier.widthIn(max = spacing.maxContentWidth).fillMaxWidth()
+    Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
+        Row(middle.padding(horizontal = spacing.sm, vertical = spacing.sm), verticalAlignment = Alignment.CenterVertically) {
             if (onBack != null) {
                 IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(Res.string.cd_back)) }
             }
@@ -304,10 +313,23 @@ private fun Page(title: String, onBack: (() -> Unit)?, actions: @Composable () -
             actions()
         }
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = spacing.lg, vertical = spacing.sm),
-            verticalArrangement = Arrangement.spacedBy(spacing.md),
-            content = content,
-        )
+            Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()),
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            Column(
+                middle.padding(horizontal = spacing.lg, vertical = spacing.sm),
+                verticalArrangement = Arrangement.spacedBy(spacing.md),
+                content = content,
+            )
+        }
+        bottomBar?.let { bar ->
+            HorizontalDivider()
+            Column(
+                middle.padding(horizontal = spacing.lg, vertical = spacing.sm),
+                verticalArrangement = Arrangement.spacedBy(spacing.sm),
+                content = bar,
+            )
+        }
     }
 }
 
@@ -661,7 +683,7 @@ private fun CommunityScreen(state: TrainingState, onAction: (TrainingAction) -> 
                 ChoiceRow(
                     Icons.Filled.Psychology,
                     model.name,
-                    supporting = pluralStringResource(Res.plurals.train_species_count, model.species.size, model.species.size) + ": " + preview +
+                    supporting = stringResource(Res.string.train_categories_count, model.species.size) + " (" + preview + ")" +
                         " · " + stringResource(Res.string.train_size_mb, megabytes(model.sizeBytes)) +
                         if (model.huggingFace == HuggingFaceStatus.PUBLISHED) " · Hugging Face" else "",
                 ) { onAction(TrainingAction.Open(TrainingScreen.CommunityModel(model.id))) }
@@ -688,7 +710,7 @@ private fun CommunityModelScreen(state: TrainingState, id: String, onAction: (Tr
     Page(model.name, onBack = { onAction(TrainingAction.Back) }) {
         Text(
             listOfNotNull(
-                pluralStringResource(Res.plurals.train_species_count, model.species.size, model.species.size),
+                stringResource(Res.string.train_categories_count, model.species.size),
                 stringResource(Res.string.train_size_mb, megabytes(model.sizeBytes)),
                 if (model.trainable) stringResource(Res.string.train_can_learn) else null,
             ).joinToString(" · "),
@@ -941,6 +963,13 @@ private fun EditScreen(state: TrainingState, onAction: (TrainingAction) -> Unit,
                 Icon(Icons.Filled.Tune, contentDescription = stringResource(Res.string.train_settings))
             }
         },
+        // Always in view: a model with many species pushed Train below the window's edge
+        bottomBar = {
+            Work(state.work)
+            Button(onClick = { onAction(TrainingAction.Train) }, enabled = state.work == null && model.photos > 0, modifier = Modifier.fillMaxWidth()) {
+                Text(stringResource(if (model.isTrained) Res.string.train_retrain else Res.string.train_train))
+            }
+        },
     ) {
         model.sample?.let { SampleCredit(it, ready = !model.isTrained) }
         model.classes.forEach { species ->
@@ -978,11 +1007,7 @@ private fun EditScreen(state: TrainingState, onAction: (TrainingAction) -> Unit,
         OutlinedButton(onClick = { adding = true }, enabled = state.work == null, modifier = Modifier.fillMaxWidth()) {
             Text(stringResource(Res.string.train_add_species))
         }
-        Work(state.work)
         val trained = model.isTrained
-        Button(onClick = { onAction(TrainingAction.Train) }, enabled = state.work == null && model.photos > 0, modifier = Modifier.fillMaxWidth()) {
-            Text(stringResource(if (trained) Res.string.train_retrain else Res.string.train_train))
-        }
         if (trained && model.report != null) {
             OutlinedButton(onClick = { onAction(TrainingAction.Open(TrainingScreen.Result(model.id))) }, modifier = Modifier.fillMaxWidth()) {
                 Text(stringResource(Res.string.train_see_results))
@@ -1278,7 +1303,9 @@ private fun UseScreen(state: TrainingState, onAction: (TrainingAction) -> Unit, 
     Page(model.name, onBack = { onAction(TrainingAction.Back) }) {
         val camera = platform.camera
         val photo = state.photo
-        val view = Modifier.fillMaxWidth().aspectRatio(1f).clip(RoundedCornerShape(12.dp))
+        // Small enough on wide windows for the results to show under it
+        val view = Modifier.align(Alignment.CenterHorizontally).widthIn(max = 480.dp).fillMaxWidth().aspectRatio(1f).clip(RoundedCornerShape(12.dp))
+        KnownSpecies(model.trainedClasses)
         when {
             photo != null -> RemoteImage(photo, contentDescription = null, modifier = view)
             camera != null && viewModel != null -> camera({ image, _ -> viewModel.classify(image) }, view)
@@ -1289,6 +1316,8 @@ private fun UseScreen(state: TrainingState, onAction: (TrainingAction) -> Unit, 
             Text(stringResource(Res.string.train_sample_actual, it.className), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
             it.credit?.let { credit -> Text(stringResource(Res.string.train_photo_credit, listOf(credit.photographer, credit.licence).filter(String::isNotEmpty).joinToString(", ")), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
         }
+        // With the results, never instead of them: it can be wrong too
+        if (state.unfamiliar && state.predictions.isNotEmpty()) UnfamiliarPhoto()
         state.predictions.forEach { (species, probability) ->
             Row(
                 Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp)).padding(vertical = spacing.xs),
@@ -1322,7 +1351,6 @@ private fun UseScreen(state: TrainingState, onAction: (TrainingAction) -> Unit, 
                 }
             }
         }
-        SpeciesList(model.trainedClasses)
         if (model.imported) {
             // Why there's no training here: the file doesn't carry what's needed to learn more
             Text(stringResource(Res.string.train_use_only), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -1330,14 +1358,42 @@ private fun UseScreen(state: TrainingState, onAction: (TrainingAction) -> Unit, 
     }
 }
 
-/** What a model can name, so whoever has it (from a friend, say) knows what it can and can't identify. */
+/** Said when what's shown is unlike the photos the model learned from (see [TrainingState.unfamiliar]). */
 @Composable
-private fun SpeciesList(species: List<String>) {
+private fun UnfamiliarPhoto() {
+    val spacing = HerbLensTheme.spacing
+    Row(
+        Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(MaterialTheme.colorScheme.tertiaryContainer).padding(spacing.md),
+        horizontalArrangement = Arrangement.spacedBy(spacing.sm),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(Icons.Filled.Warning, contentDescription = null, tint = MaterialTheme.colorScheme.onTertiaryContainer)
+        Text(stringResource(Res.string.train_unfamiliar), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onTertiaryContainer)
+    }
+}
+
+/**
+ * What a model can name, and that it names one of them whatever it's shown: it has no way to say
+ * "none of these", and a photo with no plant in it can score 100%. Always in view, before any result.
+ */
+@Composable
+private fun KnownSpecies(species: List<String>) {
     var open by remember { mutableStateOf(false) }
-    TextButton(onClick = { open = !open }) { Text(stringResource(Res.string.train_knows_species, species.size)) }
-    if (!open) return
-    Text(stringResource(Res.string.train_knows_hint), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-    species.sortedBy { it.lowercase() }.forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
+    val spacing = HerbLensTheme.spacing
+    Column(
+        Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(MaterialTheme.colorScheme.surfaceContainerLow).padding(spacing.md),
+        verticalArrangement = Arrangement.spacedBy(spacing.xs),
+    ) {
+        Row(
+            Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp)).clickable { open = !open },
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text(stringResource(Res.string.train_knows_species, species.size), Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+            Icon(if (open) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore, contentDescription = null)
+        }
+        Text(stringResource(Res.string.train_knows_hint), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        if (open) species.sortedBy { it.lowercase() }.forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
+    }
 }
 
 private fun percent(value: Float) = "${(value * 100).roundToInt()}%"

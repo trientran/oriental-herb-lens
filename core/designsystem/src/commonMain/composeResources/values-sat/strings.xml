@@ -244,10 +244,10 @@
     <string name="nav_train">ᱥᱮᱪᱮᱫ</string>
     <string name="train_models_title">ᱟᱢᱟᱜ ᱢᱚᱰᱮᱞ ᱠᱚ</string>
     <string name="train_models_empty_title">ᱟᱢᱟᱜ ᱯᱩᱭᱞᱩ ᱢᱚᱰᱮᱞ ᱥᱮᱪᱮᱫ ᱢᱮ</string>
-    <string name="train_models_empty_body">Herb Lens ᱫᱚ ᱟᱢᱟᱜ ᱟᱡᱟᱜ ᱡᱟᱹᱛ ᱠᱚ ᱥᱮᱪᱮᱫ ᱮᱢ ᱢᱮ: ᱡᱚᱛᱚ ᱨᱮᱭᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱢᱮ, ᱟᱨ ᱱᱚᱶᱟ ᱥᱟᱫᱷᱚᱱ ᱨᱮ ᱜᱮ ᱥᱮᱪᱮᱫᱚᱜᱼᱟ᱾</string>
+    <string name="train_models_empty_body">Herb Lens ᱫᱚ ᱟᱢᱟᱜ ᱟᱡᱟᱜ ᱛᱷᱚᱠ ᱠᱚ ᱥᱮᱪᱮᱫ ᱮᱢ ᱢᱮ: ᱡᱚᱛᱚ ᱨᱮᱭᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱢᱮ, ᱟᱨ ᱱᱚᱶᱟ ᱥᱟᱫᱷᱚᱱ ᱨᱮ ᱜᱮ ᱥᱮᱪᱮᱫᱚᱜᱼᱟ᱾</string>
     <string name="train_new_model">ᱱᱟᱶᱟ ᱢᱚᱰᱮᱞ</string>
     <string name="train_import_model">ᱢᱚᱰᱮᱞ ᱟᱹᱜᱩ (.tflite)</string>
-    <string name="train_model_summary">%1$d ᱡᱟᱹᱛ · %2$s</string>
+    <string name="train_model_summary">ᱛᱷᱚᱠ: %1$d · %2$s</string>
     <string name="train_model_untrained">ᱱᱤᱛᱚᱜ ᱫᱷᱟᱹᱵᱤᱡ ᱵᱟᱝ ᱥᱮᱪᱮᱫ ᱟᱠᱟᱱᱟ</string>
     <string name="train_model_imported">ᱟᱹᱜᱩ ᱟᱠᱟᱱᱟ</string>
     <string name="train_model_trained_here">ᱱᱚᱸᱰᱮ ᱥᱮᱪᱮᱫ ᱟᱠᱟᱱᱟ</string>
@@ -256,14 +256,14 @@
     <string name="train_name_placeholder">ᱵᱟᱜᱟᱱ ᱨᱮᱭᱟᱜ ᱦᱟᱥᱟ ᱥᱟᱠᱟᱢ</string>
     <string name="train_how_photos">ᱪᱤᱛᱟᱹᱨ ᱪᱮᱫ ᱞᱮᱠᱟ ᱥᱮᱞᱮᱫ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ?</string>
     <string name="train_collect">ᱡᱟᱣᱨᱟ</string>
-    <string name="train_collect_body">ᱪᱤᱛᱟᱹᱨ ᱤᱫᱤ ᱟᱨᱵᱟᱝ ᱵᱟᱪᱷᱟᱣ ᱢᱮ, ᱢᱤᱫ ᱫᱷᱟᱣ ᱨᱮ ᱢᱤᱫ ᱡᱟᱹᱛ</string>
+    <string name="train_collect_body">ᱪᱤᱛᱟᱹᱨ ᱤᱫᱤ ᱟᱨᱵᱟᱝ ᱵᱟᱪᱷᱟᱣ ᱢᱮ, ᱢᱤᱫ ᱫᱷᱟᱣ ᱨᱮ ᱢᱤᱫ ᱛᱷᱚᱠ</string>
     <string name="train_import_folder">ᱯᱷᱚᱞᱰᱚᱨ ᱟᱹᱜᱩ</string>
     <string name="train_import_zip">zip ᱟᱹᱜᱩ</string>
-    <string name="train_import_body">ᱡᱚᱛᱚ ᱡᱟᱹᱛ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫᱴᱟᱹᱝ ᱪᱤᱛᱟᱹᱨ ᱥᱚᱵᱯᱷᱚᱞᱰᱚᱨ</string>
+    <string name="train_import_body">ᱡᱚᱛᱚ ᱛᱷᱚᱠ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫᱴᱟᱹᱝ ᱪᱤᱛᱟᱹᱨ ᱥᱚᱵᱯᱷᱚᱞᱰᱚᱨ</string>
     <string name="train_photos_count">%1$d ᱪᱤᱛᱟᱹᱨ</string>
     <string name="train_add_at_least">%1$d ᱪᱤᱛᱟᱹᱨ · ᱠᱚᱢ ᱠᱷᱚᱱ ᱠᱚᱢ %2$d ᱥᱮᱞᱮᱫ ᱢᱮ</string>
-    <string name="train_add_species">ᱡᱟᱹᱛ ᱥᱮᱞᱮᱫ</string>
-    <string name="train_species_name">ᱡᱟᱹᱛ ᱧᱩᱛᱩᱢ</string>
+    <string name="train_add_species">ᱛᱷᱚᱠ ᱥᱮᱞᱮᱫ</string>
+    <string name="train_species_name">ᱛᱷᱚᱠ ᱧᱩᱛᱩᱢ</string>
     <string name="train_add">ᱥᱮᱞᱮᱫ</string>
     <string name="train_cancel">ᱵᱟᱹᱛᱤᱞ</string>
     <string name="train_add_photos">ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ</string>
@@ -299,7 +299,7 @@
     <string name="train_quality_balanced">ᱥᱚᱢᱟᱱ</string>
     <string name="train_quality_best">ᱡᱟᱹᱥᱛᱤ ᱵᱮᱥ</string>
     <string name="train_quality_fixed">ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱛᱟᱭᱚᱢ ᱜᱩᱱ ᱵᱟᱝ ᱵᱚᱫᱚᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ: ᱱᱚᱶᱟ ᱜᱮ ᱛᱤᱠᱟᱹᱣ ᱟᱠᱟᱫᱟ ᱪᱤᱛᱟᱹᱨ ᱪᱮᱫ ᱞᱮᱠᱟ ᱯᱟᱲᱦᱟᱣ ᱞᱮᱱᱟ᱾</string>
-    <string name="train_when_adding">ᱛᱟᱭᱚᱢ ᱛᱮ ᱡᱟᱹᱛ ᱟᱨᱵᱟᱝ ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱚᱠᱛᱚ ᱨᱮ</string>
+    <string name="train_when_adding">ᱛᱟᱭᱚᱢ ᱛᱮ ᱛᱷᱚᱠ ᱟᱨᱵᱟᱝ ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱚᱠᱛᱚ ᱨᱮ</string>
     <string name="train_update_calculate">ᱞᱮᱠᱷᱟ (ᱩᱫᱩᱜ ᱟᱠᱟᱱᱟ)</string>
     <string name="train_update_replay">ᱢᱟᱨᱮ ᱠᱚ ᱫᱚᱦᱚ (ᱫᱚᱦᱲᱟ)</string>
     <string name="train_update_retrain">ᱡᱚᱛᱚ ᱫᱚᱦᱲᱟ ᱥᱮᱪᱮᱫ</string>
@@ -312,20 +312,20 @@
     <string name="train_validation_share">ᱥᱟᱹᱠᱷᱤ ᱪᱤᱛᱟᱹᱨ (ᱦᱟᱹᱴᱤᱧ)</string>
     <string name="train_test_share">ᱯᱚᱨᱤᱠᱷᱭᱟ ᱪᱤᱛᱟᱹᱨ (ᱦᱟᱹᱴᱤᱧ)</string>
     <string name="train_seed">ᱵᱤᱪᱷᱟᱹ</string>
-    <string name="train_class_balanced">ᱠᱚᱢ ᱪᱤᱛᱟᱹᱨ ᱢᱮᱱᱟᱜ ᱡᱟᱹᱛ ᱠᱚ ᱥᱚᱢᱟᱱ ᱢᱮ</string>
+    <string name="train_class_balanced">ᱠᱚᱢ ᱪᱤᱛᱟᱹᱨ ᱢᱮᱱᱟᱜ ᱛᱷᱚᱠ ᱠᱚ ᱥᱚᱢᱟᱱ ᱢᱮ</string>
     <string name="train_hidden_units">ᱩᱠᱩ ᱛᱷᱟᱠ ᱨᱮᱭᱟᱜ ᱭᱩᱱᱤᱴ (ᱵᱟᱹᱱᱩᱜ ᱞᱟᱹᱜᱤᱫ 0)</string>
-    <string name="train_replay_per_class">ᱡᱟᱹᱛ ᱯᱤᱪᱷᱤ ᱫᱚᱦᱲᱟ ᱵᱮᱵᱷᱟᱨ ᱢᱟᱨᱮ ᱪᱤᱛᱟᱹᱨ</string>
+    <string name="train_replay_per_class">ᱛᱷᱚᱠ ᱯᱤᱪᱷᱤ ᱫᱚᱦᱲᱟ ᱵᱮᱵᱷᱟᱨ ᱢᱟᱨᱮ ᱪᱤᱛᱟᱹᱨ</string>
     <string name="train_under_the_hood">ᱵᱷᱤᱛᱤᱨ ᱨᱮ</string>
     <string name="train_confusion">ᱵᱟᱝ ᱵᱷᱤᱱ (ᱜᱟᱨ: ᱥᱟᱹᱨᱤ, ᱛᱷᱟᱢ: ᱞᱟᱹᱭ ᱞᱮᱱ)</string>
     <string name="train_save">ᱥᱟᱺᱪᱟᱣ</string>
     <string name="train_use_pick_photo">ᱪᱤᱛᱟᱹᱨ ᱵᱟᱪᱷᱟᱣ</string>
-    <string name="train_use_hint">ᱠᱮᱢᱮᱨᱟ ᱫᱚ ᱫᱟᱨᱮ ᱥᱮᱫ ᱥᱚᱡᱷᱮ ᱢᱮ, ᱟᱨᱵᱟᱝ ᱪᱤᱛᱟᱹᱨ ᱵᱟᱪᱷᱟᱣ ᱢᱮ᱾</string>
+    <string name="train_use_hint">ᱡᱟᱦᱟᱱᱟᱜ ᱪᱤᱱᱦᱟᱹᱣ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ ᱚᱱᱟ ᱥᱮᱫ ᱠᱮᱢᱮᱨᱟ ᱥᱚᱡᱷᱮ ᱢᱮ, ᱟᱨᱵᱟᱝ ᱪᱤᱛᱟᱹᱨ ᱵᱟᱪᱷᱟᱣ ᱢᱮ᱾</string>
     <string name="train_error_read">ᱛᱤᱱᱟᱹᱜ ᱪᱤᱛᱟᱹᱨ ᱵᱟᱝ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱫ ᱛᱮ ᱵᱟᱹᱜᱤ ᱦᱩᱭᱮᱱᱟ᱾</string>
     <string name="train_error_download">ᱢᱚᱰᱮᱞ ᱨᱮᱭᱟᱜ ᱵᱩᱱᱤᱭᱟᱹᱫ ᱵᱟᱝ ᱰᱟᱣᱩᱱᱞᱚᱰ ᱫᱟᱲᱮᱭᱟᱫᱟ᱾ ᱡᱚᱲᱟᱣ ᱧᱮᱞ ᱠᱟᱛᱮ ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ᱾</string>
     <string name="train_error_train">ᱵᱷᱩᱞ ᱛᱮ ᱥᱮᱪᱮᱫ ᱛᱷᱤᱨ ᱮᱱᱟ᱾ ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ᱾</string>
-    <string name="train_error_no_labels">ᱱᱚᱶᱟ ᱯᱷᱟᱭᱤᱞ ᱨᱮ ᱡᱟᱹᱛ ᱛᱟᱹᱞᱤᱠᱟᱹ ᱵᱟᱹᱱᱩᱜᱼᱟ, ᱚᱱᱟᱛᱮ ᱵᱟᱝ ᱵᱮᱵᱷᱟᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾ Herb Lens ᱛᱮ ᱛᱮᱭᱟᱨ ᱢᱚᱰᱮᱞ ᱠᱚ ᱨᱮ ᱚᱱᱟ ᱢᱮᱱᱟᱜᱼᱟ᱾</string>
+    <string name="train_error_no_labels">ᱱᱚᱶᱟ ᱯᱷᱟᱭᱤᱞ ᱨᱮ ᱛᱷᱚᱠ ᱛᱟᱹᱞᱤᱠᱟᱹ ᱵᱟᱹᱱᱩᱜᱼᱟ, ᱚᱱᱟᱛᱮ ᱵᱟᱝ ᱵᱮᱵᱷᱟᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾ Herb Lens ᱛᱮ ᱛᱮᱭᱟᱨ ᱢᱚᱰᱮᱞ ᱠᱚ ᱨᱮ ᱚᱱᱟ ᱢᱮᱱᱟᱜᱼᱟ᱾</string>
     <string name="train_error_import">ᱚᱱᱟ ᱵᱟᱝ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱫᱟ᱾ ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ᱾</string>
-    <string name="train_error_species">ᱯᱩᱭᱞᱩ ᱠᱚᱢ ᱠᱷᱚᱱ ᱠᱚᱢ ᱵᱟᱨ ᱡᱟᱹᱛ ᱨᱮᱭᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱢᱮ᱾</string>
+    <string name="train_error_species">ᱯᱩᱭᱞᱩ ᱠᱚᱢ ᱠᱷᱚᱱ ᱠᱚᱢ ᱵᱟᱨ ᱛᱷᱚᱠ ᱨᱮᱭᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱢᱮ᱾</string>
     <string name="train_error_open">ᱱᱚᱶᱟ ᱢᱚᱰᱮᱞ ᱵᱟᱝ ᱡᱷᱤᱡᱽ ᱫᱟᱲᱮᱭᱟᱫᱟ᱾</string>
     <string name="train_ok">OK</string>
     <string name="train_open">ᱡᱷᱤᱡᱽ</string>
@@ -340,7 +340,7 @@
     <string name="train_model_imported_trainable">ᱟᱹᱜᱩ ᱟᱠᱟᱱᱟ · ᱟᱨᱦᱚᱸ ᱥᱮᱪᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
     <string name="train_rename">ᱧᱩᱛᱩᱢ ᱵᱚᱫᱚᱞ</string>
     <string name="train_more_options">ᱟᱨᱦᱚᱸ ᱵᱟᱪᱷᱟᱣ</string>
-    <string name="train_knows_species">ᱪᱮᱫ ᱪᱤᱱᱦᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ (%1$d ᱡᱟᱹᱛ)</string>
+    <string name="train_knows_species">ᱪᱮᱫ ᱪᱤᱱᱦᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ (ᱛᱷᱚᱠ: %1$d)</string>
     <string name="train_community">ᱮᱴᱟᱜ ᱦᱚᱲ ᱦᱟᱹᱴᱤᱧ ᱟᱠᱟᱫ ᱢᱚᱰᱮᱞ</string>
     <string name="train_community_title">ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱠᱚ</string>
     <string name="train_community_intro">Med Herb Lens ᱨᱮ ᱦᱚᱲ ᱠᱚ ᱥᱮᱪᱮᱫ ᱟᱠᱟᱫ ᱟᱨ CC BY 4.0 ᱛᱟᱞᱟ ᱨᱮ ᱦᱟᱹᱴᱤᱧ ᱟᱠᱟᱫ ᱢᱚᱰᱮᱞ᱾ ᱪᱮᱥᱴᱟᱭ ᱟᱨᱵᱟᱝ ᱟᱨᱦᱚᱸ ᱥᱮᱪᱮᱫ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫᱴᱟᱹᱝ ᱥᱮᱞᱮᱫ ᱢᱮ᱾ ᱡᱟᱦᱟᱸ ᱢᱚᱰᱮᱞ ᱦᱚᱸ ᱵᱷᱩᱞ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ: ᱢᱚᱰᱮᱞ ᱨᱮᱭᱟᱜ ᱠᱟᱛᱷᱟ ᱞᱮᱠᱟᱛᱮ ᱡᱟᱦᱟᱸ ᱫᱟᱨᱮ ᱦᱚᱸ ᱟᱞᱚᱢ ᱵᱮᱵᱷᱟᱨᱟ᱾</string>
@@ -367,7 +367,7 @@
     <string name="train_sharing">ᱦᱟᱹᱴᱤᱧ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ…</string>
     <string name="train_share_sign_in">ᱡᱚᱛᱚ ᱥᱟᱶ ᱢᱚᱰᱮᱞ ᱦᱟᱹᱴᱤᱧ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱭᱤᱱ ᱤᱱ ᱢᱮ, ᱡᱮᱢᱚᱱ ᱨᱤᱯᱚᱨᱴ ᱦᱩᱭ ᱞᱮᱱᱠᱷᱟᱱ ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱧᱮᱞ ᱧᱟᱢ ᱫᱟᱲᱮᱭᱟᱜ ᱢᱟ᱾</string>
     <string name="train_share_terms_title">ᱡᱚᱛᱚ ᱥᱟᱶ ᱦᱟᱹᱴᱤᱧ ᱟᱢ ᱥᱮ?</string>
-    <string name="train_share_terms_body">Med Herb Lens ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱡᱟᱦᱟᱸᱭ ᱦᱚᱸ ᱱᱚᱶᱟ ᱢᱚᱰᱮᱞ ᱧᱟᱢ, ᱥᱮᱞᱮᱫ ᱟᱨ ᱟᱨᱦᱚᱸ ᱥᱮᱪᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ᱾\n\n• ᱱᱚᱶᱟ ᱫᱚ Creative Commons Attribution ᱞᱟᱭᱤᱥᱮᱸᱥ (CC BY 4.0) ᱛᱟᱞᱟ ᱨᱮ ᱦᱟᱹᱴᱤᱧᱚᱜᱼᱟ, ᱟᱨ ᱦᱟᱹᱴᱤᱧ ᱚᱠᱛᱚ ᱨᱮ ᱴᱤᱠ ᱟᱢ ᱵᱟᱝ ᱚᱪᱚᱜ ᱞᱮᱱᱠᱷᱟᱱ, Hugging Face ᱨᱮ ᱦᱚᱸ ᱪᱷᱟᱯᱟᱜᱼᱟ, ᱚᱱᱰᱮ ᱠᱷᱚᱱ ᱡᱟᱦᱟᱸᱭ ᱦᱚᱸ ᱰᱟᱣᱩᱱᱞᱚᱰ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ᱾\n• ᱱᱚᱶᱟ ᱨᱮ ᱚᱱᱟᱜ ᱧᱩᱛᱩᱢ, ᱟᱢ ᱚᱞ ᱟᱠᱟᱫ ᱡᱟᱹᱛ ᱧᱩᱛᱩᱢ ᱟᱨ ᱟᱢᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱠᱷᱟᱴᱚ ᱥᱟᱨᱟᱥ ᱢᱮᱱᱟᱜᱼᱟ, ᱡᱟᱦᱟᱸ ᱥᱮᱪᱮᱫ ᱞᱟᱦᱟ ᱪᱟᱞᱟᱜ ᱞᱟᱹᱜᱤᱫ ᱜᱚᱲᱚᱭᱟ᱾ ᱟᱢᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱟᱡ ᱟᱨ ᱟᱢᱟᱜ ᱤᱢᱮᱞ ᱵᱟᱝ ᱥᱮᱞᱮᱫ ᱠᱟᱱᱟ᱾ ᱡᱩᱫᱤ ᱯᱨᱚᱯᱷᱟᱭᱤᱞ ᱨᱮ ᱠᱨᱮᱰᱤᱴ ᱧᱩᱛᱩᱢ ᱫᱚᱦᱚ ᱟᱠᱟᱫ ᱢᱮᱱᱟᱢᱟ, ᱚᱱᱟ ᱦᱟᱹᱴᱤᱧᱤᱭᱟᱹ ᱞᱮᱠᱟ ᱩᱫᱩᱜᱚᱜᱼᱟ᱾\n• ᱦᱚᱲ ᱠᱚᱣᱟᱜ ᱧᱩᱛᱩᱢ, ᱡᱚᱲᱟᱣ ᱵᱤᱵᱨᱚᱬ ᱟᱨᱵᱟᱝ ᱵᱟᱨᱭᱟ ᱠᱟᱛᱷᱟ ᱟᱞᱚᱢ ᱵᱮᱵᱷᱟᱨᱟ᱾ ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱠᱚ ᱨᱤᱯᱚᱨᱴ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ, ᱟᱨ ᱥᱮᱣᱟ ᱥᱚᱨᱛᱚ ᱨᱟᱹᱯᱩᱫ ᱢᱚᱰᱮᱞ ᱠᱚ ᱟᱞᱮ ᱚᱪᱚᱜ ᱠᱚᱣᱟ᱾\n• ᱡᱟᱦᱟᱸ ᱚᱠᱛᱚ ᱦᱚᱸ ᱦᱟᱹᱴᱤᱧ ᱵᱚᱸᱫᱚ ᱫᱟᱲᱮᱭᱟᱜ ᱟᱢ, ᱚᱱᱟ ᱫᱚ Hugging Face ᱠᱷᱚᱱ ᱦᱚᱸ ᱚᱪᱚᱜᱼᱟ; ᱮᱴᱟᱜ ᱦᱚᱲ ᱥᱮᱞᱮᱫ ᱟᱠᱟᱫ ᱱᱚᱠᱚᱞ ᱠᱚ ᱩᱱᱠᱩ ᱴᱷᱮᱱ ᱛᱟᱦᱮᱸᱱᱟ᱾</string>
+    <string name="train_share_terms_body">Med Herb Lens ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱡᱟᱦᱟᱸᱭ ᱦᱚᱸ ᱱᱚᱶᱟ ᱢᱚᱰᱮᱞ ᱧᱟᱢ, ᱥᱮᱞᱮᱫ ᱟᱨ ᱟᱨᱦᱚᱸ ᱥᱮᱪᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ᱾\n\n• ᱱᱚᱶᱟ ᱫᱚ Creative Commons Attribution ᱞᱟᱭᱤᱥᱮᱸᱥ (CC BY 4.0) ᱛᱟᱞᱟ ᱨᱮ ᱦᱟᱹᱴᱤᱧᱚᱜᱼᱟ, ᱟᱨ ᱦᱟᱹᱴᱤᱧ ᱚᱠᱛᱚ ᱨᱮ ᱴᱤᱠ ᱟᱢ ᱵᱟᱝ ᱚᱪᱚᱜ ᱞᱮᱱᱠᱷᱟᱱ, Hugging Face ᱨᱮ ᱦᱚᱸ ᱪᱷᱟᱯᱟᱜᱼᱟ, ᱚᱱᱰᱮ ᱠᱷᱚᱱ ᱡᱟᱦᱟᱸᱭ ᱦᱚᱸ ᱰᱟᱣᱩᱱᱞᱚᱰ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ᱾\n• ᱱᱚᱶᱟ ᱨᱮ ᱚᱱᱟᱜ ᱧᱩᱛᱩᱢ, ᱟᱢ ᱚᱞ ᱟᱠᱟᱫ ᱛᱷᱚᱠ ᱧᱩᱛᱩᱢ ᱟᱨ ᱟᱢᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱠᱷᱟᱴᱚ ᱥᱟᱨᱟᱥ ᱢᱮᱱᱟᱜᱼᱟ, ᱡᱟᱦᱟᱸ ᱥᱮᱪᱮᱫ ᱞᱟᱦᱟ ᱪᱟᱞᱟᱜ ᱞᱟᱹᱜᱤᱫ ᱜᱚᱲᱚᱭᱟ᱾ ᱟᱢᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱟᱡ ᱟᱨ ᱟᱢᱟᱜ ᱤᱢᱮᱞ ᱵᱟᱝ ᱥᱮᱞᱮᱫ ᱠᱟᱱᱟ᱾ ᱡᱩᱫᱤ ᱯᱨᱚᱯᱷᱟᱭᱤᱞ ᱨᱮ ᱠᱨᱮᱰᱤᱴ ᱧᱩᱛᱩᱢ ᱫᱚᱦᱚ ᱟᱠᱟᱫ ᱢᱮᱱᱟᱢᱟ, ᱚᱱᱟ ᱦᱟᱹᱴᱤᱧᱤᱭᱟᱹ ᱞᱮᱠᱟ ᱩᱫᱩᱜᱚᱜᱼᱟ᱾\n• ᱦᱚᱲ ᱠᱚᱣᱟᱜ ᱧᱩᱛᱩᱢ, ᱡᱚᱲᱟᱣ ᱵᱤᱵᱨᱚᱬ ᱟᱨᱵᱟᱝ ᱵᱟᱨᱭᱟ ᱠᱟᱛᱷᱟ ᱟᱞᱚᱢ ᱵᱮᱵᱷᱟᱨᱟ᱾ ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱠᱚ ᱨᱤᱯᱚᱨᱴ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ, ᱟᱨ ᱥᱮᱣᱟ ᱥᱚᱨᱛᱚ ᱨᱟᱹᱯᱩᱫ ᱢᱚᱰᱮᱞ ᱠᱚ ᱟᱞᱮ ᱚᱪᱚᱜ ᱠᱚᱣᱟ᱾\n• ᱡᱟᱦᱟᱸ ᱚᱠᱛᱚ ᱦᱚᱸ ᱦᱟᱹᱴᱤᱧ ᱵᱚᱸᱫᱚ ᱫᱟᱲᱮᱭᱟᱜ ᱟᱢ, ᱚᱱᱟ ᱫᱚ Hugging Face ᱠᱷᱚᱱ ᱦᱚᱸ ᱚᱪᱚᱜᱼᱟ; ᱮᱴᱟᱜ ᱦᱚᱲ ᱥᱮᱞᱮᱫ ᱟᱠᱟᱫ ᱱᱚᱠᱚᱞ ᱠᱚ ᱩᱱᱠᱩ ᱴᱷᱮᱱ ᱛᱟᱦᱮᱸᱱᱟ᱾</string>
     <string name="train_share_accept">ᱦᱚᱸ ᱠᱟᱛᱮ ᱦᱟᱹᱴᱤᱧ</string>
     <string name="train_share_confirm_title">ᱡᱚᱛᱚ ᱥᱟᱶ ᱦᱟᱹᱴᱤᱧ ᱟᱢ ᱥᱮ?</string>
     <string name="train_share_confirm_body">Med Herb Lens ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱡᱟᱦᱟᱸᱭ ᱦᱚᱸ ᱱᱚᱶᱟ ᱟᱡᱟᱜ ᱢᱚᱰᱮᱞ ᱨᱮ ᱥᱮᱞᱮᱫ ᱟᱨ ᱟᱨᱦᱚᱸ ᱥᱮᱪᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ᱾</string>
@@ -377,7 +377,7 @@
     <string name="train_msg_shared_hf">ᱮᱯ ᱟᱨ Hugging Face ᱨᱮ ᱦᱟᱹᱴᱤᱧ ᱦᱩᱭᱮᱱᱟ᱾</string>
     <string name="train_msg_shared_hf_later">ᱦᱟᱹᱴᱤᱧ ᱦᱩᱭᱮᱱᱟ᱾ ᱞᱚᱜᱚᱱ ᱜᱮ Hugging Face ᱨᱮ ᱧᱮᱞᱚᱜᱼᱟ᱾</string>
     <string name="train_msg_share_later">ᱱᱤᱛᱚᱜ ᱫᱷᱟᱹᱵᱤᱡ ᱵᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱟᱠᱟᱱᱟ: ᱡᱚᱲᱟᱣ ᱧᱟᱢ ᱥᱟᱶ ᱜᱮ ᱦᱟᱹᱴᱤᱧᱚᱜᱼᱟ, ᱟᱢ ᱮᱯ ᱵᱚᱸᱫᱚ ᱞᱮᱱᱠᱷᱟᱱ ᱦᱚᱸ᱾</string>
-    <string name="train_share_invite_title">ᱱᱚᱶᱟ ᱫᱟᱨᱮ ᱠᱚ ᱪᱤᱱᱦᱟᱹᱣ ᱞᱟᱹᱜᱤᱫ ᱮᱴᱟᱜ ᱦᱚᱲ ᱠᱚ ᱜᱚᱲᱚᱭ ᱢᱮ</string>
+    <string name="train_share_invite_title">ᱱᱚᱶᱟ ᱛᱷᱚᱠ ᱠᱚ ᱪᱤᱱᱦᱟᱹᱣ ᱞᱟᱹᱜᱤᱫ ᱮᱴᱟᱜ ᱦᱚᱲ ᱠᱚ ᱜᱚᱲᱚᱭ ᱢᱮ</string>
     <string name="train_share_invite_body">ᱟᱢᱟᱜ ᱢᱚᱰᱮᱞ ᱡᱚᱛᱚ ᱥᱟᱶ ᱦᱟᱹᱴᱤᱧ ᱢᱮ: ᱮᱴᱟᱜ ᱦᱚᱲ ᱠᱚ ᱩᱱᱠᱩᱣᱟᱜ ᱢᱚᱰᱮᱞ ᱨᱮ ᱥᱮᱞᱮᱫ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱚᱣᱟ, ᱟᱨ ᱱᱚᱶᱟ ᱫᱚ ᱮᱯ ᱛᱟᱭᱚᱢ ᱨᱮᱭᱟᱜ ᱠᱷᱚᱡ ᱜᱚᱲᱚᱭᱟ᱾ Hugging Face ᱨᱮ ᱦᱚᱸ ᱪᱷᱟᱯᱟ ᱫᱟᱲᱮᱭᱟᱜ ᱟᱢ᱾</string>
     <string name="train_shared_already">ᱡᱚᱛᱚ ᱥᱟᱶ ᱦᱟᱹᱴᱤᱧ ᱟᱠᱟᱱᱟ</string>
     <string name="train_training_share_note">ᱛᱮᱭᱟᱨ ᱞᱮᱱᱠᱷᱟᱱ, ᱡᱚᱛᱚ ᱥᱟᱶ ᱦᱟᱹᱴᱤᱧ ᱫᱟᱲᱮᱭᱟᱜ ᱟᱢ, ᱡᱮᱢᱚᱱ ᱮᱴᱟᱜ ᱦᱚᱲ ᱦᱚᱸ ᱵᱮᱵᱷᱟᱨ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱚᱣᱟ᱾</string>
@@ -385,9 +385,9 @@
     <string name="train_hf_requested">ᱱᱤᱛᱚᱜ ᱫᱷᱟᱹᱵᱤᱡ Hugging Face ᱨᱮ ᱵᱟᱹᱱᱩᱜᱼᱟ: ᱞᱚᱜᱚᱱ ᱜᱮ ᱟᱞᱮ ᱪᱷᱟᱯᱟ ᱞᱮᱜᱼᱟ᱾</string>
     <string name="train_hf_declined">Hugging Face ᱨᱮ ᱵᱟᱝ ᱪᱷᱟᱯᱟ ᱟᱠᱟᱱᱟ᱾</string>
     <string name="train_share_problem_name">ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱨᱮᱭᱟᱜ ᱧᱩᱛᱩᱢ ᱨᱮ 1 ᱠᱷᱚᱱ 60 ᱫᱷᱟᱹᱵᱤᱡ ᱟᱠᱷᱚᱨ ᱞᱟᱹᱠᱛᱤᱭᱟ᱾ ᱧᱩᱛᱩᱢ ᱵᱚᱫᱚᱞ ᱠᱟᱛᱮ ᱫᱚᱦᱲᱟ ᱦᱟᱹᱴᱤᱧ ᱢᱮ᱾</string>
-    <string name="train_share_problem_species">ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱨᱮ ᱠᱚᱢ ᱠᱷᱚᱱ ᱠᱚᱢ 2 ᱟᱨ ᱡᱟᱹᱥᱛᱤ ᱠᱷᱚᱱ ᱡᱟᱹᱥᱛᱤ 500 ᱡᱟᱹᱛ ᱞᱟᱹᱠᱛᱤᱭᱟ᱾</string>
-    <string name="train_share_problem_contact">ᱚᱱᱟᱜ ᱧᱩᱛᱩᱢ ᱟᱨᱵᱟᱝ ᱡᱟᱹᱛ ᱧᱩᱛᱩᱢ ᱫᱚ ᱡᱚᱲᱟᱣ ᱵᱤᱵᱨᱚᱬ (ᱤᱢᱮᱞ, ᱞᱤᱝᱠ ᱟᱨᱵᱟᱝ ᱯᱷᱚᱱ ᱱᱚᱢᱵᱚᱨ) ᱞᱮᱠᱟ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ᱾ ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱠᱚ ᱥᱟᱱᱟᱢ ᱦᱚᱲ ᱞᱟᱹᱜᱤᱫ ᱠᱟᱱᱟ, ᱚᱱᱟᱛᱮ ᱱᱚᱶᱟ ᱠᱚ ᱵᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾</string>
-    <string name="train_share_problem_words">ᱚᱱᱟᱜ ᱧᱩᱛᱩᱢ ᱟᱨᱵᱟᱝ ᱡᱟᱹᱛ ᱧᱩᱛᱩᱢ ᱨᱮ ᱵᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱫᱟᱲᱮᱭᱟᱜ ᱟᱹᱲᱟᱹ ᱢᱮᱱᱟᱜᱼᱟ᱾ ᱧᱩᱛᱩᱢ ᱵᱚᱫᱚᱞ ᱢᱮ, ᱟᱨᱵᱟᱝ ᱮᱴᱟᱜ ᱧᱩᱛᱩᱢ ᱛᱮ ᱢᱚᱰᱮᱞ ᱥᱮᱪᱮᱫ ᱢᱮ᱾</string>
+    <string name="train_share_problem_species">ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱨᱮ ᱠᱚᱢ ᱠᱷᱚᱱ ᱠᱚᱢ 2 ᱟᱨ ᱡᱟᱹᱥᱛᱤ ᱠᱷᱚᱱ ᱡᱟᱹᱥᱛᱤ 500 ᱛᱷᱚᱠ ᱞᱟᱹᱠᱛᱤᱭᱟ᱾</string>
+    <string name="train_share_problem_contact">ᱚᱱᱟᱜ ᱧᱩᱛᱩᱢ ᱟᱨᱵᱟᱝ ᱛᱷᱚᱠ ᱧᱩᱛᱩᱢ ᱫᱚ ᱡᱚᱲᱟᱣ ᱵᱤᱵᱨᱚᱬ (ᱤᱢᱮᱞ, ᱞᱤᱝᱠ ᱟᱨᱵᱟᱝ ᱯᱷᱚᱱ ᱱᱚᱢᱵᱚᱨ) ᱞᱮᱠᱟ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ᱾ ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱠᱚ ᱥᱟᱱᱟᱢ ᱦᱚᱲ ᱞᱟᱹᱜᱤᱫ ᱠᱟᱱᱟ, ᱚᱱᱟᱛᱮ ᱱᱚᱶᱟ ᱠᱚ ᱵᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾</string>
+    <string name="train_share_problem_words">ᱚᱱᱟᱜ ᱧᱩᱛᱩᱢ ᱟᱨᱵᱟᱝ ᱛᱷᱚᱠ ᱧᱩᱛᱩᱢ ᱨᱮ ᱵᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱫᱟᱲᱮᱭᱟᱜ ᱟᱹᱲᱟᱹ ᱢᱮᱱᱟᱜᱼᱟ᱾ ᱧᱩᱛᱩᱢ ᱵᱚᱫᱚᱞ ᱢᱮ, ᱟᱨᱵᱟᱝ ᱮᱴᱟᱜ ᱧᱩᱛᱩᱢ ᱛᱮ ᱢᱚᱰᱮᱞ ᱥᱮᱪᱮᱫ ᱢᱮ᱾</string>
     <string name="train_share_problem_size">ᱱᱚᱶᱟ ᱢᱚᱰᱮᱞ ᱦᱟᱹᱴᱤᱧ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱰᱤ ᱢᱟᱨᱟᱝ ᱠᱟᱱᱟ (25 MB ᱠᱷᱚᱱ ᱡᱟᱹᱥᱛᱤ)᱾</string>
     <string name="train_msg_shared">ᱦᱟᱹᱴᱤᱧ ᱦᱩᱭᱮᱱᱟ᱾ ᱱᱤᱛᱚᱜ ᱡᱟᱦᱟᱸᱭ ᱦᱚᱸ ᱮᱴᱟᱜ ᱦᱚᱲ ᱦᱟᱹᱴᱤᱧ ᱟᱠᱟᱫ ᱢᱚᱰᱮᱞ ᱠᱷᱚᱱ ᱥᱮᱞᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ᱾</string>
     <string name="train_msg_added">ᱟᱢᱟᱜ ᱢᱚᱰᱮᱞ ᱨᱮ ᱥᱮᱞᱮᱫ ᱦᱩᱭᱮᱱᱟ᱾</string>
@@ -396,13 +396,9 @@
     <string name="train_msg_removed">ᱟᱨ ᱵᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱟᱠᱟᱱᱟ᱾</string>
     <string name="train_error_share">ᱢᱚᱰᱮᱞ ᱵᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱫᱟᱲᱮᱭᱟᱫᱟ᱾ ᱡᱚᱲᱟᱣ ᱧᱮᱞ ᱠᱟᱛᱮ ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ᱾</string>
     <string name="train_error_community">ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱴᱷᱮᱱ ᱵᱟᱝ ᱥᱮᱴᱮᱨ ᱫᱟᱲᱮᱭᱟᱫᱟ᱾ ᱡᱚᱲᱟᱣ ᱧᱮᱞ ᱠᱟᱛᱮ ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ᱾</string>
-    <plurals name="train_species_count">
-        <item quantity="one">%1$d ᱡᱟᱹᱛ</item>
-        <item quantity="two">%1$d ᱡᱟᱹᱛ</item>
-        <item quantity="other">%1$d ᱡᱟᱹᱛ</item>
-    </plurals>
-    <string name="train_knows_hint">ᱱᱚᱶᱟ ᱫᱚ ᱱᱚᱶᱟ ᱡᱟᱹᱛ ᱠᱚ ᱨᱮᱭᱟᱜ ᱜᱮ ᱧᱩᱛᱩᱢ ᱞᱟᱹᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾ ᱡᱟᱦᱟᱸ ᱫᱟᱨᱮ ᱫᱚ ᱱᱚᱶᱟ ᱠᱚ ᱵᱷᱤᱛᱨᱤ ᱵᱟᱝ ᱠᱟᱱᱟ ᱚᱱᱟ ᱦᱚᱸ ᱥᱮᱴᱮᱨ ᱥᱟᱦᱮᱫ ᱢᱤᱞᱟᱹᱣ ᱧᱟᱢᱟᱜᱼᱟ, ᱚᱱᱟᱛᱮ ᱯᱨᱚᱛᱤᱥᱚᱛ ᱧᱮᱞ ᱢᱮ᱾</string>
-    <string name="train_use_only">ᱱᱚᱶᱟ ᱢᱚᱰᱮᱞ ᱪᱤᱱᱦᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ, ᱢᱮᱱᱠᱷᱟᱱ ᱱᱚᱸᱰᱮ ᱟᱨᱦᱚᱸ ᱵᱟᱝ ᱥᱮᱪᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ: Herb Lens ᱠᱷᱚᱱ ᱵᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱞᱮᱱᱟ, ᱟᱨᱵᱟᱝ ᱢᱟᱨᱮ ᱵᱷᱟᱨᱥᱚᱱ ᱠᱷᱚᱱ ᱦᱟᱹᱴᱤᱧ ᱞᱮᱱᱟ᱾ ᱱᱟᱶᱟ Herb Lens ᱠᱷᱚᱱ ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱠᱚ ᱨᱮ ᱱᱟᱶᱟ ᱡᱟᱹᱛ ᱟᱨ ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾</string>
+    <string name="train_knows_hint">ᱱᱚᱶᱟ ᱫᱚ ᱱᱚᱶᱟ ᱛᱷᱚᱠ ᱠᱚ ᱜᱮ ᱵᱟᱰᱟᱭᱟ᱾ ᱮᱴᱟᱜ ᱡᱟᱦᱟᱱᱟᱜ ᱨᱮᱭᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱦᱚᱸ ᱱᱚᱶᱟ ᱠᱚ ᱵᱷᱤᱛᱨᱤ ᱢᱤᱫᱴᱟᱹᱝ ᱧᱟᱢᱟᱜᱼᱟ, ᱛᱤᱥ ᱛᱤᱥ 100% ᱥᱟᱶ᱾</string>
+    <string name="train_unfamiliar">ᱢᱚᱰᱮᱞ ᱡᱟᱦᱟᱸ ᱪᱤᱛᱟᱹᱨ ᱠᱚ ᱠᱷᱚᱱ ᱥᱮᱪᱮᱫ ᱟᱠᱟᱱᱟ, ᱱᱚᱶᱟ ᱫᱚ ᱚᱱᱟ ᱠᱚ ᱞᱮᱠᱟ ᱟᱹᱰᱤ ᱵᱟᱭ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ, ᱚᱱᱟᱛᱮ ᱚᱨᱡᱚ ᱵᱷᱩᱞ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾</string>
+    <string name="train_use_only">ᱱᱚᱶᱟ ᱢᱚᱰᱮᱞ ᱪᱤᱱᱦᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ, ᱢᱮᱱᱠᱷᱟᱱ ᱱᱚᱸᱰᱮ ᱟᱨᱦᱚᱸ ᱵᱟᱝ ᱥᱮᱪᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ: Herb Lens ᱠᱷᱚᱱ ᱵᱟᱝ ᱦᱟᱹᱴᱤᱧ ᱞᱮᱱᱟ, ᱟᱨᱵᱟᱝ ᱢᱟᱨᱮ ᱵᱷᱟᱨᱥᱚᱱ ᱠᱷᱚᱱ ᱦᱟᱹᱴᱤᱧ ᱞᱮᱱᱟ᱾ ᱱᱟᱶᱟ Herb Lens ᱠᱷᱚᱱ ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱠᱚ ᱨᱮ ᱱᱟᱶᱟ ᱛᱷᱚᱠ ᱟᱨ ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾</string>
 
     <!-- Tips on AI terms (InfoTip): a title and a plain explanation each -->
     <string name="term_ai_model">AI ᱢᱚᱰᱮᱞ</string>
@@ -414,9 +410,9 @@
     <string name="term_identify_modes">ᱡᱚᱛᱚ ᱧᱮᱞ ᱟᱨ ᱫᱟᱨᱮ ᱵᱟᱪᱷᱟᱣ</string>
     <string name="term_identify_modes_body">ᱡᱚᱛᱚ ᱧᱮᱞ ᱫᱚ ᱡᱚᱛᱚ ᱪᱤᱛᱟᱹᱨ ᱢᱤᱫ ᱫᱷᱟᱣ ᱛᱮ ᱪᱤᱱᱦᱟᱹᱣᱟ᱾ ᱫᱟᱨᱮ ᱵᱟᱪᱷᱟᱣ ᱫᱚ ᱯᱩᱭᱞᱩ ᱪᱤᱛᱟᱹᱨ ᱨᱮ ᱡᱚᱛᱚ ᱵᱷᱤᱱ ᱫᱟᱨᱮ ᱥᱮᱸᱫᱽᱨᱟ ᱧᱟᱢᱟ (ᱡᱤᱱᱤᱥ ᱥᱮᱸᱫᱽᱨᱟ) ᱟᱨ ᱴᱩᱯᱩᱞ ᱛᱮ ᱪᱤᱱᱦᱟᱹᱭᱟ, ᱛᱟᱭᱚᱢ ᱛᱮ ᱚᱱᱟ ᱫᱟᱨᱮ ᱜᱮ ᱪᱤᱱᱦᱟᱹᱣᱟ᱾ ᱟᱭᱢᱟ ᱫᱟᱨᱮ ᱧᱮᱞᱚᱜ ᱚᱠᱛᱚ ᱨᱮ ᱱᱚᱶᱟ ᱜᱚᱲᱚᱭᱟ᱾</string>
     <string name="term_base_model">ᱜᱩᱱ: ᱟᱢᱟᱜ ᱢᱚᱰᱮᱞ ᱪᱮᱫ ᱪᱮᱛᱟᱱ ᱨᱮ ᱛᱮᱭᱟᱨᱚᱜᱼᱟ</string>
-    <string name="term_base_model_body">ᱟᱢᱟᱜ ᱢᱚᱰᱮᱞ ᱫᱚ ᱢᱤᱫ ᱛᱮᱭᱟᱨ ᱪᱤᱛᱟᱹᱨ ᱢᱚᱰᱮᱞ ᱪᱮᱛᱟᱱ ᱨᱮ ᱛᱮᱭᱟᱨᱚᱜᱼᱟ, ᱡᱟᱦᱟᱸ ᱫᱚ ᱢᱟᱲᱟᱝ ᱠᱷᱚᱱ ᱜᱮ ᱥᱟᱫᱷᱟᱨᱚᱬ ᱨᱩᱯ, ᱨᱚᱝ ᱟᱨ ᱵᱩᱱᱟᱹᱣ ᱪᱤᱱᱦᱟᱹᱣᱟ᱾ ᱢᱩᱪᱟᱹᱫ ᱫᱷᱟᱯ ᱜᱮ, ᱟᱢᱟᱜ ᱡᱟᱹᱛ ᱠᱚ ᱵᱷᱤᱱ ᱵᱟᱰᱟᱭ, ᱟᱢᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱠᱷᱚᱱ ᱥᱮᱪᱮᱫᱚᱜᱼᱟ, ᱚᱱᱟᱛᱮ ᱛᱤᱱᱟᱹᱜ ᱜᱮᱞ ᱪᱤᱛᱟᱹᱨ ᱜᱮ ᱥᱟᱵᱟᱜᱼᱟ᱾ ᱡᱟᱹᱥᱛᱤ ᱴᱷᱤᱠ ᱫᱚ DINOv2 (Meta ᱠᱷᱚᱱ) ᱵᱮᱵᱷᱟᱨᱟ: ᱟᱹᱰᱤ ᱴᱷᱤᱠ, ᱢᱮᱱᱠᱷᱟᱱ ᱡᱚᱛᱚ ᱪᱤᱛᱟᱹᱨ ᱯᱟᱲᱦᱟᱣ ᱨᱮ ᱡᱟᱹᱥᱛᱤ ᱚᱠᱛᱚ ᱞᱟᱜᱟᱜᱼᱟ (ᱱᱟᱶᱟ iPhone ᱨᱮ ᱡᱚᱥ ᱥᱮᱠᱮᱸᱰ ᱨᱮᱭᱟᱜ ᱜᱮᱞ ᱦᱟᱹᱴᱤᱧ, ᱛᱟᱞᱟ ᱫᱚᱨᱡᱟ ᱯᱷᱚᱱ ᱨᱮ ᱡᱚᱥ ᱢᱤᱫ ᱥᱮᱠᱮᱸᱰ), ᱟᱨ ᱯᱩᱭᱞᱩ ᱫᱷᱟᱣ 23 MB ᱰᱟᱣᱩᱱᱞᱚᱰ ᱞᱟᱹᱠᱛᱤᱭᱟ᱾ ᱞᱚᱜᱚᱱ ᱫᱚ ᱦᱩᱰᱤᱧ MobileNet (Google ᱨᱮᱭᱟᱜ MediaPipe ᱠᱷᱚᱱ) ᱵᱮᱵᱷᱟᱨᱟ: ᱞᱚᱜᱚᱱ, ᱠᱚᱢ ᱴᱷᱤᱠ᱾ ᱞᱟᱦᱟ ᱨᱮ ᱥᱚᱢᱟᱱ ᱟᱨᱵᱟᱝ ᱡᱟᱹᱥᱛᱤ ᱵᱮᱥ ᱛᱮ ᱛᱮᱭᱟᱨ ᱢᱚᱰᱮᱞ ᱠᱚ ᱫᱚ ᱡᱟᱦᱟᱸ ᱢᱟᱨᱟᱝ MobileNet ᱛᱮ ᱛᱮᱭᱟᱨ ᱞᱮᱱᱟ ᱚᱱᱟ ᱜᱮ ᱫᱚᱦᱚᱭᱟ᱾</string>
+    <string name="term_base_model_body">ᱟᱢᱟᱜ ᱢᱚᱰᱮᱞ ᱫᱚ ᱢᱤᱫ ᱛᱮᱭᱟᱨ ᱪᱤᱛᱟᱹᱨ ᱢᱚᱰᱮᱞ ᱪᱮᱛᱟᱱ ᱨᱮ ᱛᱮᱭᱟᱨᱚᱜᱼᱟ, ᱡᱟᱦᱟᱸ ᱫᱚ ᱢᱟᱲᱟᱝ ᱠᱷᱚᱱ ᱜᱮ ᱥᱟᱫᱷᱟᱨᱚᱬ ᱨᱩᱯ, ᱨᱚᱝ ᱟᱨ ᱵᱩᱱᱟᱹᱣ ᱪᱤᱱᱦᱟᱹᱣᱟ᱾ ᱢᱩᱪᱟᱹᱫ ᱫᱷᱟᱯ ᱜᱮ, ᱟᱢᱟᱜ ᱛᱷᱚᱠ ᱠᱚ ᱵᱷᱤᱱ ᱵᱟᱰᱟᱭ, ᱟᱢᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱠᱷᱚᱱ ᱥᱮᱪᱮᱫᱚᱜᱼᱟ, ᱚᱱᱟᱛᱮ ᱛᱤᱱᱟᱹᱜ ᱜᱮᱞ ᱪᱤᱛᱟᱹᱨ ᱜᱮ ᱥᱟᱵᱟᱜᱼᱟ᱾ ᱡᱟᱹᱥᱛᱤ ᱴᱷᱤᱠ ᱫᱚ DINOv2 (Meta ᱠᱷᱚᱱ) ᱵᱮᱵᱷᱟᱨᱟ: ᱟᱹᱰᱤ ᱴᱷᱤᱠ, ᱢᱮᱱᱠᱷᱟᱱ ᱡᱚᱛᱚ ᱪᱤᱛᱟᱹᱨ ᱯᱟᱲᱦᱟᱣ ᱨᱮ ᱡᱟᱹᱥᱛᱤ ᱚᱠᱛᱚ ᱞᱟᱜᱟᱜᱼᱟ (ᱱᱟᱶᱟ iPhone ᱨᱮ ᱡᱚᱥ ᱥᱮᱠᱮᱸᱰ ᱨᱮᱭᱟᱜ ᱜᱮᱞ ᱦᱟᱹᱴᱤᱧ, ᱛᱟᱞᱟ ᱫᱚᱨᱡᱟ ᱯᱷᱚᱱ ᱨᱮ ᱡᱚᱥ ᱢᱤᱫ ᱥᱮᱠᱮᱸᱰ), ᱟᱨ ᱯᱩᱭᱞᱩ ᱫᱷᱟᱣ 23 MB ᱰᱟᱣᱩᱱᱞᱚᱰ ᱞᱟᱹᱠᱛᱤᱭᱟ᱾ ᱞᱚᱜᱚᱱ ᱫᱚ ᱦᱩᱰᱤᱧ MobileNet (Google ᱨᱮᱭᱟᱜ MediaPipe ᱠᱷᱚᱱ) ᱵᱮᱵᱷᱟᱨᱟ: ᱞᱚᱜᱚᱱ, ᱠᱚᱢ ᱴᱷᱤᱠ᱾ ᱞᱟᱦᱟ ᱨᱮ ᱥᱚᱢᱟᱱ ᱟᱨᱵᱟᱝ ᱡᱟᱹᱥᱛᱤ ᱵᱮᱥ ᱛᱮ ᱛᱮᱭᱟᱨ ᱢᱚᱰᱮᱞ ᱠᱚ ᱫᱚ ᱡᱟᱦᱟᱸ ᱢᱟᱨᱟᱝ MobileNet ᱛᱮ ᱛᱮᱭᱟᱨ ᱞᱮᱱᱟ ᱚᱱᱟ ᱜᱮ ᱫᱚᱦᱚᱭᱟ᱾</string>
     <string name="term_training">ᱥᱮᱪᱮᱫ</string>
-    <string name="term_training_body">ᱧᱮᱞ ᱠᱷᱚᱱ ᱢᱚᱰᱮᱞ ᱥᱮᱪᱮᱫ᱾ ᱟᱢ ᱡᱟᱹᱛ ᱞᱮᱠᱟᱛᱮ ᱥᱟᱡᱟᱣ ᱪᱤᱛᱟᱹᱨ ᱮᱢᱟ ᱢᱮ; ᱫᱷᱟᱣ ᱯᱤᱪᱷᱤ, ᱵᱷᱤᱱ ᱵᱟᱰᱟᱭ ᱫᱷᱟᱹᱵᱤᱡ ᱟᱡ ᱜᱮ ᱥᱟᱡᱟᱣᱚᱜᱼᱟ᱾ ᱱᱚᱸᱰᱮ ᱡᱚᱛᱚ ᱟᱢᱟᱜ ᱥᱟᱫᱷᱚᱱ ᱨᱮ ᱦᱩᱭᱩᱜᱼᱟ, ᱟᱨ ᱟᱢᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱵᱟᱝ ᱟᱯᱞᱚᱰᱚᱜᱼᱟ᱾</string>
+    <string name="term_training_body">ᱧᱮᱞ ᱠᱷᱚᱱ ᱢᱚᱰᱮᱞ ᱥᱮᱪᱮᱫ᱾ ᱟᱢ ᱛᱷᱚᱠ ᱞᱮᱠᱟᱛᱮ ᱥᱟᱡᱟᱣ ᱪᱤᱛᱟᱹᱨ ᱮᱢᱟ ᱢᱮ; ᱫᱷᱟᱣ ᱯᱤᱪᱷᱤ, ᱵᱷᱤᱱ ᱵᱟᱰᱟᱭ ᱫᱷᱟᱹᱵᱤᱡ ᱟᱡ ᱜᱮ ᱥᱟᱡᱟᱣᱚᱜᱼᱟ᱾ ᱱᱚᱸᱰᱮ ᱡᱚᱛᱚ ᱟᱢᱟᱜ ᱥᱟᱫᱷᱚᱱ ᱨᱮ ᱦᱩᱭᱩᱜᱼᱟ, ᱟᱨ ᱟᱢᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱵᱟᱝ ᱟᱯᱞᱚᱰᱚᱜᱼᱟ᱾</string>
     <string name="term_round">ᱫᱷᱟᱣ (epoch)</string>
     <string name="term_round_body">ᱡᱚᱛᱚ ᱥᱮᱪᱮᱫ ᱪᱤᱛᱟᱹᱨ ᱛᱷᱟᱹᱠᱩᱨ ᱢᱤᱫ ᱫᱷᱟᱣ ᱪᱟᱞᱟᱜ᱾ ᱡᱚᱛᱚ ᱫᱷᱟᱣ ᱛᱟᱭᱚᱢ ᱢᱚᱰᱮᱞ ᱫᱚ ᱥᱟᱹᱠᱷᱤ ᱪᱤᱛᱟᱹᱨ ᱨᱮ ᱧᱮᱞ ᱧᱟᱢᱚᱜᱼᱟ᱾ ᱵᱮᱥ ᱦᱩᱭ ᱵᱚᱸᱫᱚ ᱞᱮᱱᱠᱷᱟᱱ, ᱟᱨᱵᱟᱝ ᱡᱟᱹᱥᱛᱤ ᱠᱷᱚᱱ ᱡᱟᱹᱥᱛᱤ ᱫᱷᱟᱣ ᱨᱮ ᱥᱮᱪᱮᱫ ᱛᱷᱤᱨᱚᱜᱼᱟ᱾</string>
     <string name="term_checking_photos">ᱥᱟᱹᱠᱷᱤ ᱪᱤᱛᱟᱹᱨ (ᱵᱷᱮᱞᱤᱰᱮᱥᱚᱱ)</string>
@@ -426,9 +422,9 @@
     <string name="term_loss">ᱵᱷᱩᱞ (loss)</string>
     <string name="term_loss_body">ᱢᱚᱰᱮᱞ ᱨᱮᱭᱟᱜ ᱛᱮᱞᱟ ᱪᱮᱫ ᱞᱮᱠᱟ ᱵᱷᱩᱞ ᱠᱟᱱᱟ ᱚᱱᱟ ᱨᱮᱭᱟᱜ ᱞᱮᱠᱷᱟ, ᱪᱮᱫ ᱞᱮᱠᱟ ᱥᱟᱹᱨᱤ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ ᱚᱱᱟ ᱦᱚᱸ ᱧᱮᱞ ᱠᱟᱛᱮ᱾ ᱠᱚᱢ ᱜᱮ ᱵᱮᱥ᱾ ᱡᱩᱫᱤ ᱥᱮᱪᱮᱫ ᱪᱤᱛᱟᱹᱨ ᱨᱮᱭᱟᱜ ᱵᱷᱩᱞ ᱞᱟᱛᱟᱨ ᱟᱹᱫᱤᱜ ᱠᱟᱱᱟ ᱟᱨ ᱥᱟᱹᱠᱷᱤ ᱪᱤᱛᱟᱹᱨ ᱨᱮᱭᱟᱜ ᱵᱷᱩᱞ ᱨᱟᱠᱟᱵ ᱠᱟᱱᱟ, ᱢᱚᱰᱮᱞ ᱫᱚ ᱥᱮᱪᱮᱫ ᱵᱚᱫᱚᱞ ᱛᱮ ᱟᱡᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱩᱭᱦᱟᱹᱨ ᱫᱚᱦᱚ ᱮᱫᱟ (overfitting)᱾</string>
     <string name="term_confusion">ᱵᱟᱝ ᱵᱷᱤᱱ ᱢᱮᱴᱨᱤᱠᱥ</string>
-    <string name="term_confusion_body">ᱯᱚᱨᱤᱠᱷᱭᱟ ᱪᱤᱛᱟᱹᱨ ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱴᱮᱵᱩᱞ᱾ ᱡᱚᱛᱚ ᱜᱟᱨ ᱫᱚ ᱪᱤᱛᱟᱹᱨ ᱥᱟᱹᱨᱤ ᱛᱮ ᱡᱟᱦᱟᱸ ᱡᱟᱹᱛ ᱩᱫᱩᱜᱟ; ᱡᱚᱛᱚ ᱛᱷᱟᱢ ᱫᱚ ᱢᱚᱰᱮᱞ ᱡᱟᱦᱟᱸ ᱡᱟᱹᱛ ᱞᱟᱹᱭ ᱞᱮᱫᱟ᱾ ᱛᱮᱨᱪᱷᱟ ᱜᱟᱨ ᱨᱮᱭᱟᱜ ᱞᱮᱠᱷᱟ ᱫᱚ ᱴᱷᱤᱠ ᱛᱮᱞᱟ ᱠᱟᱱᱟ; ᱮᱴᱟᱜ ᱠᱚ ᱫᱚ ᱚᱠᱟ ᱡᱟᱹᱛ ᱠᱚ ᱵᱟᱝ ᱵᱷᱤᱱ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱚᱱᱟ ᱩᱫᱩᱜᱟ᱾</string>
+    <string name="term_confusion_body">ᱯᱚᱨᱤᱠᱷᱭᱟ ᱪᱤᱛᱟᱹᱨ ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱴᱮᱵᱩᱞ᱾ ᱡᱚᱛᱚ ᱜᱟᱨ ᱫᱚ ᱪᱤᱛᱟᱹᱨ ᱥᱟᱹᱨᱤ ᱛᱮ ᱡᱟᱦᱟᱸ ᱛᱷᱚᱠ ᱩᱫᱩᱜᱟ; ᱡᱚᱛᱚ ᱛᱷᱟᱢ ᱫᱚ ᱢᱚᱰᱮᱞ ᱡᱟᱦᱟᱸ ᱛᱷᱚᱠ ᱞᱟᱹᱭ ᱞᱮᱫᱟ᱾ ᱛᱮᱨᱪᱷᱟ ᱜᱟᱨ ᱨᱮᱭᱟᱜ ᱞᱮᱠᱷᱟ ᱫᱚ ᱴᱷᱤᱠ ᱛᱮᱞᱟ ᱠᱟᱱᱟ; ᱮᱴᱟᱜ ᱠᱚ ᱫᱚ ᱚᱠᱟ ᱛᱷᱚᱠ ᱠᱚ ᱵᱟᱝ ᱵᱷᱤᱱ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱚᱱᱟ ᱩᱫᱩᱜᱟ᱾</string>
     <string name="term_continual">ᱞᱮᱠᱷᱟ, ᱢᱟᱨᱮ ᱠᱚ ᱫᱚᱦᱚ ᱟᱨᱵᱟᱝ ᱡᱚᱛᱚ ᱫᱚᱦᱲᱟ ᱥᱮᱪᱮᱫ</string>
-    <string name="term_continual_body">ᱞᱮᱠᱷᱟ ᱫᱚ ᱡᱚᱛᱚ ᱪᱤᱛᱟᱹᱨ ᱠᱷᱚᱱ ᱢᱚᱰᱮᱞ ᱛᱮᱭᱟᱨᱟ: ᱡᱚᱛᱚ ᱡᱟᱹᱛ ᱨᱮᱭᱟᱜ ᱥᱚᱢᱟᱱ ᱪᱤᱛᱟᱹᱨ, ᱟᱨ ᱪᱤᱛᱟᱹᱨ ᱠᱚ ᱪᱮᱫ ᱞᱮᱠᱟ ᱵᱷᱤᱱ ᱦᱩᱭᱩᱜᱼᱟ, ᱡᱚᱛᱚ ᱡᱟᱹᱛ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ᱾ ᱥᱮᱪᱮᱫ ᱫᱷᱟᱣ ᱵᱟᱹᱱᱩᱜᱼᱟ, ᱚᱱᱟᱛᱮ ᱢᱤᱫ ᱴᱤᱡᱽ ᱜᱮ ᱞᱟᱜᱟᱜᱼᱟ, ᱡᱟᱦᱟᱸ ᱚᱠᱛᱚ ᱦᱚᱸ ᱵᱟᱝ ᱦᱤᱲᱤᱧᱟ, ᱟᱨ ᱟᱞᱮᱭᱟᱜ ᱯᱚᱨᱤᱠᱷᱭᱟ ᱨᱮ ᱡᱟᱹᱥᱛᱤ ᱴᱷᱤᱠ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ᱾ ᱛᱟᱭᱚᱢ ᱛᱮ ᱡᱟᱹᱛ ᱟᱨᱵᱟᱝ ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱚᱠᱛᱚ ᱨᱮ, ᱢᱟᱨᱮ ᱠᱚ ᱫᱚᱦᱚ ᱫᱚ ᱱᱟᱶᱟ ᱪᱤᱛᱟᱹᱨ ᱟᱨ ᱢᱟᱨᱮ ᱪᱤᱛᱟᱹᱨ ᱨᱮᱭᱟᱜ ᱛᱤᱱᱟᱹᱜ ᱥᱟᱶ ᱥᱮᱪᱮᱫᱟ, ᱚᱱᱟᱛᱮ ᱞᱚᱜᱚᱱ ᱟᱨ ᱡᱟᱦᱟᱸ ᱵᱟᱰᱟᱭ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ ᱚᱱᱟ ᱵᱟᱝ ᱦᱤᱲᱤᱧᱟ (ᱞᱟᱜᱟᱛᱟᱨ ᱥᱮᱪᱮᱫ)᱾ ᱡᱚᱛᱚ ᱫᱚᱦᱲᱟ ᱥᱮᱪᱮᱫ ᱫᱚ ᱡᱚᱛᱚ ᱪᱤᱛᱟᱹᱨ ᱠᱷᱚᱱ ᱫᱚᱦᱲᱟ ᱮᱦᱚᱵᱟ: ᱵᱟᱹᱲᱤ, ᱢᱤᱫ ᱢᱤᱫ ᱫᱷᱟᱣ ᱛᱤᱱᱟᱹᱜ ᱡᱟᱹᱥᱛᱤ ᱴᱷᱤᱠ᱾</string>
+    <string name="term_continual_body">ᱞᱮᱠᱷᱟ ᱫᱚ ᱡᱚᱛᱚ ᱪᱤᱛᱟᱹᱨ ᱠᱷᱚᱱ ᱢᱚᱰᱮᱞ ᱛᱮᱭᱟᱨᱟ: ᱡᱚᱛᱚ ᱛᱷᱚᱠ ᱨᱮᱭᱟᱜ ᱥᱚᱢᱟᱱ ᱪᱤᱛᱟᱹᱨ, ᱟᱨ ᱪᱤᱛᱟᱹᱨ ᱠᱚ ᱪᱮᱫ ᱞᱮᱠᱟ ᱵᱷᱤᱱ ᱦᱩᱭᱩᱜᱼᱟ, ᱡᱚᱛᱚ ᱛᱷᱚᱠ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ᱾ ᱥᱮᱪᱮᱫ ᱫᱷᱟᱣ ᱵᱟᱹᱱᱩᱜᱼᱟ, ᱚᱱᱟᱛᱮ ᱢᱤᱫ ᱴᱤᱡᱽ ᱜᱮ ᱞᱟᱜᱟᱜᱼᱟ, ᱡᱟᱦᱟᱸ ᱚᱠᱛᱚ ᱦᱚᱸ ᱵᱟᱝ ᱦᱤᱲᱤᱧᱟ, ᱟᱨ ᱟᱞᱮᱭᱟᱜ ᱯᱚᱨᱤᱠᱷᱭᱟ ᱨᱮ ᱡᱟᱹᱥᱛᱤ ᱴᱷᱤᱠ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ᱾ ᱛᱟᱭᱚᱢ ᱛᱮ ᱛᱷᱚᱠ ᱟᱨᱵᱟᱝ ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ ᱚᱠᱛᱚ ᱨᱮ, ᱢᱟᱨᱮ ᱠᱚ ᱫᱚᱦᱚ ᱫᱚ ᱱᱟᱶᱟ ᱪᱤᱛᱟᱹᱨ ᱟᱨ ᱢᱟᱨᱮ ᱪᱤᱛᱟᱹᱨ ᱨᱮᱭᱟᱜ ᱛᱤᱱᱟᱹᱜ ᱥᱟᱶ ᱥᱮᱪᱮᱫᱟ, ᱚᱱᱟᱛᱮ ᱞᱚᱜᱚᱱ ᱟᱨ ᱡᱟᱦᱟᱸ ᱵᱟᱰᱟᱭ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ ᱚᱱᱟ ᱵᱟᱝ ᱦᱤᱲᱤᱧᱟ (ᱞᱟᱜᱟᱛᱟᱨ ᱥᱮᱪᱮᱫ)᱾ ᱡᱚᱛᱚ ᱫᱚᱦᱲᱟ ᱥᱮᱪᱮᱫ ᱫᱚ ᱡᱚᱛᱚ ᱪᱤᱛᱟᱹᱨ ᱠᱷᱚᱱ ᱫᱚᱦᱲᱟ ᱮᱦᱚᱵᱟ: ᱵᱟᱹᱲᱤ, ᱢᱤᱫ ᱢᱤᱫ ᱫᱷᱟᱣ ᱛᱤᱱᱟᱹᱜ ᱡᱟᱹᱥᱛᱤ ᱴᱷᱤᱠ᱾</string>
     <string name="term_learning_rate">ᱥᱮᱪᱮᱫ ᱦᱟᱨ</string>
     <string name="term_learning_rate_body">ᱢᱚᱰᱮᱞ ᱡᱚᱛᱚ ᱫᱷᱟᱣ ᱟᱡ ᱠᱚ ᱴᱷᱤᱠ ᱚᱠᱛᱚ ᱨᱮ ᱪᱮᱫ ᱢᱟᱨᱟᱝ ᱫᱷᱟᱯ ᱦᱟᱛᱟᱣᱟ᱾ ᱟᱹᱰᱤ ᱡᱟᱹᱥᱛᱤ ᱠᱷᱟᱱ ᱵᱟᱝ ᱛᱷᱤᱨ ᱛᱮ ᱫᱩᱲᱩᱵᱚᱜᱼᱟ; ᱟᱹᱰᱤ ᱠᱚᱢ ᱠᱷᱟᱱ ᱟᱹᱰᱤ ᱞᱟᱦᱟᱭ ᱥᱮᱪᱮᱫᱚᱜᱼᱟ᱾</string>
     <string name="term_batch_size">ᱵᱮᱪ ᱢᱟᱯ</string>
@@ -441,10 +437,10 @@
     <string name="term_seed_body">ᱥᱮᱪᱮᱫ ᱨᱮᱭᱟᱜ ᱟᱡ ᱛᱮ ᱵᱟᱪᱷᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱮᱦᱚᱵ ᱞᱮᱠᱷᱟ, ᱡᱮᱞᱮᱠᱟ ᱚᱠᱟ ᱪᱤᱛᱟᱹᱨ ᱠᱚ ᱟᱲᱟᱜᱚᱜᱼᱟ᱾ ᱢᱤᱫ ᱵᱤᱪᱷᱟᱹ ᱟᱨ ᱢᱤᱫ ᱪᱤᱛᱟᱹᱨ ᱫᱚ ᱢᱤᱫ ᱢᱚᱰᱮᱞ ᱮᱢᱟ, ᱚᱱᱟᱛᱮ ᱚᱨᱡᱚ ᱫᱚᱦᱲᱟ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾</string>
     <string name="term_hidden_layer">ᱩᱠᱩ ᱛᱷᱟᱠ</string>
     <string name="term_hidden_layer_body">ᱵᱩᱱᱤᱭᱟᱹᱫ ᱢᱚᱰᱮᱞ ᱟᱨ ᱛᱮᱞᱟ ᱛᱟᱞᱟ ᱨᱮ ᱭᱩᱱᱤᱴ ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱵᱟᱹᱲᱛᱤ ᱛᱷᱟᱠ, ᱡᱟᱦᱟᱸ ᱫᱚ ᱢᱚᱰᱮᱞ ᱡᱟᱹᱥᱛᱤ ᱡᱚᱴᱤᱞ ᱵᱷᱤᱱ ᱥᱮᱪᱮᱫ ᱞᱟᱹᱜᱤᱫ ᱜᱚᱲᱚᱭᱟ᱾ 0 ᱨᱮᱭᱟᱜ ᱢᱮᱱᱮᱛ ᱵᱟᱹᱱᱩᱜ: ᱟᱞᱜᱟ, ᱞᱚᱜᱚᱱ ᱟᱨ ᱡᱟᱹᱥᱛᱤ ᱫᱷᱟᱣ ᱥᱟᱵᱟᱜᱼᱟ᱾</string>
-    <string name="term_class_balance">ᱡᱟᱹᱛ ᱥᱚᱢᱟᱱ</string>
-    <string name="term_class_balance_body">ᱛᱤᱱᱟᱹᱜ ᱡᱟᱹᱛ ᱨᱮ ᱟᱹᱰᱤ ᱠᱚᱢ ᱪᱤᱛᱟᱹᱨ ᱛᱟᱦᱮᱸ ᱞᱮᱱᱠᱷᱟᱱ, ᱢᱚᱰᱮᱞ ᱫᱚ ᱮᱴᱟᱜ ᱠᱚ ᱥᱮᱫ ᱜᱮ ᱡᱷᱩᱠᱟᱹᱣᱚᱜᱼᱟ᱾ ᱥᱚᱢᱟᱱ ᱫᱚ ᱠᱚᱢ ᱧᱟᱢᱚᱜ ᱡᱟᱹᱛ ᱨᱮᱭᱟᱜ ᱡᱚᱛᱚ ᱪᱤᱛᱟᱹᱨ ᱡᱟᱹᱥᱛᱤ ᱞᱮᱠᱷᱟᱭᱟ, ᱡᱮᱢᱚᱱ ᱡᱚᱛᱚ ᱡᱟᱹᱛ ᱨᱮᱭᱟᱜ ᱥᱚᱢᱟᱱ ᱵᱚᱡᱷ ᱛᱟᱦᱮᱸ᱾</string>
+    <string name="term_class_balance">ᱛᱷᱚᱠ ᱥᱚᱢᱟᱱ</string>
+    <string name="term_class_balance_body">ᱛᱤᱱᱟᱹᱜ ᱛᱷᱚᱠ ᱨᱮ ᱟᱹᱰᱤ ᱠᱚᱢ ᱪᱤᱛᱟᱹᱨ ᱛᱟᱦᱮᱸ ᱞᱮᱱᱠᱷᱟᱱ, ᱢᱚᱰᱮᱞ ᱫᱚ ᱮᱴᱟᱜ ᱠᱚ ᱥᱮᱫ ᱜᱮ ᱡᱷᱩᱠᱟᱹᱣᱚᱜᱼᱟ᱾ ᱥᱚᱢᱟᱱ ᱫᱚ ᱠᱚᱢ ᱧᱟᱢᱚᱜ ᱛᱷᱚᱠ ᱨᱮᱭᱟᱜ ᱡᱚᱛᱚ ᱪᱤᱛᱟᱹᱨ ᱡᱟᱹᱥᱛᱤ ᱞᱮᱠᱷᱟᱭᱟ, ᱡᱮᱢᱚᱱ ᱡᱚᱛᱚ ᱛᱷᱚᱠ ᱨᱮᱭᱟᱜ ᱥᱚᱢᱟᱱ ᱵᱚᱡᱷ ᱛᱟᱦᱮᱸ᱾</string>
     <string name="term_tflite">TensorFlow Lite ᱯᱷᱟᱭᱤᱞ (.tflite)</string>
-    <string name="term_tflite_body">ᱯᱷᱚᱱ ᱟᱨ ᱮᱴᱟᱜ ᱦᱩᱰᱤᱧ ᱥᱟᱫᱷᱚᱱ ᱨᱮ ᱪᱟᱞᱟᱜ AI ᱢᱚᱰᱮᱞ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱫᱷᱟᱨᱚᱬ ᱯᱷᱟᱭᱤᱞ ᱨᱩᱯ᱾ ᱱᱚᱶᱟ ᱞᱮᱠᱟᱛᱮ ᱥᱟᱺᱪᱟᱣ ᱢᱚᱰᱮᱞ, ᱵᱷᱤᱛᱨᱤ ᱨᱮ ᱡᱟᱹᱛ ᱛᱟᱹᱞᱤᱠᱟᱹ ᱥᱟᱶ, Med Herb Lens ᱜᱮ ᱵᱟᱝ, TensorFlow Lite ᱢᱚᱰᱮᱞ ᱪᱟᱞᱟᱜ ᱮᱴᱟᱜ ᱮᱯ ᱠᱚ ᱨᱮ ᱦᱚᱸ ᱠᱟᱹᱢᱤᱭᱟ᱾</string>
+    <string name="term_tflite_body">ᱯᱷᱚᱱ ᱟᱨ ᱮᱴᱟᱜ ᱦᱩᱰᱤᱧ ᱥᱟᱫᱷᱚᱱ ᱨᱮ ᱪᱟᱞᱟᱜ AI ᱢᱚᱰᱮᱞ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱫᱷᱟᱨᱚᱬ ᱯᱷᱟᱭᱤᱞ ᱨᱩᱯ᱾ ᱱᱚᱶᱟ ᱞᱮᱠᱟᱛᱮ ᱥᱟᱺᱪᱟᱣ ᱢᱚᱰᱮᱞ, ᱵᱷᱤᱛᱨᱤ ᱨᱮ ᱛᱷᱚᱠ ᱛᱟᱹᱞᱤᱠᱟᱹ ᱥᱟᱶ, Med Herb Lens ᱜᱮ ᱵᱟᱝ, TensorFlow Lite ᱢᱚᱰᱮᱞ ᱪᱟᱞᱟᱜ ᱮᱴᱟᱜ ᱮᱯ ᱠᱚ ᱨᱮ ᱦᱚᱸ ᱠᱟᱹᱢᱤᱭᱟ᱾</string>
     <string name="term_hugging_face">Hugging Face</string>
     <string name="term_hugging_face_body">ᱢᱤᱫ ᱥᱟᱱᱟᱢ ᱦᱚᱲ ᱞᱟᱹᱜᱤᱫ ᱣᱮᱵᱥᱟᱭᱤᱴ ᱡᱟᱦᱟᱸ ᱨᱮ ᱠᱷᱚᱡᱤᱭᱟᱹ ᱟᱨ ᱰᱮᱵᱷᱞᱚᱯᱟᱨ ᱠᱚ AI ᱢᱚᱰᱮᱞ ᱠᱚ ᱦᱟᱹᱴᱤᱧᱟ᱾ ᱚᱱᱰᱮ ᱪᱷᱟᱯᱟ ᱛᱮ ᱮᱴᱟᱜ ᱦᱚᱲ ᱟᱢᱟᱜ ᱢᱚᱰᱮᱞ ᱧᱟᱢ, ᱰᱟᱣᱩᱱᱞᱚᱰ ᱟᱨ ᱥᱟᱹᱠᱷᱭᱟᱹᱛ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱚᱣᱟ᱾</string>
     <string name="tip_open">ᱱᱚᱶᱟ ᱪᱮᱫ ᱠᱟᱱᱟ: %1$s?</string>
@@ -452,7 +448,7 @@
     <string name="details_map_note">ᱪᱤᱛᱟᱹᱨ ᱨᱮᱭᱟᱜ ᱡᱟᱭᱜᱟ ᱫᱚ ᱦᱟᱹᱴᱤᱧ ᱟᱠᱟᱫ ᱦᱚᱲ ᱠᱚ ᱠᱷᱚᱱ ᱦᱮᱡᱚᱜᱼᱟ ᱟᱨ ᱵᱟᱝ ᱧᱮᱞ ᱧᱟᱢ ᱟᱠᱟᱱᱟ, ᱚᱱᱟᱛᱮ ᱴᱷᱤᱠ ᱵᱟᱝ ᱦᱚᱸ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾</string>
     <string name="train_intro_title">ᱥᱮᱪᱮᱫ ᱫᱚ ᱪᱮᱫ ᱞᱟᱹᱜᱤᱫ?</string>
     <string name="train_intro_body">ᱥᱮᱪᱮᱫ ᱫᱚ ᱟᱢᱟᱜ ᱟᱡᱟᱜ AI ᱢᱚᱰᱮᱞ ᱛᱮᱭᱟᱨᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱟᱢ ᱵᱟᱪᱷᱟᱣ ᱟᱠᱟᱫ ᱡᱤᱱᱤᱥ ᱠᱚ ᱵᱷᱤᱱ ᱵᱟᱰᱟᱭᱟ, ᱟᱢᱟᱜ ᱟᱡᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱠᱷᱚᱱ ᱥᱮᱪᱮᱫ ᱠᱟᱛᱮ᱾ ᱱᱚᱶᱟ ᱫᱚ ᱨᱟᱱ ᱫᱟᱨᱮ ᱞᱟᱹᱜᱤᱫ ᱜᱮ ᱵᱟᱝ: ᱡᱟᱦᱟᱸ ᱦᱟᱹᱴᱤᱧ ᱨᱮ ᱪᱤᱛᱟᱹᱨ ᱛᱮ ᱡᱤᱱᱤᱥ ᱵᱷᱤᱱ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱚᱱᱰᱮ ᱠᱟᱹᱢᱤᱭᱟ, ᱡᱮᱞᱮᱠᱟ ᱪᱟᱥ (ᱡᱮᱞᱮᱠᱟ ᱦᱟᱨᱟ ᱟᱠᱟᱱ ᱴᱚᱢᱟᱴᱚ ᱨᱮᱭᱟᱜ ᱜᱩᱱ ᱦᱟᱹᱴᱤᱧ), ᱵᱤᱨ ᱨᱩᱠᱷᱤᱭᱟᱹ, ᱡᱤᱣᱤ ᱨᱩᱠᱷᱤᱭᱟᱹ (ᱠᱤᱲᱟ, ᱨᱩᱣᱟᱹ ᱟᱨᱵᱟᱝ ᱦᱟᱥᱟ ᱥᱟᱠᱟᱢ ᱪᱤᱱᱦᱟᱹᱣ), ᱟᱨᱵᱟᱝ ᱨᱟᱱ ᱥᱟᱹᱦᱤᱛ ᱨᱮᱭᱟᱜ ᱥᱮᱪᱮᱫ ᱟᱨ ᱠᱷᱚᱡ᱾ ᱥᱮᱪᱮᱫ ᱫᱚ ᱱᱚᱶᱟ ᱥᱟᱫᱷᱚᱱ ᱨᱮ ᱪᱟᱞᱟᱜᱼᱟ᱾\n\nᱱᱤᱛᱚᱜ ᱫᱚ ᱪᱤᱛᱟᱹᱨ ᱦᱟᱹᱴᱤᱧ ᱦᱟᱹᱴᱤᱧ ᱢᱚᱰᱮᱞ ᱜᱮ ᱛᱮᱭᱟᱨᱟ: ᱢᱤᱫ ᱢᱚᱰᱮᱞ ᱡᱟᱦᱟᱸ ᱞᱟᱹᱭᱟ ᱪᱤᱛᱟᱹᱨ ᱫᱚ ᱟᱢᱟᱜ ᱚᱠᱟ ᱦᱟᱹᱴᱤᱧ (ᱡᱟᱹᱛ, ᱜᱩᱱ, ᱦᱟᱞᱟᱛ) ᱩᱫᱩᱜᱟ᱾ ᱟᱢ ᱥᱮᱪᱮᱫ ᱟᱠᱟᱫ ᱢᱚᱰᱮᱞ ᱠᱚ ᱫᱚ ᱥᱮᱪᱮᱫ ᱟᱨ ᱠᱷᱚᱡ ᱞᱟᱹᱜᱤᱫ ᱠᱟᱱᱟ: ᱵᱟᱹᱲᱤᱡ ᱦᱚᱲ ᱞᱟᱹᱠᱛᱤ ᱟᱠᱟᱱ ᱵᱤᱪᱟᱹᱨ ᱨᱮ, ᱡᱮᱞᱮᱠᱟ ᱨᱩᱣᱟᱹ ᱪᱤᱱᱦᱟᱹᱣ ᱟᱨᱵᱟᱝ ᱡᱚᱢᱟᱜ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱢᱮᱱᱟᱜᱼᱟ ᱥᱮ ᱵᱟᱝ, ᱚᱱᱟ ᱠᱚ ᱪᱮᱛᱟᱱ ᱨᱮ ᱜᱮ ᱟᱞᱚᱢ ᱯᱟᱹᱛᱭᱟᱹᱣᱟ᱾</string>
-    <string name="train_intro_steps">ᱢᱚᱰᱮᱞ ᱧᱩᱛᱩᱢ ᱫᱚᱦᱚᱭ ᱢᱮ, ᱡᱚᱛᱚ ᱦᱟᱹᱴᱤᱧ ᱚᱱᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱥᱟᱶ ᱥᱮᱞᱮᱫ ᱢᱮ, ᱥᱮᱪᱮᱫ ᱢᱮ, ᱛᱟᱭᱚᱢ ᱛᱮ ᱠᱮᱢᱮᱨᱟ ᱥᱟᱶ ᱪᱮᱥᱴᱟᱭ ᱢᱮ᱾</string>
+    <string name="train_intro_steps">ᱢᱚᱰᱮᱞ ᱧᱩᱛᱩᱢ ᱫᱚᱦᱚᱭ ᱢᱮ, ᱡᱚᱛᱚ ᱛᱷᱚᱠ ᱚᱱᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱥᱟᱶ ᱥᱮᱞᱮᱫ ᱢᱮ, ᱥᱮᱪᱮᱫ ᱢᱮ, ᱛᱟᱭᱚᱢ ᱛᱮ ᱠᱮᱢᱮᱨᱟ ᱥᱟᱶ ᱪᱮᱥᱴᱟᱭ ᱢᱮ᱾</string>
 
     <!-- Research survey invitation: the recruitment letter approved by UNE HREC, adapted only to say the app is on more than Android, to name the button instead of a link, and to give the email address -->
     <string name="survey_title">ᱠᱷᱚᱡ ᱥᱚᱨᱵᱷᱮ</string>

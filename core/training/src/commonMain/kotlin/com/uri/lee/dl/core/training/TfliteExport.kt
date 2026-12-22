@@ -112,7 +112,7 @@ object TfliteExport {
 
         // The embedding is normalised, as the trainer does; the first fully connected layer flattens it
         val batch = 1
-        val normalisedTensor = tensor("herblens/normalized", embeddingShape, emptyBuffer)
+        val normalisedTensor = tensor(NORMALIZED, embeddingShape, emptyBuffer)
         b.startTable(); b.byteField(0, ACTIVATION_NONE); val l2Options = b.endTable()
         val l2Input = outputs.single()
         operator(l2Code, listOf(l2Input), normalisedTensor, OPTIONS_L2_NORM, l2Options)
@@ -178,6 +178,22 @@ object TfliteExport {
     /** The class names packed in a model (this app's exports, or any with TFLite metadata labels), or null. */
     fun labels(model: ByteArray): List<String>? =
         StoredZip.read(model, LABELS_FILE)?.decodeToString()?.lines()?.map { it.trim() }?.filter { it.isNotEmpty() }
+
+    /**
+     * A copy of a [model] made by [export] that gives the photo's (normalised) embedding instead of
+     * the class probabilities, or null for any other model. Its layers are the same: only the
+     * number that says which tensor is the output changes.
+     */
+    fun embedder(model: ByteArray): ByteArray? = runCatching {
+        val reader = FlatBufferReader(model)
+        val graph = reader.tables(reader.root, MODEL_SUBGRAPHS).single()
+        val embedding = reader.tables(graph, SUBGRAPH_TENSORS).indexOfLast { reader.string(it, TENSOR_NAME) == NORMALIZED }
+        if (embedding < 0 || reader.ints(graph, SUBGRAPH_OUTPUTS).size != 1) return null
+        val output = reader.deref(reader.field(graph, SUBGRAPH_OUTPUTS)!!) + 4
+        model.copyOf().also { copy -> for (i in 0 until 4) copy[output + i] = (embedding shr (8 * i)).toByte() }
+    }.getOrNull()
+
+    private const val NORMALIZED = "herblens/normalized"
 
     // Field ids and enum values from the TFLite schema (tensorflow/compiler/mlir/lite/schema/schema.fbs)
     private const val MODEL_VERSION = 0

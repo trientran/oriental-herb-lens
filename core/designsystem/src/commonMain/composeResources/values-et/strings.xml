@@ -240,10 +240,10 @@
     <string name="nav_train">Treeni</string>
     <string name="train_models_title">Teie mudelid</string>
     <string name="train_models_empty_title">Treenige oma esimene mudel</string>
-    <string name="train_models_empty_body">Õpetage Herb Lensile oma liike: lisage igaühest fotosid ja see õpib need selles seadmes selgeks.</string>
+    <string name="train_models_empty_body">Õpetage Herb Lensile oma kategooriaid: lisage igaühest fotosid ja see õpib need selles seadmes selgeks.</string>
     <string name="train_new_model">Uus mudel</string>
     <string name="train_import_model">Impordi mudel (.tflite)</string>
-    <string name="train_model_summary">%1$d liiki · %2$s</string>
+    <string name="train_model_summary">Kategooriad: %1$d · %2$s</string>
     <string name="train_model_untrained">pole veel treenitud</string>
     <string name="train_model_imported">imporditud</string>
     <string name="train_model_trained_here">treenitud siin</string>
@@ -252,14 +252,14 @@
     <string name="train_name_placeholder">Aiaumbrohud</string>
     <string name="train_how_photos">Kuidas soovite fotosid lisada?</string>
     <string name="train_collect">Kogu need</string>
-    <string name="train_collect_body">Tehke või valige fotosid, üks liik korraga</string>
+    <string name="train_collect_body">Tehke või valige fotosid, üks kategooria korraga</string>
     <string name="train_import_folder">Impordi kaust</string>
     <string name="train_import_zip">Impordi zip-fail</string>
-    <string name="train_import_body">Iga liigi jaoks üks fotode alamkaust</string>
+    <string name="train_import_body">Iga kategooria jaoks üks fotode alamkaust</string>
     <string name="train_photos_count">%1$d fotot</string>
     <string name="train_add_at_least">%1$d fotot · lisage vähemalt %2$d</string>
-    <string name="train_add_species">Lisa liik</string>
-    <string name="train_species_name">Liigi nimi</string>
+    <string name="train_add_species">Lisa kategooria</string>
+    <string name="train_species_name">Kategooria nimi</string>
     <string name="train_add">Lisa</string>
     <string name="train_cancel">Tühista</string>
     <string name="train_add_photos">Lisa fotosid</string>
@@ -295,7 +295,7 @@
     <string name="train_quality_balanced">Tasakaalustatud</string>
     <string name="train_quality_best">Parim</string>
     <string name="train_quality_fixed">Kvaliteeti ei saa pärast fotode lisamist muuta: see määrab, kuidas neid loeti.</string>
-    <string name="train_when_adding">Kui lisate hiljem liike või fotosid</string>
+    <string name="train_when_adding">Kui lisate hiljem kategooriaid või fotosid</string>
     <string name="train_update_calculate">Arvuta (soovitatav)</string>
     <string name="train_update_replay">Säilita vanad (kordamine)</string>
     <string name="train_update_retrain">Treeni kõik uuesti</string>
@@ -308,20 +308,20 @@
     <string name="train_validation_share">Kontrollfotod (osa)</string>
     <string name="train_test_share">Testfotod (osa)</string>
     <string name="train_seed">Seeme</string>
-    <string name="train_class_balanced">Tasakaalusta vähemate fotodega liigid</string>
+    <string name="train_class_balanced">Tasakaalusta vähemate fotodega kategooriad</string>
     <string name="train_hidden_units">Peidetud kihi ühikud (0 = puudub)</string>
-    <string name="train_replay_per_class">Varasemaid fotosid korratakse liigi kohta</string>
+    <string name="train_replay_per_class">Varasemaid fotosid korratakse kategooria kohta</string>
     <string name="train_under_the_hood">Kapoti all</string>
     <string name="train_confusion">Segiajamine (read: tegelik, veerud: ennustatud)</string>
     <string name="train_save">Salvesta</string>
     <string name="train_use_pick_photo">Vali foto</string>
-    <string name="train_use_hint">Suunake kaamera taimele või valige foto.</string>
+    <string name="train_use_hint">Suunake kaamera sellele, mida soovite tuvastada, või valige foto.</string>
     <string name="train_error_read">Osa fotosid ei õnnestunud lugeda ja need jäeti välja.</string>
     <string name="train_error_download">Mudeli alust ei õnnestunud alla laadida. Kontrollige ühendust ja proovige uuesti.</string>
     <string name="train_error_train">Treenimine peatus veaga. Proovige uuesti.</string>
-    <string name="train_error_no_labels">Selles failis pole liikide loendit, seega ei saa seda kasutada. Herb Lensiga tehtud mudelitel see on.</string>
+    <string name="train_error_no_labels">Selles failis pole kategooriate loendit, seega ei saa seda kasutada. Herb Lensiga tehtud mudelitel see on.</string>
     <string name="train_error_import">Seda ei õnnestunud lugeda. Proovige uuesti.</string>
-    <string name="train_error_species">Lisage kõigepealt vähemalt kahe liigi fotod.</string>
+    <string name="train_error_species">Lisage kõigepealt vähemalt kahe kategooria fotod.</string>
     <string name="train_error_open">Seda mudelit ei õnnestunud avada.</string>
     <string name="train_ok">OK</string>
     <string name="train_open">Ava</string>
@@ -336,7 +336,7 @@
     <string name="train_model_imported_trainable">imporditud · saab edasi õppida</string>
     <string name="train_rename">Nimeta ümber</string>
     <string name="train_more_options">Rohkem valikuid</string>
-    <string name="train_knows_species">Mida see oskab tuvastada (%1$d liiki)</string>
+    <string name="train_knows_species">Mida see oskab tuvastada (Kategooriad: %1$d)</string>
     <string name="train_community">Teiste jagatud mudelid</string>
     <string name="train_community_title">Jagatud mudelid</string>
     <string name="train_community_intro">Mudelid, mille inimesed on Med Herb Lensis treeninud ja litsentsiga CC BY 4.0 jaganud. Lisage mõni, et seda proovida või edasi treenida. Iga mudel võib eksida: ärge kunagi kasutage taime mudeli ütluse põhjal.</string>
@@ -363,7 +363,7 @@
     <string name="train_sharing">Jagamine…</string>
     <string name="train_share_sign_in">Mudelite kõigiga jagamiseks logige sisse, et jagatud mudelit saaks teate korral menetleda.</string>
     <string name="train_share_terms_title">Kas jagada kõigiga?</string>
-    <string name="train_share_terms_body">Kõik Med Herb Lensi kasutajad saavad selle mudeli leida, lisada ja edasi treenida.\n\n• Seda jagatakse Creative Commonsi autorile viitamise litsentsiga (CC BY 4.0) ja kui te jagamisel märget ei eemalda, avaldatakse see ka Hugging Face'is, kust igaüks saab selle alla laadida.\n• See sisaldab oma nime, teie sisestatud liiginimesid ja teie fotode kompaktset kokkuvõtet, mis laseb sel edasi õppida. Teie fotosid endid ega teie e-posti aadressi ei lisata. Kui olete Profiilis määranud autorinime, kuvatakse see jagajana.\n• Ärge kasutage inimeste nimesid, kontaktandmeid ega midagi solvavat. Jagatud mudelitest saab teatada ja me eemaldame need, mis rikuvad kasutustingimusi.\n• Võite jagamise igal ajal lõpetada, mis eemaldab selle ka Hugging Face'ist; koopiad, mille teised on juba lisanud, jäävad neile.</string>
+    <string name="train_share_terms_body">Kõik Med Herb Lensi kasutajad saavad selle mudeli leida, lisada ja edasi treenida.\n\n• Seda jagatakse Creative Commonsi autorile viitamise litsentsiga (CC BY 4.0) ja kui te jagamisel märget ei eemalda, avaldatakse see ka Hugging Face'is, kust igaüks saab selle alla laadida.\n• See sisaldab oma nime, teie sisestatud kategooria nimesid ja teie fotode kompaktset kokkuvõtet, mis laseb sel edasi õppida. Teie fotosid endid ega teie e-posti aadressi ei lisata. Kui olete Profiilis määranud autorinime, kuvatakse see jagajana.\n• Ärge kasutage inimeste nimesid, kontaktandmeid ega midagi solvavat. Jagatud mudelitest saab teatada ja me eemaldame need, mis rikuvad kasutustingimusi.\n• Võite jagamise igal ajal lõpetada, mis eemaldab selle ka Hugging Face'ist; koopiad, mille teised on juba lisanud, jäävad neile.</string>
     <string name="train_share_accept">Nõustu ja jaga</string>
     <string name="train_share_confirm_title">Kas jagada kõigiga?</string>
     <string name="train_share_confirm_body">Kõik Med Herb Lensi kasutajad saavad selle oma mudelitesse lisada ja edasi treenida.</string>
@@ -373,7 +373,7 @@
     <string name="train_msg_shared_hf">Jagatud rakenduses ja Hugging Face'is.</string>
     <string name="train_msg_shared_hf_later">Jagatud. Peagi on see Hugging Face'is.</string>
     <string name="train_msg_share_later">Seda pole veel jagatud: see jagatakse kohe, kui ühendus tekib, isegi kui rakenduse sulgete.</string>
-    <string name="train_share_invite_title">Aidake teistel neid taimi tuvastada</string>
+    <string name="train_share_invite_title">Aidake teistel neid kategooriaid tuvastada</string>
     <string name="train_share_invite_body">Jagage oma mudelit kõigiga: teised saavad selle oma mudelitesse lisada ja see aitab rakenduse taga olevat uurimistööd. Võite selle ka Hugging Face'is avaldada.</string>
     <string name="train_shared_already">Jagatud kõigiga</string>
     <string name="train_training_share_note">Kui see on valmis, saate seda kõigiga jagada, et ka teised saaksid seda kasutada.</string>
@@ -381,9 +381,9 @@
     <string name="train_hf_requested">Pole veel Hugging Face'is: avaldame selle peagi.</string>
     <string name="train_hf_declined">Hugging Face'is avaldamata.</string>
     <string name="train_share_problem_name">Jagatud mudeli nimes peab olema 1–60 märki. Nimetage see ümber ja jagage uuesti.</string>
-    <string name="train_share_problem_species">Jagatud mudelil peab olema vähemalt 2 ja kõige rohkem 500 liiki.</string>
-    <string name="train_share_problem_contact">Selle nimi või mõni liiginimi näeb välja nagu kontaktandmed (e-post, link või telefoninumber). Jagatud mudelid on avalikud, seega ei saa neid jagada.</string>
-    <string name="train_share_problem_words">Selle nimes või mõnes liiginimes on sõna, mida ei saa jagada. Nimetage see ümber või treenige mudel teiste nimedega.</string>
+    <string name="train_share_problem_species">Jagatud mudelil peab olema vähemalt 2 ja kõige rohkem 500 kategooriat.</string>
+    <string name="train_share_problem_contact">Selle nimi või mõni kategooria nimi näeb välja nagu kontaktandmed (e-post, link või telefoninumber). Jagatud mudelid on avalikud, seega ei saa neid jagada.</string>
+    <string name="train_share_problem_words">Selle nimes või mõnes kategooria nimes on sõna, mida ei saa jagada. Nimetage see ümber või treenige mudel teiste nimedega.</string>
     <string name="train_share_problem_size">See mudel on jagamiseks liiga suur (üle 25 MB).</string>
     <string name="train_msg_shared">Jagatud. Igaüks saab selle nüüd lisada jaotisest Teiste jagatud mudelid.</string>
     <string name="train_msg_added">Lisatud teie mudelitesse.</string>
@@ -392,12 +392,9 @@
     <string name="train_msg_removed">Enam ei jagata.</string>
     <string name="train_error_share">Mudelit ei õnnestunud jagada. Kontrollige ühendust ja proovige uuesti.</string>
     <string name="train_error_community">Jagatud mudeliteni ei õnnestunud jõuda. Kontrollige ühendust ja proovige uuesti.</string>
-    <plurals name="train_species_count">
-        <item quantity="one">%1$d liik</item>
-        <item quantity="other">%1$d liiki</item>
-    </plurals>
-    <string name="train_knows_hint">See oskab nimetada ainult neid liike. Taim, mis pole ükski neist, saab ikkagi lähima vaste, seega kontrollige protsenti.</string>
-    <string name="train_use_only">See mudel oskab tuvastada, kuid ei saa siin edasi õppida: seda ei jagatud Herb Lensist või jagati vanemast versioonist. Herb Lensi uusimast versioonist jagatud mudelitele saab lisada uusi liike ja fotosid.</string>
+    <string name="train_knows_hint">See tunneb ainult neid kategooriaid. Foto millestki muust saab ikkagi ühe neist, mõnikord 100% kindlusega.</string>
+    <string name="train_unfamiliar">See ei sarnane kuigi palju fotodega, millest mudel õppis, seega võib tulemus olla vale.</string>
+    <string name="train_use_only">See mudel oskab tuvastada, kuid ei saa siin edasi õppida: seda ei jagatud Herb Lensist või jagati vanemast versioonist. Herb Lensi uusimast versioonist jagatud mudelitele saab lisada uusi kategooriaid ja fotosid.</string>
 
     <!-- Tips on AI terms (InfoTip): a title and a plain explanation each -->
     <string name="term_ai_model">Tehisintellekti mudel</string>
@@ -409,9 +406,9 @@
     <string name="term_identify_modes">Kogu vaade ja Vali taim</string>
     <string name="term_identify_modes_body">Kogu vaade tuvastab kogu pildi korraga. Vali taim leiab esmalt pildilt iga eraldi taime (objektituvastus), märgib selle täpiga ja tuvastab seejärel ainult selle taime. See aitab, kui vaates on mitu taime.</string>
     <string name="term_base_model">Kvaliteet: millele teie mudel tugineb</string>
-    <string name="term_base_model_body">Teie mudel tugineb valmis pildimudelile, mis juba tunneb ära üldisi kujusid, värve ja tekstuure. Teie fotodest õpitakse ainult viimane samm, teie liikide eristamine, ja seepärast piisab mõnest tosinast fotost. Kõige täpsem kasutab DINOv2 (Metalt): palju täpsem, kuid iga foto lugemine võtab kauem aega (umbes kümnendik sekundit uuemal iPhone'il, umbes sekund keskklassi telefonil) ja esimesel korral tuleb alla laadida 23 MB. Kiire kasutab väikest MobileNeti (Google'i MediaPipe'ist): kiire, vähem täpne. Varem valikuga Tasakaalustatud või Parim tehtud mudelid säilitavad suurema MobileNeti, millega need tehti.</string>
+    <string name="term_base_model_body">Teie mudel tugineb valmis pildimudelile, mis juba tunneb ära üldisi kujusid, värve ja tekstuure. Teie fotodest õpitakse ainult viimane samm, teie kategooriate eristamine, ja seepärast piisab mõnest tosinast fotost. Kõige täpsem kasutab DINOv2 (Metalt): palju täpsem, kuid iga foto lugemine võtab kauem aega (umbes kümnendik sekundit uuemal iPhone'il, umbes sekund keskklassi telefonil) ja esimesel korral tuleb alla laadida 23 MB. Kiire kasutab väikest MobileNeti (Google'i MediaPipe'ist): kiire, vähem täpne. Varem valikuga Tasakaalustatud või Parim tehtud mudelid säilitavad suurema MobileNeti, millega need tehti.</string>
     <string name="term_training">Treenimine</string>
-    <string name="term_training_body">Mudeli õpetamine näidete abil. Annate sellele liikide kaupa sorteeritud fotod; voor-voorult kohandab see end, kuni oskab neid eristada. Siin toimub kõik teie seadmes ja teie fotosid üles ei laadita.</string>
+    <string name="term_training_body">Mudeli õpetamine näidete abil. Annate sellele kategooriate kaupa sorteeritud fotod; voor-voorult kohandab see end, kuni oskab neid eristada. Siin toimub kõik teie seadmes ja teie fotosid üles ei laadita.</string>
     <string name="term_round">Voor (epohh)</string>
     <string name="term_round_body">Üks läbimine kõigist treeningfotodest. Pärast iga vooru kontrollitakse mudelit kontrollfotodel. Treenimine peatub, kui see enam ei parane, või voorude maksimumarvu juures.</string>
     <string name="term_checking_photos">Kontrollfotod (valideerimine)</string>
@@ -421,9 +418,9 @@
     <string name="term_loss">Viga (kadu)</string>
     <string name="term_loss_body">Arv, mis näitab, kui valed on mudeli vastused, arvestades, kui kindel see oli. Väiksem on parem. Kui viga fotodel, millest see õpib, aina langeb, samal ajal kui viga kontrollfotodel tõuseb, jätab mudel oma fotod pähe, selle asemel et õppida (ülesobitamine).</string>
     <string name="term_confusion">Segiajamismaatriks</string>
-    <string name="term_confusion_body">Testfotode tabel. Iga rida on liik, mida foto tegelikult näitab; iga veerg on liik, mille mudel ütles. Diagonaalil olevad arvud on õiged vastused; ülejäänud näitavad, milliseid liike see segi ajab.</string>
+    <string name="term_confusion_body">Testfotode tabel. Iga rida on kategooria, mida foto tegelikult näitab; iga veerg on kategooria, mille mudel ütles. Diagonaalil olevad arvud on õiged vastused; ülejäänud näitavad, milliseid kategooriaid see segi ajab.</string>
     <string name="term_continual">Arvuta, Säilita vanad või Treeni kõik uuesti</string>
-    <string name="term_continual_body">Arvuta tuletab mudeli kõigist fotodest: iga liigi keskmise foto ning selle, kuidas fotod erinevad, mis on kõigil liikidel ühine. Treeningvoore pole, seega võtab see vaid hetke, see ei unusta kunagi ja oli meie testides kõige täpsem. Kui lisate hiljem liike või fotosid, treenib Säilita vanad uutel fotodel ja valikul varasematest, seega on see kiire ega unusta, mida teadis (pidev õppimine). Treeni kõik uuesti alustab kõigist fotodest otsast: aeglasem, mõnikord veidi täpsem.</string>
+    <string name="term_continual_body">Arvuta tuletab mudeli kõigist fotodest: iga kategooria keskmise foto ning selle, kuidas fotod erinevad, mis on kõigil kategooriatel ühine. Treeningvoore pole, seega võtab see vaid hetke, see ei unusta kunagi ja oli meie testides kõige täpsem. Kui lisate hiljem kategooriaid või fotosid, treenib Säilita vanad uutel fotodel ja valikul varasematest, seega on see kiire ega unusta, mida teadis (pidev õppimine). Treeni kõik uuesti alustab kõigist fotodest otsast: aeglasem, mõnikord veidi täpsem.</string>
     <string name="term_learning_rate">Õppimiskiirus</string>
     <string name="term_learning_rate_body">Kui suure sammu teeb mudel iga kord, kui end parandab. Liiga suur ja see hüppab rahunemata ringi; liiga väike ja see õpib väga aeglaselt.</string>
     <string name="term_batch_size">Partii suurus</string>
@@ -436,10 +433,10 @@
     <string name="term_seed_body">Algarv treeningu juhuslikele valikutele, näiteks millised fotod kõrvale pannakse. Sama seeme ja samad fotod annavad sama mudeli, seega saab tulemust korrata.</string>
     <string name="term_hidden_layer">Peidetud kiht</string>
     <string name="term_hidden_layer_body">Lisakiht ühikuid alusmudeli ja vastuse vahel, mis võimaldab mudelil õppida keerulisemaid erinevusi. 0 tähendab, et kihti pole: lihtsam, kiirem ja tavaliselt piisav.</string>
-    <string name="term_class_balance">Liikide tasakaalustamine</string>
-    <string name="term_class_balance_body">Kui mõnel liigil on palju vähem fotosid, kipub mudel eelistama teisi. Tasakaalustamine arvestab haruldasema liigi iga fotot rohkem, et kõik liigid kaaluksid võrdselt.</string>
+    <string name="term_class_balance">Kategooriate tasakaalustamine</string>
+    <string name="term_class_balance_body">Kui mõnel kategoorial on palju vähem fotosid, kipub mudel eelistama teisi. Tasakaalustamine arvestab haruldasema kategooria iga fotot rohkem, et kõik kategooriad kaaluksid võrdselt.</string>
     <string name="term_tflite">TensorFlow Lite'i fail (.tflite)</string>
-    <string name="term_tflite_body">Tavaline failivorming tehisintellekti mudelitele, mis töötavad telefonides ja muudes väikestes seadmetes. Nii salvestatud mudel, mille sees on liikide loend, töötab ka teistes rakendustes, mis käitavad TensorFlow Lite'i mudeleid, mitte ainult Med Herb Lensis.</string>
+    <string name="term_tflite_body">Tavaline failivorming tehisintellekti mudelitele, mis töötavad telefonides ja muudes väikestes seadmetes. Nii salvestatud mudel, mille sees on kategooriate loend, töötab ka teistes rakendustes, mis käitavad TensorFlow Lite'i mudeleid, mitte ainult Med Herb Lensis.</string>
     <string name="term_hugging_face">Hugging Face</string>
     <string name="term_hugging_face_body">Avalik veebisait, kus teadlased ja arendajad jagavad tehisintellekti mudeleid. Seal avaldamine võimaldab teistel teie mudelit leida, alla laadida ja sellele viidata.</string>
     <string name="tip_open">Mis see on: %1$s?</string>

@@ -237,10 +237,10 @@
     <string name="nav_train">Huấn luyện</string>
     <string name="train_models_title">Mô hình của bạn</string>
     <string name="train_models_empty_title">Huấn luyện mô hình đầu tiên</string>
-    <string name="train_models_empty_body">Dạy Herb Lens những loài của riêng bạn: thêm ảnh từng loài, ứng dụng sẽ học ngay trên máy này.</string>
+    <string name="train_models_empty_body">Dạy Herb Lens những nhóm của riêng bạn: thêm ảnh từng nhóm, ứng dụng sẽ học ngay trên máy này.</string>
     <string name="train_new_model">Mô hình mới</string>
     <string name="train_import_model">Nhập mô hình (.tflite)</string>
-    <string name="train_model_summary">%1$d loài · %2$s</string>
+    <string name="train_model_summary">Nhóm: %1$d · %2$s</string>
     <string name="train_model_untrained">chưa huấn luyện</string>
     <string name="train_model_imported">đã nhập</string>
     <string name="train_model_trained_here">huấn luyện trên máy</string>
@@ -249,14 +249,14 @@
     <string name="train_name_placeholder">Cỏ dại trong vườn</string>
     <string name="train_how_photos">Bạn muốn thêm ảnh bằng cách nào?</string>
     <string name="train_collect">Tự thu thập</string>
-    <string name="train_collect_body">Chụp hoặc chọn ảnh, từng loài một</string>
+    <string name="train_collect_body">Chụp hoặc chọn ảnh, từng nhóm một</string>
     <string name="train_import_folder">Nhập một thư mục</string>
     <string name="train_import_zip">Nhập tệp zip</string>
-    <string name="train_import_body">Mỗi loài một thư mục con chứa ảnh</string>
+    <string name="train_import_body">Mỗi nhóm một thư mục con chứa ảnh</string>
     <string name="train_photos_count">%1$d ảnh</string>
     <string name="train_add_at_least">%1$d ảnh · cần ít nhất %2$d</string>
-    <string name="train_add_species">Thêm loài</string>
-    <string name="train_species_name">Tên loài</string>
+    <string name="train_add_species">Thêm nhóm</string>
+    <string name="train_species_name">Tên nhóm</string>
     <string name="train_add">Thêm</string>
     <string name="train_cancel">Huỷ</string>
     <string name="train_add_photos">Thêm ảnh</string>
@@ -292,9 +292,9 @@
     <string name="train_quality_balanced">Cân bằng</string>
     <string name="train_quality_best">Tốt nhất</string>
     <string name="train_quality_fixed">Không đổi được chất lượng sau khi đã có ảnh: nó quyết định cách đọc ảnh.</string>
-    <string name="train_when_adding">Khi thêm loài hoặc ảnh sau này</string>
+    <string name="train_when_adding">Khi thêm nhóm hoặc ảnh sau này</string>
     <string name="train_update_calculate">Tính toán (khuyên dùng)</string>
-    <string name="train_update_replay">Giữ các loài cũ (ôn lại)</string>
+    <string name="train_update_replay">Giữ các nhóm cũ (ôn lại)</string>
     <string name="train_update_retrain">Huấn luyện lại tất cả</string>
     <string name="train_advanced">Nâng cao</string>
     <string name="train_learning_rate">Tốc độ học</string>
@@ -305,20 +305,20 @@
     <string name="train_validation_share">Ảnh kiểm tra (tỉ lệ)</string>
     <string name="train_test_share">Ảnh đánh giá (tỉ lệ)</string>
     <string name="train_seed">Hạt giống ngẫu nhiên</string>
-    <string name="train_class_balanced">Cân bằng các loài ít ảnh</string>
+    <string name="train_class_balanced">Cân bằng các nhóm ít ảnh</string>
     <string name="train_hidden_units">Số đơn vị lớp ẩn (0 là không có)</string>
-    <string name="train_replay_per_class">Số ảnh cũ ôn lại mỗi loài</string>
+    <string name="train_replay_per_class">Số ảnh cũ ôn lại mỗi nhóm</string>
     <string name="train_under_the_hood">Bên trong</string>
     <string name="train_confusion">Ma trận nhầm lẫn (hàng: thực tế, cột: dự đoán)</string>
     <string name="train_save">Lưu</string>
     <string name="train_use_pick_photo">Chọn ảnh</string>
-    <string name="train_use_hint">Hướng camera vào cây, hoặc chọn một ảnh.</string>
+    <string name="train_use_hint">Hướng camera vào thứ cần nhận dạng, hoặc chọn một ảnh.</string>
     <string name="train_error_read">Một số ảnh không đọc được nên đã bị bỏ qua.</string>
     <string name="train_error_download">Không tải được phần nền của mô hình. Kiểm tra kết nối rồi thử lại.</string>
     <string name="train_error_train">Huấn luyện dừng vì lỗi. Hãy thử lại.</string>
-    <string name="train_error_no_labels">Tệp này không có danh sách loài bên trong nên không dùng được. Mô hình tạo bằng Herb Lens luôn có.</string>
+    <string name="train_error_no_labels">Tệp này không có danh sách nhóm bên trong nên không dùng được. Mô hình tạo bằng Herb Lens luôn có.</string>
     <string name="train_error_import">Không đọc được. Hãy thử lại.</string>
-    <string name="train_error_species">Hãy thêm ảnh của ít nhất hai loài trước.</string>
+    <string name="train_error_species">Hãy thêm ảnh của ít nhất hai nhóm trước.</string>
     <string name="train_error_open">Không mở được mô hình này.</string>
     <string name="train_ok">OK</string>
     <string name="train_open">Mở</string>
@@ -333,7 +333,7 @@
     <string name="train_model_imported_trainable">đã nhập · học thêm được</string>
     <string name="train_rename">Đổi tên</string>
     <string name="train_more_options">Tùy chọn khác</string>
-    <string name="train_knows_species">Những loài nhận dạng được (%1$d loài)</string>
+    <string name="train_knows_species">Những nhóm nhận dạng được (Nhóm: %1$d)</string>
     <string name="train_community">Mô hình mọi người chia sẻ</string>
     <string name="train_community_title">Mô hình được chia sẻ</string>
     <string name="train_community_intro">Các mô hình mọi người đã huấn luyện trong Med Herb Lens và chia sẻ theo giấy phép CC BY 4.0. Hãy thêm một mô hình để dùng thử hoặc huấn luyện tiếp. Mô hình nào cũng có thể sai: đừng bao giờ dùng cây chỉ vì kết quả của mô hình.</string>
@@ -360,7 +360,7 @@
     <string name="train_sharing">Đang chia sẻ…</string>
     <string name="train_share_sign_in">Hãy đăng nhập để chia sẻ mô hình với mọi người, để có thể xử lý khi một mô hình bị báo cáo.</string>
     <string name="train_share_terms_title">Chia sẻ với mọi người?</string>
-    <string name="train_share_terms_body">Mọi người dùng Med Herb Lens sẽ có thể tìm, thêm và huấn luyện tiếp mô hình này.\n\n• Mô hình được chia sẻ theo giấy phép Creative Commons Ghi công (CC BY 4.0), và nếu bạn không bỏ chọn khi chia sẻ, còn được đăng lên Hugging Face, nơi ai cũng có thể tải về.\n• Mô hình gồm tên, tên các loài bạn đã nhập và một bản tóm tắt gọn của ảnh để có thể học tiếp. Không kèm ảnh hay email của bạn. Nếu bạn đã đặt tên ghi công trong Hồ sơ, tên đó sẽ hiện là người chia sẻ.\n• Đừng dùng tên người, thông tin liên lạc hay nội dung xúc phạm. Mô hình có thể bị báo cáo, và chúng tôi gỡ những mô hình vi phạm điều khoản dịch vụ.\n• Bạn có thể ngừng chia sẻ bất cứ lúc nào, việc này cũng gỡ mô hình khỏi Hugging Face; những bản người khác đã thêm vẫn ở lại với họ.</string>
+    <string name="train_share_terms_body">Mọi người dùng Med Herb Lens sẽ có thể tìm, thêm và huấn luyện tiếp mô hình này.\n\n• Mô hình được chia sẻ theo giấy phép Creative Commons Ghi công (CC BY 4.0), và nếu bạn không bỏ chọn khi chia sẻ, còn được đăng lên Hugging Face, nơi ai cũng có thể tải về.\n• Mô hình gồm tên, tên các nhóm bạn đã nhập và một bản tóm tắt gọn của ảnh để có thể học tiếp. Không kèm ảnh hay email của bạn. Nếu bạn đã đặt tên ghi công trong Hồ sơ, tên đó sẽ hiện là người chia sẻ.\n• Đừng dùng tên người, thông tin liên lạc hay nội dung xúc phạm. Mô hình có thể bị báo cáo, và chúng tôi gỡ những mô hình vi phạm điều khoản dịch vụ.\n• Bạn có thể ngừng chia sẻ bất cứ lúc nào, việc này cũng gỡ mô hình khỏi Hugging Face; những bản người khác đã thêm vẫn ở lại với họ.</string>
     <string name="train_share_accept">Đồng ý và chia sẻ</string>
     <string name="train_share_confirm_title">Chia sẻ với mọi người?</string>
     <string name="train_share_confirm_body">Mọi người dùng Med Herb Lens sẽ có thể thêm mô hình này vào mô hình của họ và huấn luyện tiếp.</string>
@@ -370,7 +370,7 @@
     <string name="train_msg_shared_hf">Đã chia sẻ, trong ứng dụng và trên Hugging Face.</string>
     <string name="train_msg_shared_hf_later">Đã chia sẻ. Mô hình sẽ sớm có trên Hugging Face.</string>
     <string name="train_msg_share_later">Mô hình chưa được chia sẻ: sẽ được chia sẻ ngay khi có kết nối, kể cả khi bạn đóng ứng dụng.</string>
-    <string name="train_share_invite_title">Giúp người khác nhận dạng những cây này</string>
+    <string name="train_share_invite_title">Giúp người khác nhận dạng những nhóm này</string>
     <string name="train_share_invite_body">Hãy chia sẻ mô hình với mọi người: người khác có thể thêm vào mô hình của họ, và điều này giúp ích cho nghiên cứu đằng sau ứng dụng. Bạn cũng có thể để mô hình được đăng lên Hugging Face.</string>
     <string name="train_shared_already">Đã chia sẻ với mọi người</string>
     <string name="train_training_share_note">Khi xong, bạn có thể chia sẻ mô hình với mọi người để người khác cũng dùng được.</string>
@@ -378,9 +378,9 @@
     <string name="train_hf_requested">Chưa có trên Hugging Face: chúng tôi sẽ sớm đăng.</string>
     <string name="train_hf_declined">Không được đăng lên Hugging Face.</string>
     <string name="train_share_problem_name">Tên mô hình chia sẻ phải dài từ 1 đến 60 ký tự. Hãy đổi tên rồi chia sẻ lại.</string>
-    <string name="train_share_problem_species">Mô hình chia sẻ cần ít nhất 2 loài và nhiều nhất 500 loài.</string>
-    <string name="train_share_problem_contact">Tên mô hình hoặc tên một loài có vẻ chứa thông tin liên lạc (email, đường dẫn hoặc số điện thoại). Mô hình chia sẻ là công khai nên không thể chia sẻ các thông tin này.</string>
-    <string name="train_share_problem_words">Tên mô hình hoặc tên một loài có từ không được phép chia sẻ. Hãy đổi tên, hoặc huấn luyện một mô hình với tên khác.</string>
+    <string name="train_share_problem_species">Mô hình chia sẻ cần ít nhất 2 nhóm và nhiều nhất 500 nhóm.</string>
+    <string name="train_share_problem_contact">Tên mô hình hoặc tên một nhóm có vẻ chứa thông tin liên lạc (email, đường dẫn hoặc số điện thoại). Mô hình chia sẻ là công khai nên không thể chia sẻ các thông tin này.</string>
+    <string name="train_share_problem_words">Tên mô hình hoặc tên một nhóm có từ không được phép chia sẻ. Hãy đổi tên, hoặc huấn luyện một mô hình với tên khác.</string>
     <string name="train_share_problem_size">Mô hình này quá lớn để chia sẻ (trên 25 MB).</string>
     <string name="train_msg_shared">Đã chia sẻ. Mọi người giờ có thể thêm mô hình từ mục Mô hình mọi người chia sẻ.</string>
     <string name="train_msg_added">Đã thêm vào mô hình của bạn.</string>
@@ -389,12 +389,9 @@
     <string name="train_msg_removed">Đã ngừng chia sẻ.</string>
     <string name="train_error_share">Không chia sẻ được mô hình. Hãy kiểm tra kết nối và thử lại.</string>
     <string name="train_error_community">Không tải được các mô hình chia sẻ. Hãy kiểm tra kết nối và thử lại.</string>
-    <plurals name="train_species_count">
-        <item quantity="one">%1$d loài</item>
-        <item quantity="other">%1$d loài</item>
-    </plurals>
-    <string name="train_knows_hint">Mô hình chỉ gọi tên được các loài này. Cây không thuộc danh sách vẫn được gán loài gần nhất, nên hãy xem tỉ lệ phần trăm.</string>
-    <string name="train_use_only">Mô hình này nhận dạng được nhưng không học thêm được ở đây: nó không được chia sẻ từ Herb Lens, hoặc từ phiên bản cũ. Mô hình chia sẻ từ Herb Lens mới nhất có thể học thêm loài và ảnh mới.</string>
+    <string name="train_knows_hint">Mô hình chỉ biết các nhóm này. Ảnh của bất cứ thứ gì khác vẫn được gán một trong số đó, đôi khi tới 100%.</string>
+    <string name="train_unfamiliar">Hình này không giống lắm với các ảnh mà mô hình đã học, nên kết quả có thể sai.</string>
+    <string name="train_use_only">Mô hình này nhận dạng được nhưng không học thêm được ở đây: nó không được chia sẻ từ Herb Lens, hoặc từ phiên bản cũ. Mô hình chia sẻ từ Herb Lens mới nhất có thể học thêm nhóm và ảnh mới.</string>
 
     <!-- Tips on AI terms (InfoTip): a title and a plain explanation each -->
     <string name="term_ai_model">Mô hình AI</string>
@@ -406,9 +403,9 @@
     <string name="term_identify_modes">Toàn cảnh và Chọn cây</string>
     <string name="term_identify_modes_body">Toàn cảnh nhận dạng cả khung hình cùng lúc. Chọn cây trước hết tìm từng cây riêng trong khung hình (phát hiện đối tượng) và đánh dấu bằng một chấm, rồi chỉ nhận dạng cây đó. Cách này hữu ích khi có nhiều cây trong khung hình.</string>
     <string name="term_base_model">Chất lượng: nền tảng của mô hình</string>
-    <string name="term_base_model_body">Mô hình của bạn được xây trên một mô hình ảnh có sẵn vốn đã nhận ra hình dạng, màu sắc và kết cấu nói chung. Chỉ bước cuối, phân biệt các loài của bạn, được học từ ảnh của bạn, nên chỉ cần vài chục ảnh. Chính xác nhất dùng DINOv2 (của Meta): chính xác hơn nhiều, nhưng đọc mỗi ảnh lâu hơn (khoảng một phần mười giây trên iPhone đời mới, khoảng một giây trên điện thoại tầm trung), và lần đầu cần tải 23 MB. Nhanh dùng một MobileNet nhỏ (từ MediaPipe của Google): nhanh, kém chính xác hơn. Các mô hình tạo trước đây với Cân bằng hoặc Tốt nhất vẫn giữ MobileNet lớn hơn đã dùng.</string>
+    <string name="term_base_model_body">Mô hình của bạn được xây trên một mô hình ảnh có sẵn vốn đã nhận ra hình dạng, màu sắc và kết cấu nói chung. Chỉ bước cuối, phân biệt các nhóm của bạn, được học từ ảnh của bạn, nên chỉ cần vài chục ảnh. Chính xác nhất dùng DINOv2 (của Meta): chính xác hơn nhiều, nhưng đọc mỗi ảnh lâu hơn (khoảng một phần mười giây trên iPhone đời mới, khoảng một giây trên điện thoại tầm trung), và lần đầu cần tải 23 MB. Nhanh dùng một MobileNet nhỏ (từ MediaPipe của Google): nhanh, kém chính xác hơn. Các mô hình tạo trước đây với Cân bằng hoặc Tốt nhất vẫn giữ MobileNet lớn hơn đã dùng.</string>
     <string name="term_training">Huấn luyện</string>
-    <string name="term_training_body">Dạy mô hình bằng các ví dụ. Bạn đưa cho nó ảnh đã được xếp theo loài; qua từng vòng, nó tự điều chỉnh cho đến khi phân biệt được các loài. Ở đây mọi việc diễn ra trên thiết bị của bạn, và ảnh của bạn không được tải lên.</string>
+    <string name="term_training_body">Dạy mô hình bằng các ví dụ. Bạn đưa cho nó ảnh đã được xếp theo nhóm; qua từng vòng, nó tự điều chỉnh cho đến khi phân biệt được các nhóm. Ở đây mọi việc diễn ra trên thiết bị của bạn, và ảnh của bạn không được tải lên.</string>
     <string name="term_round">Vòng (epoch)</string>
     <string name="term_round_body">Một lượt học qua tất cả ảnh huấn luyện. Sau mỗi vòng, mô hình được thử trên các ảnh kiểm tra. Việc huấn luyện dừng khi mô hình không còn tiến bộ, hoặc khi đạt số vòng tối đa.</string>
     <string name="term_checking_photos">Ảnh kiểm tra (validation)</string>
@@ -418,9 +415,9 @@
     <string name="term_loss">Sai số (loss)</string>
     <string name="term_loss_body">Con số cho biết câu trả lời của mô hình sai đến mức nào, có tính đến việc nó chắc chắn ra sao. Càng thấp càng tốt. Nếu sai số trên ảnh học tiếp tục giảm trong khi sai số trên ảnh kiểm tra tăng lên, mô hình đang học thuộc lòng ảnh thay vì học thật (quá khớp).</string>
     <string name="term_confusion">Ma trận nhầm lẫn</string>
-    <string name="term_confusion_body">Một bảng về các ảnh đánh giá. Mỗi hàng là loài thực sự có trong ảnh; mỗi cột là loài mà mô hình đoán. Các số trên đường chéo là câu trả lời đúng; các số còn lại cho thấy mô hình hay nhầm những loài nào.</string>
-    <string name="term_continual">Tính toán, Giữ các loài cũ hay Huấn luyện lại tất cả</string>
-    <string name="term_continual_body">Tính toán tạo mô hình từ mọi ảnh: ảnh trung bình của từng loài, cùng mức độ khác nhau giữa các ảnh, dùng chung cho mọi loài. Không cần các vòng huấn luyện, nên chỉ mất một lát, không bao giờ quên, và chính xác nhất trong các thử nghiệm của chúng tôi. Khi bạn thêm loài hoặc ảnh sau này, Giữ các loài cũ sẽ học ảnh mới cùng một phần ảnh cũ, nên nhanh và không quên những gì đã biết (học liên tục). Huấn luyện lại tất cả học lại từ đầu với mọi ảnh: chậm hơn, đôi khi chính xác hơn một chút.</string>
+    <string name="term_confusion_body">Một bảng về các ảnh đánh giá. Mỗi hàng là nhóm thực sự có trong ảnh; mỗi cột là nhóm mà mô hình đoán. Các số trên đường chéo là câu trả lời đúng; các số còn lại cho thấy mô hình hay nhầm những nhóm nào.</string>
+    <string name="term_continual">Tính toán, Giữ các nhóm cũ hay Huấn luyện lại tất cả</string>
+    <string name="term_continual_body">Tính toán tạo mô hình từ mọi ảnh: ảnh trung bình của từng nhóm, cùng mức độ khác nhau giữa các ảnh, dùng chung cho mọi nhóm. Không cần các vòng huấn luyện, nên chỉ mất một lát, không bao giờ quên, và chính xác nhất trong các thử nghiệm của chúng tôi. Khi bạn thêm nhóm hoặc ảnh sau này, Giữ các nhóm cũ sẽ học ảnh mới cùng một phần ảnh cũ, nên nhanh và không quên những gì đã biết (học liên tục). Huấn luyện lại tất cả học lại từ đầu với mọi ảnh: chậm hơn, đôi khi chính xác hơn một chút.</string>
     <string name="term_learning_rate">Tốc độ học</string>
     <string name="term_learning_rate_body">Mức điều chỉnh mỗi lần mô hình tự sửa sai. Quá cao thì nó dao động mà không ổn định; quá thấp thì nó học rất chậm.</string>
     <string name="term_batch_size">Kích thước lô</string>
@@ -433,10 +430,10 @@
     <string name="term_seed_body">Con số khởi đầu cho các lựa chọn ngẫu nhiên khi huấn luyện, chẳng hạn ảnh nào được để riêng. Cùng hạt giống và cùng ảnh sẽ cho cùng một mô hình, nên kết quả có thể lặp lại.</string>
     <string name="term_hidden_layer">Lớp ẩn</string>
     <string name="term_hidden_layer_body">Một lớp đơn vị bổ sung giữa mô hình nền và câu trả lời, giúp mô hình học được những khác biệt phức tạp hơn. 0 là không có: đơn giản hơn, nhanh hơn và thường là đủ.</string>
-    <string name="term_class_balance">Cân bằng các loài</string>
-    <string name="term_class_balance_body">Khi một số loài có ít ảnh hơn nhiều, mô hình có xu hướng thiên về các loài khác. Cân bằng sẽ tính mỗi ảnh của loài ít ảnh nặng hơn, để mọi loài có trọng lượng như nhau.</string>
+    <string name="term_class_balance">Cân bằng các nhóm</string>
+    <string name="term_class_balance_body">Khi một số nhóm có ít ảnh hơn nhiều, mô hình có xu hướng thiên về các nhóm khác. Cân bằng sẽ tính mỗi ảnh của nhóm ít ảnh nặng hơn, để mọi nhóm có trọng lượng như nhau.</string>
     <string name="term_tflite">Tệp TensorFlow Lite (.tflite)</string>
-    <string name="term_tflite_body">Định dạng tệp chuẩn cho các mô hình AI chạy trên điện thoại và thiết bị nhỏ. Mô hình được lưu theo cách này, kèm danh sách loài bên trong, dùng được trong các ứng dụng khác chạy mô hình TensorFlow Lite, không chỉ trong Med Herb Lens.</string>
+    <string name="term_tflite_body">Định dạng tệp chuẩn cho các mô hình AI chạy trên điện thoại và thiết bị nhỏ. Mô hình được lưu theo cách này, kèm danh sách nhóm bên trong, dùng được trong các ứng dụng khác chạy mô hình TensorFlow Lite, không chỉ trong Med Herb Lens.</string>
     <string name="term_hugging_face">Hugging Face</string>
     <string name="term_hugging_face_body">Một trang web công khai nơi các nhà nghiên cứu và lập trình viên chia sẻ mô hình AI. Đăng ở đó giúp người khác tìm, tải về và trích dẫn mô hình của bạn.</string>
     <string name="tip_open">Đây là gì: %1$s?</string>
@@ -444,7 +441,7 @@
     <string name="details_map_note">Vị trí ảnh do người chia sẻ ảnh cung cấp và chưa được kiểm chứng, nên có thể không chính xác.</string>
     <string name="train_intro_title">Huấn luyện dùng để làm gì?</string>
     <string name="train_intro_body">Huấn luyện tạo mô hình AI của riêng bạn để phân biệt những thứ bạn chọn, học từ chính ảnh của bạn. Không chỉ dành cho thảo dược: nó dùng được trong mọi lĩnh vực mà ảnh có thể giúp phân biệt, như nông nghiệp và trồng trọt (ví dụ phân loại chất lượng cà chua sau thu hoạch), lâm nghiệp, an toàn sinh học (phát hiện sâu bệnh hay cỏ dại), hoặc giảng dạy và nghiên cứu y học. Việc huấn luyện diễn ra ngay trên thiết bị này.\n\nHiện tại chỉ tạo được mô hình phân loại ảnh: mô hình cho biết ảnh thuộc loại nào trong các loại của bạn (loài, mức chất lượng, tình trạng). Mô hình bạn huấn luyện dùng cho học tập và nghiên cứu: đừng chỉ dựa vào nó cho những quyết định cần chuyên gia, như chẩn đoán bệnh hay thực phẩm có an toàn không.</string>
-    <string name="train_intro_steps">Đặt tên mô hình, thêm từng loại kèm ảnh, huấn luyện, rồi dùng thử với camera.</string>
+    <string name="train_intro_steps">Đặt tên mô hình, thêm từng nhóm kèm ảnh, huấn luyện, rồi dùng thử với camera.</string>
 
     <!-- Research survey invitation: the recruitment letter approved by UNE HREC, adapted only to say the app is on more than Android, to name the button instead of a link, and to give the email address -->
     <string name="survey_title">Khảo sát nghiên cứu</string>

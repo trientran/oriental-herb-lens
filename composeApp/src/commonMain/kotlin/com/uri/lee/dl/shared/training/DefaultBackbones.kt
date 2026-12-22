@@ -45,6 +45,9 @@ class DefaultBackbones(private val files: AppFiles, private val http: HttpClient
         return files.location(file)
     }
 
+    override suspend fun isDownloaded(name: String): Boolean =
+        local?.locations()?.containsKey(name) == true || files.list("backbones").contains("$name.tflite")
+
     override suspend fun read(name: String): ByteArray {
         local?.locations()?.get(name)?.let { return local.read(it) }
         location(name)
