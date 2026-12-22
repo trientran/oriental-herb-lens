@@ -68,7 +68,7 @@ class SpeciesCsvReaderTest {
         val nfd = "Ba\u0323c ha\u0300" // "Bạc hà" as base letters + combining marks
         val csv = "$header\n1,,Mentha arvensis,Lamiaceae,Mentha,,,$nfd\n"
 
-        val name = reader.read(csv).species.single().preferredVietnameseName
+        val name = reader.read(csv).species.single().vietnameseNames.firstOrNull()
 
         assertEquals("B\u1EA1c h\u00E0", name) // precomposed ạ and à
         assertEquals(6, name?.length)

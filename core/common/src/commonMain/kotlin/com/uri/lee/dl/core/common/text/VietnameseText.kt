@@ -28,6 +28,9 @@ object VietnameseText {
         "xyzzzhtwyaaaaaaaaaaaaeeeeeeeeiioooooooooooouuuuu" +
         "uuyyyyddolsao"
 
+    /** Marks that are part of the word, such as vowel signs in Hindi, Bengali and Thai; accents on Latin letters are dropped before. */
+    private val VOWEL_SIGNS = setOf(CharCategory.NON_SPACING_MARK, CharCategory.COMBINING_SPACING_MARK)
+
     private val foldMap: Map<Char, Char> = ACCENTED.zip(BASES).toMap()
 
     fun fold(text: String): String = foldWithIndex(text).folded
@@ -40,7 +43,7 @@ object VietnameseText {
             if (raw in '\u0300'..'\u036F') continue // combining marks (decomposed input)
             val lower = raw.lowercaseChar()
             val c = foldMap[lower] ?: lower
-            out.append(if (c.isLetterOrDigit()) c else ' ')
+            out.append(if (c.isLetterOrDigit() || c.category in VOWEL_SIGNS) c else ' ')
             sourceIndex[n++] = i
         }
         return FoldedText(out.toString(), sourceIndex.copyOf(n))

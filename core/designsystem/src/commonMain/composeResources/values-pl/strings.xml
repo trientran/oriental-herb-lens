@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Szukaj roślin</string>
-    <string name="search_placeholder">Nazwa wietnamska, naukowa lub angielska</string>
     <string name="cd_clear_search">Wyczyść wyszukiwanie</string>
     <string name="cd_voice_search">Szukaj głosowo</string>
     <string name="search_no_results">Brak roślin pasujących do „%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Dodaj zdjęcia</string>
     <string name="details_share_in_apps">Aby udostępnić zdjęcia tej rośliny, użyj aplikacji Med Herb Lens na Androidzie lub iPhonie.</string>
     <string name="details_names">Nazwy</string>
-    <string name="details_vietnamese_names">Wietnamskie</string>
     <string name="details_english_names">Angielskie</string>
     <string name="details_classification">Systematyka</string>
     <string name="details_family">Rodzina</string>

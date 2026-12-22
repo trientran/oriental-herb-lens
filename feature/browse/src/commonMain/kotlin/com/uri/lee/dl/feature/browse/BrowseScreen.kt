@@ -47,7 +47,7 @@ import androidx.compose.ui.text.intl.Locale
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.uri.lee.dl.core.designsystem.LocalLanguageName
-import com.uri.lee.dl.core.designsystem.LocalVietnameseFirst
+import com.uri.lee.dl.core.designsystem.LocalNameLanguage
 import com.uri.lee.dl.core.designsystem.component.EmptyState
 import com.uri.lee.dl.core.designsystem.component.ErrorState
 import com.uri.lee.dl.core.designsystem.component.highlighted
@@ -65,16 +65,13 @@ import com.uri.lee.dl.core.designsystem.resources.retry
 import com.uri.lee.dl.core.designsystem.resources.search_hint
 import com.uri.lee.dl.core.designsystem.resources.search_no_results
 import com.uri.lee.dl.core.designsystem.resources.search_no_results_body
-import com.uri.lee.dl.core.designsystem.resources.search_placeholder
 import com.uri.lee.dl.core.designsystem.theme.HerbLensTheme
 import com.uri.lee.dl.domain.model.AppLanguages
 import com.uri.lee.dl.domain.search.NameKind
 import com.uri.lee.dl.domain.search.SpeciesMatch
 import org.jetbrains.compose.resources.stringResource
 import org.koin.compose.viewmodel.koinViewModel
-import org.koin.core.parameter.parametersOf
 
-/** Lists are sorted by Vietnamese name for Vietnamese speakers, by scientific name otherwise. */
 @Composable
 fun BrowseRoute(
     onOpenSpecies: (Long) -> Unit,
@@ -87,8 +84,7 @@ fun BrowseRoute(
     /** Opens on the species needing photos (from Identify's "help it learn"). */
     needsPhotos: Boolean = false,
 ) {
-    val vietnamese = LocalVietnameseFirst.current
-    val viewModel = koinViewModel<BrowseViewModel> { parametersOf(vietnamese) }
+    val viewModel = koinViewModel<BrowseViewModel>()
     val state by viewModel.state.collectAsStateWithLifecycle()
     // Also when Browse was already open: the view model outlives the navigation
     LaunchedEffect(needsPhotos) { if (needsPhotos) viewModel.onAction(BrowseAction.SetNeedsPhotos(true)) }
@@ -227,7 +223,6 @@ private fun SearchField(
         singleLine = true,
         shape = CircleShape,
         label = { Text(stringResource(Res.string.search_hint)) },
-        placeholder = { Text(stringResource(Res.string.search_placeholder), maxLines = 1) },
         leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
         trailingIcon = {
             when {
@@ -315,8 +310,8 @@ private fun SearchResults(query: String, results: List<SpeciesMatch>, selectedId
                 species = match.species,
                 selected = match.species.id == selectedId,
                 onClick = { onOpenSpecies(match.species.id) },
-                title = titleFor(match, LocalVietnameseFirst.current),
-                supporting = supportingFor(match, LocalVietnameseFirst.current),
+                title = titleFor(match, LocalNameLanguage.current),
+                supporting = supportingFor(match, LocalNameLanguage.current),
             )
         }
     }
@@ -324,18 +319,17 @@ private fun SearchResults(query: String, results: List<SpeciesMatch>, selectedId
 
 /** The name shown first, highlighted when that's where the query matched. */
 @Composable
-private fun titleFor(match: SpeciesMatch, vietnameseFirst: Boolean): AnnotatedString {
-    val titleKind = if (vietnameseFirst) NameKind.VIETNAMESE else NameKind.ENGLISH
-    val title = match.species.displayName(vietnameseFirst)
-    return if (match.kind == titleKind && match.matchedName == title) highlighted(match.matchedName, match.highlight)
+private fun titleFor(match: SpeciesMatch, language: String): AnnotatedString {
+    val title = match.species.displayName(language)
+    return if (match.matchedName == title) highlighted(match.matchedName, match.highlight)
     else highlighted(title, null)
 }
 
-/** Shows which other name matched (a synonym, the other language's name), so the result makes sense. */
-private fun supportingFor(match: SpeciesMatch, vietnameseFirst: Boolean): String? {
+/** Shows which other name matched (a synonym, a name in another language), so the result makes sense. */
+private fun supportingFor(match: SpeciesMatch, language: String): String? {
     val species = match.species
     return when {
-        match.kind != NameKind.SCIENTIFIC && match.matchedName != species.displayName(vietnameseFirst) -> match.matchedName
-        else -> species.otherName(vietnameseFirst) ?: species.family
+        match.kind != NameKind.SCIENTIFIC && match.matchedName != species.displayName(language) -> match.matchedName
+        else -> species.otherName(language) ?: species.family
     }
 }

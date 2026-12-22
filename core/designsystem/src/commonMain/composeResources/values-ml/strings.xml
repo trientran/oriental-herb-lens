@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">ഔഷധസസ്യങ്ങൾ തിരയുക</string>
-    <string name="search_placeholder">വിയറ്റ്നാമീസ്, ശാസ്ത്രീയ അല്ലെങ്കിൽ ഇംഗ്ലീഷ് പേര്</string>
     <string name="cd_clear_search">തിരയൽ മായ്ക്കുക</string>
     <string name="cd_voice_search">ശബ്ദത്തിലൂടെ തിരയുക</string>
     <string name="search_no_results">“%1$s” എന്നതുമായി പൊരുത്തപ്പെടുന്ന ഔഷധസസ്യങ്ങളൊന്നുമില്ല</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">ഫോട്ടോകൾ ചേർക്കുക</string>
     <string name="details_share_in_apps">ഈ സസ്യത്തിന്റെ ഫോട്ടോകൾ പങ്കിടാൻ Android-ലോ iPhone-ലോ Med Herb Lens ആപ്പ് ഉപയോഗിക്കുക.</string>
     <string name="details_names">പേരുകൾ</string>
-    <string name="details_vietnamese_names">വിയറ്റ്നാമീസ്</string>
     <string name="details_english_names">ഇംഗ്ലീഷ്</string>
     <string name="details_classification">വർഗ്ഗീകരണം</string>
     <string name="details_family">കുടുംബം</string>

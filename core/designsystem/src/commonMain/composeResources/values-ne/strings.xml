@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">बिरुवा खोज्नुहोस्</string>
-    <string name="search_placeholder">भियतनामी, वैज्ञानिक वा अङ्ग्रेजी नाम</string>
     <string name="cd_clear_search">खोज खाली गर्नुहोस्</string>
     <string name="cd_voice_search">आवाजद्वारा खोज</string>
     <string name="search_no_results">“%1$s” सँग मिल्ने कुनै बिरुवा छैन</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">फोटो थप्नुहोस्</string>
     <string name="details_share_in_apps">यो बिरुवाका फोटो साझा गर्न Android वा iPhone मा Med Herb Lens एप प्रयोग गर्नुहोस्।</string>
     <string name="details_names">नामहरू</string>
-    <string name="details_vietnamese_names">भियतनामी</string>
     <string name="details_english_names">अङ्ग्रेजी</string>
     <string name="details_classification">वर्गीकरण</string>
     <string name="details_family">कुल</string>

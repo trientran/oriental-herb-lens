@@ -20,12 +20,12 @@ and the herb lists stay empty.
 3. Rotate to landscape (or use a tablet): a navigation rail replaces the bottom bar, and Browse
    shows the list and the selected species side by side.
 4. Dark theme and Vietnamese (Settings → Apps → Med Herb Lens → Language on Android 13+): every
-   screen follows; lists sort by Vietnamese name in Vietnamese.
+   screen follows, and species with a Vietnamese name are titled with it.
 
 ## 2. Browse and saved
 
-1. Browse lists every species in the catalog (about 4,800), sorted by Vietnamese name with
-   unnamed species last (by scientific name when the app language isn't Vietnamese). Scroll far
+1. Browse lists every species in the catalog (about 4,800), sorted by scientific name.
+   Each is titled in the app's language, or else in English, or else by its scientific name. Scroll far
    down: more load, with no duplicates. Works in airplane mode.
 2. Saved → Favourites and History show what was saved earlier, most recent first. Both show a
    short explanation when empty.
@@ -51,8 +51,8 @@ Search runs on the device, so check it in airplane mode too.
 
 1. Open a species from Browse, a search result and Saved. On a phone, back returns to the list.
 2. No dosing, caution or medicinal text anywhere.
-3. The screen shows the Vietnamese name, the scientific name in italics with its authorship, every
-   Vietnamese and English name, and family and genus. Full details opens a sheet with the rest of
+3. The screen shows the name in the app's language, the scientific name in italics with its authorship, every
+   name in the app's language and in English, and family and genus. Full details opens a sheet with the rest of
    GBIF's record (scientific name, first described as, rank, status, where published, kingdom to
    genus, every name, the GBIF key); "View on GBIF" at its foot opens the species on gbif.org.
 4. Tap the heart, then again. Saved → Favourites updates without a restart.
@@ -127,7 +127,7 @@ Upload photos you took yourself.
 3. Send. The sheet thanks you; the displayed names don't change (the admin reviews suggestions).
    A GitHub issue opens within the hour, saying the language.
 4. Signed out, the sheet offers to sign in instead.
-5. The Names card lists every Vietnamese and English name, with a warning icon beside "Names":
+5. The Names card lists every name in the app's language and in English, with a warning icon beside "Names":
    tapping it explains that experts haven't checked the names.
 
 ## 11. Profile and settings

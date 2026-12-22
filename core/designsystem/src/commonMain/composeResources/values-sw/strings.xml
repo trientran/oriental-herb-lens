@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Tafuta mimea</string>
-    <string name="search_placeholder">Jina la Kivietinamu, la kisayansi au la Kiingereza</string>
     <string name="cd_clear_search">Futa utafutaji</string>
     <string name="cd_voice_search">Tafuta kwa sauti</string>
     <string name="search_no_results">Hakuna mmea unaolingana na “%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Ongeza picha</string>
     <string name="details_share_in_apps">Ili kushiriki picha za mmea huu, tumia programu ya Med Herb Lens kwenye Android au iPhone.</string>
     <string name="details_names">Majina</string>
-    <string name="details_vietnamese_names">Kivietinamu</string>
     <string name="details_english_names">Kiingereza</string>
     <string name="details_classification">Uainishaji</string>
     <string name="details_family">Familia</string>

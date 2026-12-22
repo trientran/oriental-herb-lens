@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Pretraži biljke</string>
-    <string name="search_placeholder">Vijetnamski, znanstveni ili engleski naziv</string>
     <string name="cd_clear_search">Očisti pretraživanje</string>
     <string name="cd_voice_search">Glasovno pretraživanje</string>
     <string name="search_no_results">Nijedna biljka ne odgovara upitu „%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Dodaj fotografije</string>
     <string name="details_share_in_apps">Za dijeljenje fotografija ove biljke koristite aplikaciju Med Herb Lens na Androidu ili iPhoneu.</string>
     <string name="details_names">Nazivi</string>
-    <string name="details_vietnamese_names">Vijetnamski</string>
     <string name="details_english_names">Engleski</string>
     <string name="details_classification">Klasifikacija</string>
     <string name="details_family">Porodica</string>

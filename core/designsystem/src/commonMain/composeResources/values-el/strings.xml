@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Αναζήτηση φυτών</string>
-    <string name="search_placeholder">Βιετναμέζικο, επιστημονικό ή αγγλικό όνομα</string>
     <string name="cd_clear_search">Διαγραφή αναζήτησης</string>
     <string name="cd_voice_search">Φωνητική αναζήτηση</string>
     <string name="search_no_results">Κανένα φυτό δεν ταιριάζει με «%1$s»</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Προσθήκη φωτογραφιών</string>
     <string name="details_share_in_apps">Για να μοιραστείτε φωτογραφίες αυτού του φυτού, χρησιμοποιήστε την εφαρμογή Med Herb Lens σε Android ή iPhone.</string>
     <string name="details_names">Ονόματα</string>
-    <string name="details_vietnamese_names">Βιετναμέζικα</string>
     <string name="details_english_names">Αγγλικά</string>
     <string name="details_classification">Ταξινόμηση</string>
     <string name="details_family">Οικογένεια</string>

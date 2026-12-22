@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">वनस्पती शोधा</string>
-    <string name="search_placeholder">व्हिएतनामी, शास्त्रीय किंवा इंग्रजी नाव</string>
     <string name="cd_clear_search">शोध साफ करा</string>
     <string name="cd_voice_search">आवाजाने शोधा</string>
     <string name="search_no_results">“%1$s” शी कोणतीही वनस्पती जुळत नाही</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">फोटो जोडा</string>
     <string name="details_share_in_apps">या वनस्पतीचे फोटो शेअर करण्यासाठी Android किंवा iPhone वर Med Herb Lens ॲप वापरा.</string>
     <string name="details_names">नावे</string>
-    <string name="details_vietnamese_names">व्हिएतनामी</string>
     <string name="details_english_names">इंग्रजी</string>
     <string name="details_classification">वर्गीकरण</string>
     <string name="details_family">कुळ</string>

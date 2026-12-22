@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Пошук рослин</string>
-    <string name="search_placeholder">В’єтнамська, наукова чи англійська назва</string>
     <string name="cd_clear_search">Очистити пошук</string>
     <string name="cd_voice_search">Голосовий пошук</string>
     <string name="search_no_results">Немає рослин за запитом «%1$s»</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Додати фото</string>
     <string name="details_share_in_apps">Щоб поділитися фото цієї рослини, скористайтеся застосунком Med Herb Lens на Android або iPhone.</string>
     <string name="details_names">Назви</string>
-    <string name="details_vietnamese_names">В’єтнамські</string>
     <string name="details_english_names">Англійські</string>
     <string name="details_classification">Систематика</string>
     <string name="details_family">Родина</string>

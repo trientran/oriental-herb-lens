@@ -25,7 +25,6 @@ import com.uri.lee.dl.core.designsystem.resources.Res
 import com.uri.lee.dl.core.designsystem.resources.details_basionym
 import com.uri.lee.dl.core.designsystem.resources.details_class
 import com.uri.lee.dl.core.designsystem.resources.details_classification
-import com.uri.lee.dl.core.designsystem.resources.details_english_names
 import com.uri.lee.dl.core.designsystem.resources.details_family
 import com.uri.lee.dl.core.designsystem.resources.details_full
 import com.uri.lee.dl.core.designsystem.resources.details_gbif_key
@@ -40,7 +39,6 @@ import com.uri.lee.dl.core.designsystem.resources.details_rank
 import com.uri.lee.dl.core.designsystem.resources.details_scientific_name
 import com.uri.lee.dl.core.designsystem.resources.details_source
 import com.uri.lee.dl.core.designsystem.resources.details_status
-import com.uri.lee.dl.core.designsystem.resources.details_vietnamese_names
 import com.uri.lee.dl.core.designsystem.resources.details_view_on_gbif
 import com.uri.lee.dl.core.designsystem.theme.HerbLensTheme
 import com.uri.lee.dl.domain.model.Species
@@ -99,10 +97,10 @@ fun SpeciesInfoContent(species: Species, onOpenGbif: () -> Unit) {
             }
         }
 
-        if (species.vietnameseNames.isNotEmpty() || species.englishNames.isNotEmpty()) {
+        val names = shownNames(species)
+        if (names.isNotEmpty()) {
             Section(stringResource(Res.string.details_names)) {
-                Value(stringResource(Res.string.details_vietnamese_names), species.vietnameseNames.joinToString(" · "))
-                Value(stringResource(Res.string.details_english_names), species.englishNames.joinToString(" · "))
+                names.forEach { (language, list) -> Value(languageName(language), list.joinToString(" · ")) }
             }
         }
 

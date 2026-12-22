@@ -13,7 +13,7 @@ class SpeciesSearchIndexTest {
     private val tiPlant = species(2766278, "Cordyline fruticosa", vi = listOf("Huyết dụng", "Phát dụ"), en = listOf("Tiplant"))
     private val okra = species(3152707, "Abelmoschus esculentus", vi = listOf("Mướp tây", "Đậu bắp"), en = listOf("Okra"))
     private val dinhLangLa = species(1, "Polyscias guilfoylei", vi = listOf("Đinh lăng lá tròn"))
-    private val index = SpeciesSearchIndex(listOf(dinhLang, tiPlant, okra, dinhLangLa))
+    private val index = SpeciesSearchIndex(listOf(dinhLang, tiPlant, okra, dinhLangLa), "vi")
 
     private fun top(query: String) = index.search(query).firstOrNull()
 
@@ -56,7 +56,7 @@ class SpeciesSearchIndexTest {
     @Test
     fun `a typo keeps the word's first letter`() {
         val dinhCanh = species(2, "Pauldopia ghorta", vi = listOf("Đinh cánh"))
-        val withRival = SpeciesSearchIndex(listOf(dinhCanh, dinhLang))
+        val withRival = SpeciesSearchIndex(listOf(dinhCanh, dinhLang), "vi")
 
         // "lanh" is one edit from both "lăng" and "cánh"; only "lăng" keeps the first letter
         assertEquals(listOf(dinhLang), withRival.search("dinh lanh").map { it.species })
@@ -66,7 +66,7 @@ class SpeciesSearchIndexTest {
     fun `typo matches need a different word for each query word`() {
         val linh = species(3, "Eurya japonica", vi = listOf("Linh"))
 
-        assertTrue(SpeciesSearchIndex(listOf(linh)).search("linh lanh").isEmpty())
+        assertTrue(SpeciesSearchIndex(listOf(linh), "vi").search("linh lanh").isEmpty())
     }
 
     @Test
@@ -91,5 +91,18 @@ class SpeciesSearchIndexTest {
         assertTrue(SpeciesSearchIndex.withinOneEdit("dinh", "dihn"))
         assertTrue(SpeciesSearchIndex.withinOneEdit("lang", "lan"))
         assertFalse(SpeciesSearchIndex.withinOneEdit("lang", "lnah"))
+    }
+
+    @Test
+    fun `names in every language are found and the reader's language ranks first`() {
+        val ginger = species(4, "Zingiber officinale", vi = listOf("Gừng"), en = listOf("Ginger"))
+            .copy(otherNames = mapOf("zh" to listOf("姜"), "hi" to listOf("अदरक"), "fr" to listOf("Gingembre")))
+        val rival = species(5, "Alpinia purpurata", en = listOf("Ginger")).copy(otherNames = mapOf("zh" to listOf("红山姜")))
+        val chinese = SpeciesSearchIndex(listOf(rival, ginger), "zh")
+
+        assertEquals(listOf(ginger, rival), chinese.search("姜").map { it.species })
+        assertEquals(NameKind.LOCAL, chinese.search("姜").first().kind)
+        listOf("gung", "अदरक", "gingembre").forEach { assertEquals(ginger, chinese.search(it).firstOrNull()?.species, it) }
+        assertEquals(NameKind.OTHER, chinese.search("gung").first().kind)
     }
 }

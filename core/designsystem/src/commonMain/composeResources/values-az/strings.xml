@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Bitki axtar</string>
-    <string name="search_placeholder">Vyetnamca, elmi və ya ingiliscə ad</string>
     <string name="cd_clear_search">Axtarışı təmizlə</string>
     <string name="cd_voice_search">Səslə axtar</string>
     <string name="search_no_results">“%1$s” ilə uyğun bitki yoxdur</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Foto əlavə et</string>
     <string name="details_share_in_apps">Bu bitkinin fotolarını paylaşmaq üçün Android və ya iPhone-da Med Herb Lens tətbiqindən istifadə edin.</string>
     <string name="details_names">Adlar</string>
-    <string name="details_vietnamese_names">Vyetnamca</string>
     <string name="details_english_names">İngiliscə</string>
     <string name="details_classification">Təsnifat</string>
     <string name="details_family">Fəsilə</string>

@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Ieškoti augalų</string>
-    <string name="search_placeholder">Vietnamietiškas, mokslinis ar angliškas pavadinimas</string>
     <string name="cd_clear_search">Išvalyti paiešką</string>
     <string name="cd_voice_search">Paieška balsu</string>
     <string name="search_no_results">Nė vienas augalas neatitinka „%1$s“</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Pridėti nuotraukų</string>
     <string name="details_share_in_apps">Norėdami bendrinti šio augalo nuotraukas, naudokite Med Herb Lens programėlę Android arba iPhone įrenginyje.</string>
     <string name="details_names">Pavadinimai</string>
-    <string name="details_vietnamese_names">Vietnamietiški</string>
     <string name="details_english_names">Angliški</string>
     <string name="details_classification">Klasifikacija</string>
     <string name="details_family">Šeima</string>

@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Klask louzeier</string>
-    <string name="search_placeholder">Anv vietnamek, skiantel pe saoznek</string>
     <string name="cd_clear_search">Skarzhañ an enklask</string>
     <string name="cd_voice_search">Klask gant ar vouezh</string>
     <string name="search_no_results">Louzaouenn ebet a glot gant « %1$s »</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Ouzhpennañ luc’hskeudennoù</string>
     <string name="details_share_in_apps">Evit rannañ luc’hskeudennoù eus al louzaouenn-mañ, implijit an arload Med Herb Lens war Android pe iPhone.</string>
     <string name="details_names">Anvioù</string>
-    <string name="details_vietnamese_names">Vietnameg</string>
     <string name="details_english_names">Saozneg</string>
     <string name="details_classification">Rummata</string>
     <string name="details_family">Kerentiad</string>

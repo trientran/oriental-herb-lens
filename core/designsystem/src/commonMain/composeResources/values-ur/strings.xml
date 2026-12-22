@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">جڑی بوٹیاں تلاش کریں</string>
-    <string name="search_placeholder">ویتنامی، سائنسی یا انگریزی نام</string>
     <string name="cd_clear_search">تلاش صاف کریں</string>
     <string name="cd_voice_search">آواز سے تلاش کریں</string>
     <string name="search_no_results">“%1$s” سے کوئی جڑی بوٹی نہیں ملتی</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">تصاویر شامل کریں</string>
     <string name="details_share_in_apps">اس جڑی بوٹی کی تصاویر شیئر کرنے کے لیے Android یا iPhone پر Med Herb Lens ایپ استعمال کریں۔</string>
     <string name="details_names">نام</string>
-    <string name="details_vietnamese_names">ویتنامی</string>
     <string name="details_english_names">انگریزی</string>
     <string name="details_classification">درجہ بندی</string>
     <string name="details_family">خاندان</string>

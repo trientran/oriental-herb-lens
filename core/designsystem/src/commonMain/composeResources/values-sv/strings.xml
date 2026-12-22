@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Sök växter</string>
-    <string name="search_placeholder">Vietnamesiskt, vetenskapligt eller engelskt namn</string>
     <string name="cd_clear_search">Rensa sökningen</string>
     <string name="cd_voice_search">Sök med rösten</string>
     <string name="search_no_results">Inga växter matchar ”%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Lägg till foton</string>
     <string name="details_share_in_apps">Om du vill dela foton av den här växten använder du appen Med Herb Lens på Android eller iPhone.</string>
     <string name="details_names">Namn</string>
-    <string name="details_vietnamese_names">Vietnamesiska</string>
     <string name="details_english_names">Engelska</string>
     <string name="details_classification">Klassificering</string>
     <string name="details_family">Familj</string>

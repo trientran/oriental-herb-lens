@@ -45,7 +45,7 @@ import androidx.window.core.layout.WindowSizeClass
 import com.uri.lee.dl.core.common.AppInfo
 import com.uri.lee.dl.core.designsystem.LocalLanguageName
 import com.uri.lee.dl.core.designsystem.LocalSharesPhotos
-import com.uri.lee.dl.core.designsystem.LocalVietnameseFirst
+import com.uri.lee.dl.core.designsystem.LocalNameLanguage
 import com.uri.lee.dl.core.designsystem.component.AiTerm
 import com.uri.lee.dl.core.designsystem.component.DialogLayer
 import com.uri.lee.dl.core.designsystem.component.LocalTipViewed
@@ -126,15 +126,14 @@ private enum class TopLevel(val route: Any, val routeClass: KClass<*>, val icon:
  */
 @Composable
 fun App(actions: PlatformActions, openHerbId: Long? = null, openTrain: Boolean = false) {
-    val vietnameseFirst = koinInject<NamePreference>().vietnameseFirst()
+    val language = koinInject<NamePreference>().language()
     val analytics = koinInject<Analytics>()
     val tipViewed = remember(analytics) { { term: AiTerm -> analytics.log(AnalyticsEvent.TipViewed(term.name.lowercase())) } }
     HerbLensTheme {
         // Right to left for Arabic, Persian, Hebrew and Urdu everywhere: Android does it itself, iOS and the web follow this
-        val language = Locale.current.let { AppLanguages.codeFor(it.language, it.script, it.region) }
         val direction = if (AppLanguages.isRightToLeft(language)) LayoutDirection.Rtl else LocalLayoutDirection.current
         CompositionLocalProvider(
-            LocalVietnameseFirst provides vietnameseFirst,
+            LocalNameLanguage provides language,
             LocalSharesPhotos provides actions.sharePhotos,
             LocalTipViewed provides tipViewed,
             LocalLayoutDirection provides direction,

@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">ابحث عن النباتات</string>
-    <string name="search_placeholder">الاسم الفيتنامي أو العلمي أو الإنجليزي</string>
     <string name="cd_clear_search">مسح البحث</string>
     <string name="cd_voice_search">البحث الصوتي</string>
     <string name="search_no_results">لا توجد نباتات تطابق «%1$s»</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">إضافة صور</string>
     <string name="details_share_in_apps">لمشاركة صور هذا النبات، استخدم تطبيق Med Herb Lens على Android أو iPhone.</string>
     <string name="details_names">الأسماء</string>
-    <string name="details_vietnamese_names">الفيتنامية</string>
     <string name="details_english_names">الإنجليزية</string>
     <string name="details_classification">التصنيف</string>
     <string name="details_family">الفصيلة</string>

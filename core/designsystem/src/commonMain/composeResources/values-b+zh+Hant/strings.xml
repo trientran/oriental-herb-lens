@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">搜尋植物</string>
-    <string name="search_placeholder">越南文名、學名或英文名</string>
     <string name="cd_clear_search">清除搜尋</string>
     <string name="cd_voice_search">語音搜尋</string>
     <string name="search_no_results">沒有符合「%1$s」的植物</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">新增相片</string>
     <string name="details_share_in_apps">要分享這種植物的相片，請使用 Android 或 iPhone 上的 Med Herb Lens App。</string>
     <string name="details_names">名稱</string>
-    <string name="details_vietnamese_names">越南文</string>
     <string name="details_english_names">英文</string>
     <string name="details_classification">分類</string>
     <string name="details_family">科</string>

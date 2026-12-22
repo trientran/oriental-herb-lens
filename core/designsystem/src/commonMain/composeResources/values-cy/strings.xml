@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Chwilio am berlysiau</string>
-    <string name="search_placeholder">Enw Fietnameg, gwyddonol neu Saesneg</string>
     <string name="cd_clear_search">Clirio’r chwiliad</string>
     <string name="cd_voice_search">Chwilio â’r llais</string>
     <string name="search_no_results">Does dim perlysiau’n cyfateb i “%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Ychwanegu lluniau</string>
     <string name="details_share_in_apps">I rannu lluniau o’r perlysieuyn hwn, defnyddiwch ap Med Herb Lens ar Android neu iPhone.</string>
     <string name="details_names">Enwau</string>
-    <string name="details_vietnamese_names">Fietnameg</string>
     <string name="details_english_names">Saesneg</string>
     <string name="details_classification">Dosbarthiad</string>
     <string name="details_family">Teulu</string>

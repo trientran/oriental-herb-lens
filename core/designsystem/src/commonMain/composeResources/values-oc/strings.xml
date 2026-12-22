@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Cercar d’èrbas</string>
-    <string name="search_placeholder">Nom vietnamian, scientific o anglés</string>
     <string name="cd_clear_search">Escafar la recèrca</string>
     <string name="cd_voice_search">Cercar per la votz</string>
     <string name="search_no_results">Cap d’èrba correspond pas a « %1$s »</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Apondre de fòtos</string>
     <string name="details_share_in_apps">Per partejar de fòtos d’aquesta èrba, utilizatz l’aplicacion Med Herb Lens sus Android o iPhone.</string>
     <string name="details_names">Noms</string>
-    <string name="details_vietnamese_names">Vietnamian</string>
     <string name="details_english_names">Anglés</string>
     <string name="details_classification">Classificacion</string>
     <string name="details_family">Familha</string>

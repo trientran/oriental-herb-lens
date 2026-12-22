@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Cerca herbes</string>
-    <string name="search_placeholder">Nom vietnamita, científic o anglès</string>
     <string name="cd_clear_search">Esborra la cerca</string>
     <string name="cd_voice_search">Cerca per veu</string>
     <string name="search_no_results">Cap herba no coincideix amb «%1$s»</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Afegeix fotos</string>
     <string name="details_share_in_apps">Per compartir fotos d’aquesta herba, fes servir l’aplicació Med Herb Lens a Android o iPhone.</string>
     <string name="details_names">Noms</string>
-    <string name="details_vietnamese_names">Vietnamita</string>
     <string name="details_english_names">Anglès</string>
     <string name="details_classification">Classificació</string>
     <string name="details_family">Família</string>

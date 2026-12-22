@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Поиск растений</string>
-    <string name="search_placeholder">Вьетнамское, научное или английское название</string>
     <string name="cd_clear_search">Очистить поиск</string>
     <string name="cd_voice_search">Голосовой поиск</string>
     <string name="search_no_results">Нет растений по запросу «%1$s»</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Добавить фото</string>
     <string name="details_share_in_apps">Чтобы поделиться фото этого растения, используйте приложение Med Herb Lens на Android или iPhone.</string>
     <string name="details_names">Названия</string>
-    <string name="details_vietnamese_names">Вьетнамские</string>
     <string name="details_english_names">Английские</string>
     <string name="details_classification">Систематика</string>
     <string name="details_family">Семейство</string>

@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">植物を検索</string>
-    <string name="search_placeholder">ベトナム語名、学名、英語名</string>
     <string name="cd_clear_search">検索をクリア</string>
     <string name="cd_voice_search">音声で検索</string>
     <string name="search_no_results">「%1$s」に一致する植物はありません</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">写真を追加</string>
     <string name="details_share_in_apps">この植物の写真を共有するには、Android または iPhone の Med Herb Lens アプリを使ってください。</string>
     <string name="details_names">名前</string>
-    <string name="details_vietnamese_names">ベトナム語</string>
     <string name="details_english_names">英語</string>
     <string name="details_classification">分類</string>
     <string name="details_family">科</string>

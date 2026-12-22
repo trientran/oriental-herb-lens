@@ -24,8 +24,8 @@ Lens chạy trên Android, iOS và trình duyệt web.
   tin cậy. *Toàn cảnh* nhận dạng mọi thứ trong khung hình; *Chọn một cây* tìm từng cây và nhận dạng
   lần lượt. Việc nhận dạng diễn ra trên thiết bị và dùng được khi không có mạng.
 - **Tra cứu và tìm kiếm.** 4.799 loài theo hệ thống phân loại của [GBIF](https://www.gbif.org),
-  tìm được bằng tên tiếng Việt (có hoặc không dấu), tên tiếng Anh hoặc tên khoa học. Mỗi loài có
-  tên gọi, phân loại và đầy đủ thông tin từ GBIF, cùng ảnh tham khảo của những người đóng góp trên
+  tìm được bằng tên thông dụng ở mọi ngôn ngữ (có hoặc không dấu) hoặc tên khoa học. Mỗi loài có
+  tên gọi bằng ngôn ngữ của bạn và bằng tiếng Anh, phân loại và đầy đủ thông tin từ GBIF, cùng ảnh tham khảo của những người đóng góp trên
   GBIF và iNaturalist và ảnh do người dùng chia sẻ.
 - **Đã lưu.** Các loài yêu thích và những loài bạn xem gần đây.
 - **Đóng góp.** Người dùng đã đăng nhập có thể chia sẻ ảnh thảo dược (kèm nơi chụp) và đề xuất tên
@@ -33,9 +33,10 @@ Lens chạy trên Android, iOS và trình duyệt web.
   ảnh của một người đóng góp.
 - **60 ngôn ngữ.** Giao diện theo ngôn ngữ của thiết bị (hoặc, trên web, ngôn ngữ bạn chọn): tiếng
   Anh và tiếng Việt được viết riêng cho ứng dụng, cùng 58 ngôn ngữ khác được dịch máy, bố cục từ
-  phải sang trái cho tiếng Ả Rập, tiếng Ba Tư, tiếng Do Thái và tiếng Urdu. Tên loài, chính sách
-  quyền riêng tư và điều khoản vẫn bằng tiếng Việt và tiếng Anh, còn thư mời khảo sát nghiên cứu
-  bằng tiếng Anh.
+  phải sang trái cho tiếng Ả Rập, tiếng Ba Tư, tiếng Do Thái và tiếng Urdu. Tên loài là tên
+  đã được công bố trên GBIF, không dịch máy: nếu ngôn ngữ của bạn chưa có tên thì dùng tên tiếng
+  Anh. Chính sách quyền riêng tư và điều khoản vẫn bằng tiếng Việt và tiếng Anh, còn thư mời khảo
+  sát nghiên cứu bằng tiếng Anh.
 - **Tự huấn luyện mô hình.** Thu thập ảnh những loài cây bạn quan tâm, huấn luyện bộ phân loại ngay
   trên thiết bị và dùng thử với camera. Chia sẻ mô hình dưới dạng tệp `.tflite` chuẩn có kèm danh
   sách loài, nên dùng được trong bất kỳ ứng dụng nào chạy mô hình TensorFlow Lite; khi được nhập vào
