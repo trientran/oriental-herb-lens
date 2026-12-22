@@ -240,10 +240,10 @@
     <string name="nav_train">Kouluta</string>
     <string name="train_models_title">Mallisi</string>
     <string name="train_models_empty_title">Kouluta ensimmäinen mallisi</string>
-    <string name="train_models_empty_body">Opeta Herb Lensille omia lajejasi: lisää kuvia kustakin, niin se oppii ne tällä laitteella.</string>
+    <string name="train_models_empty_body">Opeta Herb Lensille omia luokkiasi: lisää kuvia kustakin, niin se oppii ne tällä laitteella.</string>
     <string name="train_new_model">Uusi malli</string>
     <string name="train_import_model">Tuo malli (.tflite)</string>
-    <string name="train_model_summary">%1$d lajia · %2$s</string>
+    <string name="train_model_summary">Luokat: %1$d · %2$s</string>
     <string name="train_model_untrained">ei vielä koulutettu</string>
     <string name="train_model_imported">tuotu</string>
     <string name="train_model_trained_here">koulutettu täällä</string>
@@ -252,14 +252,14 @@
     <string name="train_name_placeholder">Puutarhan rikkaruohot</string>
     <string name="train_how_photos">Miten haluat lisätä kuvia?</string>
     <string name="train_collect">Kerää ne</string>
-    <string name="train_collect_body">Ota tai valitse kuvia, yksi laji kerrallaan</string>
+    <string name="train_collect_body">Ota tai valitse kuvia, yksi luokka kerrallaan</string>
     <string name="train_import_folder">Tuo kansio</string>
     <string name="train_import_zip">Tuo zip-tiedosto</string>
-    <string name="train_import_body">Yksi kuvien alikansio lajia kohden</string>
+    <string name="train_import_body">Yksi kuvien alikansio luokkaa kohden</string>
     <string name="train_photos_count">%1$d kuvaa</string>
     <string name="train_add_at_least">%1$d kuvaa · lisää vähintään %2$d</string>
-    <string name="train_add_species">Lisää laji</string>
-    <string name="train_species_name">Lajin nimi</string>
+    <string name="train_add_species">Lisää luokka</string>
+    <string name="train_species_name">Luokan nimi</string>
     <string name="train_add">Lisää</string>
     <string name="train_cancel">Peruuta</string>
     <string name="train_add_photos">Lisää kuvia</string>
@@ -295,7 +295,7 @@
     <string name="train_quality_balanced">Tasapainoinen</string>
     <string name="train_quality_best">Paras</string>
     <string name="train_quality_fixed">Laatua ei voi muuttaa, kun kuvia on lisätty: se määrää, miten ne luettiin.</string>
-    <string name="train_when_adding">Kun lisäät lajeja tai kuvia myöhemmin</string>
+    <string name="train_when_adding">Kun lisäät luokkia tai kuvia myöhemmin</string>
     <string name="train_update_calculate">Laske (suositeltu)</string>
     <string name="train_update_replay">Säilytä vanhat (toisto)</string>
     <string name="train_update_retrain">Kouluta kaikki uudelleen</string>
@@ -308,20 +308,20 @@
     <string name="train_validation_share">Tarkistuskuvat (osuus)</string>
     <string name="train_test_share">Testikuvat (osuus)</string>
     <string name="train_seed">Siemen</string>
-    <string name="train_class_balanced">Tasapainota lajit, joilla on vähemmän kuvia</string>
+    <string name="train_class_balanced">Tasapainota luokat, joilla on vähemmän kuvia</string>
     <string name="train_hidden_units">Piilokerroksen yksiköt (0 = ei mitään)</string>
-    <string name="train_replay_per_class">Aiempia kuvia toistetaan lajia kohden</string>
+    <string name="train_replay_per_class">Aiempia kuvia toistetaan luokkaa kohden</string>
     <string name="train_under_the_hood">Konepellin alla</string>
     <string name="train_confusion">Sekaannus (rivit: todellinen, sarakkeet: ennustettu)</string>
     <string name="train_save">Tallenna</string>
     <string name="train_use_pick_photo">Valitse kuva</string>
-    <string name="train_use_hint">Suuntaa kamera kasviin tai valitse kuva.</string>
+    <string name="train_use_hint">Suuntaa kamera siihen, minkä haluat tunnistaa, tai valitse kuva.</string>
     <string name="train_error_read">Joitakin kuvia ei voitu lukea, ja ne jätettiin pois.</string>
     <string name="train_error_download">Mallin pohjaa ei voitu ladata. Tarkista yhteys ja yritä uudelleen.</string>
     <string name="train_error_train">Koulutus pysähtyi virheeseen. Yritä uudelleen.</string>
-    <string name="train_error_no_labels">Tiedostossa ei ole lajiluetteloa, joten sitä ei voi käyttää. Herb Lensillä tehdyissä malleissa on sellainen.</string>
+    <string name="train_error_no_labels">Tiedostossa ei ole luokkaluetteloa, joten sitä ei voi käyttää. Herb Lensillä tehdyissä malleissa on sellainen.</string>
     <string name="train_error_import">Sitä ei voitu lukea. Yritä uudelleen.</string>
-    <string name="train_error_species">Lisää ensin kuvia vähintään kahdesta lajista.</string>
+    <string name="train_error_species">Lisää ensin kuvia vähintään kahdesta luokasta.</string>
     <string name="train_error_open">Tätä mallia ei voitu avata.</string>
     <string name="train_ok">OK</string>
     <string name="train_open">Avaa</string>
@@ -336,7 +336,7 @@
     <string name="train_model_imported_trainable">tuotu · voi oppia lisää</string>
     <string name="train_rename">Nimeä uudelleen</string>
     <string name="train_more_options">Lisää vaihtoehtoja</string>
-    <string name="train_knows_species">Mitä se osaa tunnistaa (%1$d lajia)</string>
+    <string name="train_knows_species">Mitä se osaa tunnistaa (Luokat: %1$d)</string>
     <string name="train_community">Muiden jakamat mallit</string>
     <string name="train_community_title">Jaetut mallit</string>
     <string name="train_community_intro">Mallit, jotka ihmiset ovat kouluttaneet Med Herb Lensissä ja jakaneet CC BY 4.0 -lisenssillä. Lisää malli kokeillaksesi sitä tai kouluttaaksesi sitä lisää. Mikä tahansa malli voi olla väärässä: älä koskaan käytä kasvia mallin sanoman perusteella.</string>
@@ -363,7 +363,7 @@
     <string name="train_sharing">Jaetaan…</string>
     <string name="train_share_sign_in">Kirjaudu sisään jakaaksesi malleja kaikille, jotta jaettu malli voidaan selvittää, jos siitä ilmoitetaan.</string>
     <string name="train_share_terms_title">Jaetaanko kaikille?</string>
-    <string name="train_share_terms_body">Kuka tahansa Med Herb Lensin käyttäjä voi löytää tämän mallin, lisätä sen ja kouluttaa sitä lisää.\n\n• Se jaetaan Creative Commons Nimeä -lisenssillä (CC BY 4.0), ja ellet poista valintaa jakaessasi, se julkaistaan myös Hugging Facessa, josta kuka tahansa voi ladata sen.\n• Siihen sisältyvät sen nimi, kirjoittamasi lajinimet ja tiivis yhteenveto kuvistasi, jonka avulla se voi jatkaa oppimista. Itse kuviasi ei sisällytetä, eikä sähköpostiasi. Jos olet asettanut tekijän nimen Profiilissa, se näytetään jakajana.\n• Älä käytä ihmisten nimiä, yhteystietoja tai mitään loukkaavaa. Jaetuista malleista voi ilmoittaa, ja poistamme käyttöehtoja rikkovat mallit.\n• Voit lopettaa jakamisen milloin tahansa, jolloin se poistetaan myös Hugging Facesta; muiden jo lisäämät kopiot jäävät heille.</string>
+    <string name="train_share_terms_body">Kuka tahansa Med Herb Lensin käyttäjä voi löytää tämän mallin, lisätä sen ja kouluttaa sitä lisää.\n\n• Se jaetaan Creative Commons Nimeä -lisenssillä (CC BY 4.0), ja ellet poista valintaa jakaessasi, se julkaistaan myös Hugging Facessa, josta kuka tahansa voi ladata sen.\n• Siihen sisältyvät sen nimi, kirjoittamasi luokkien nimet ja tiivis yhteenveto kuvistasi, jonka avulla se voi jatkaa oppimista. Itse kuviasi ei sisällytetä, eikä sähköpostiasi. Jos olet asettanut tekijän nimen Profiilissa, se näytetään jakajana.\n• Älä käytä ihmisten nimiä, yhteystietoja tai mitään loukkaavaa. Jaetuista malleista voi ilmoittaa, ja poistamme käyttöehtoja rikkovat mallit.\n• Voit lopettaa jakamisen milloin tahansa, jolloin se poistetaan myös Hugging Facesta; muiden jo lisäämät kopiot jäävät heille.</string>
     <string name="train_share_accept">Hyväksy ja jaa</string>
     <string name="train_share_confirm_title">Jaetaanko kaikille?</string>
     <string name="train_share_confirm_body">Kuka tahansa Med Herb Lensin käyttäjä voi lisätä sen malleihinsa ja kouluttaa sitä lisää.</string>
@@ -373,7 +373,7 @@
     <string name="train_msg_shared_hf">Jaettu sovelluksessa ja Hugging Facessa.</string>
     <string name="train_msg_shared_hf_later">Jaettu. Se on pian Hugging Facessa.</string>
     <string name="train_msg_share_later">Sitä ei ole vielä jaettu: se jaetaan heti, kun yhteys on käytettävissä, vaikka sulkisit sovelluksen.</string>
-    <string name="train_share_invite_title">Auta muita tunnistamaan nämä kasvit</string>
+    <string name="train_share_invite_title">Auta muita tunnistamaan nämä luokat</string>
     <string name="train_share_invite_body">Jaa mallisi kaikille: muut voivat lisätä sen malleihinsa, ja se auttaa sovelluksen taustalla olevaa tutkimusta. Voit myös julkaista sen Hugging Facessa.</string>
     <string name="train_shared_already">Jaettu kaikille</string>
     <string name="train_training_share_note">Kun se on valmis, voit jakaa sen kaikille, jotta muutkin voivat käyttää sitä.</string>
@@ -381,9 +381,9 @@
     <string name="train_hf_requested">Ei vielä Hugging Facessa: julkaisemme sen pian.</string>
     <string name="train_hf_declined">Ei julkaistu Hugging Facessa.</string>
     <string name="train_share_problem_name">Jaetun mallin nimessä on oltava 1–60 merkkiä. Nimeä se uudelleen ja jaa uudelleen.</string>
-    <string name="train_share_problem_species">Jaetussa mallissa on oltava vähintään 2 ja enintään 500 lajia.</string>
-    <string name="train_share_problem_contact">Sen nimi tai jokin lajinimi näyttää yhteystiedolta (sähköposti, linkki tai puhelinnumero). Jaetut mallit ovat julkisia, joten niitä ei voi jakaa.</string>
-    <string name="train_share_problem_words">Sen nimessä tai jossakin lajinimessä on sana, jota ei voi jakaa. Nimeä se uudelleen tai kouluta malli muilla nimillä.</string>
+    <string name="train_share_problem_species">Jaetussa mallissa on oltava vähintään 2 ja enintään 500 luokkaa.</string>
+    <string name="train_share_problem_contact">Sen nimi tai jokin luokan nimi näyttää yhteystiedolta (sähköposti, linkki tai puhelinnumero). Jaetut mallit ovat julkisia, joten niitä ei voi jakaa.</string>
+    <string name="train_share_problem_words">Sen nimessä tai jossakin luokan nimessä on sana, jota ei voi jakaa. Nimeä se uudelleen tai kouluta malli muilla nimillä.</string>
     <string name="train_share_problem_size">Tämä malli on liian suuri jaettavaksi (yli 25 Mt).</string>
     <string name="train_msg_shared">Jaettu. Kuka tahansa voi nyt lisätä sen kohdasta Muiden jakamat mallit.</string>
     <string name="train_msg_added">Lisätty malleihisi.</string>
@@ -392,12 +392,9 @@
     <string name="train_msg_removed">Ei enää jaettu.</string>
     <string name="train_error_share">Mallia ei voitu jakaa. Tarkista yhteys ja yritä uudelleen.</string>
     <string name="train_error_community">Jaettuihin malleihin ei saatu yhteyttä. Tarkista yhteys ja yritä uudelleen.</string>
-    <plurals name="train_species_count">
-        <item quantity="one">%1$d laji</item>
-        <item quantity="other">%1$d lajia</item>
-    </plurals>
-    <string name="train_knows_hint">Se osaa nimetä vain nämä lajit. Kasvi, joka ei ole mikään niistä, saa silti lähimmän vastineen, joten tarkista prosenttiluku.</string>
-    <string name="train_use_only">Tämä malli osaa tunnistaa, mutta ei oppia lisää täällä: sitä ei jaettu Herb Lensistä tai se jaettiin vanhemmasta versiosta. Uusimmasta Herb Lensistä jaetuille malleille voi antaa uusia lajeja ja kuvia.</string>
+    <string name="train_knows_hint">Se tuntee vain nämä luokat. Kuva mistä tahansa muusta saa silti jonkin niistä, joskus 100 %:n varmuudella.</string>
+    <string name="train_unfamiliar">Tämä ei juuri muistuta kuvia, joista malli on oppinut, joten tulos voi olla väärä.</string>
+    <string name="train_use_only">Tämä malli osaa tunnistaa, mutta ei oppia lisää täällä: sitä ei jaettu Herb Lensistä tai se jaettiin vanhemmasta versiosta. Uusimmasta Herb Lensistä jaetuille malleille voi antaa uusia luokkia ja kuvia.</string>
 
     <!-- Tips on AI terms (InfoTip): a title and a plain explanation each -->
     <string name="term_ai_model">Tekoälymalli</string>
@@ -409,9 +406,9 @@
     <string name="term_identify_modes">Koko näkymä ja Valitse kasvi</string>
     <string name="term_identify_modes_body">Koko näkymä tunnistaa koko kuvan kerralla. Valitse kasvi etsii ensin kuvasta jokaisen erillisen kasvin (kohteen tunnistus) ja merkitsee sen pisteellä, ja tunnistaa sitten vain sen kasvin. Se auttaa, kun näkymässä on useita kasveja.</string>
     <string name="term_base_model">Laatu: mihin mallisi perustuu</string>
-    <string name="term_base_model_body">Mallisi perustuu valmiiseen kuvamalliin, joka tunnistaa jo yleisiä muotoja, värejä ja pintakuvioita. Vain viimeinen vaihe, lajiesi erottaminen toisistaan, opitaan kuvistasi, ja siksi muutama kymmenen kuvaa riittää. Tarkin käyttää DINOv2:ta (Metalta): paljon tarkempi, mutta kunkin kuvan lukeminen kestää kauemmin (noin kymmenesosasekunti uudessa iPhonessa, noin sekunti keskitason puhelimessa), ja ensimmäisellä kerralla ladataan 23 Mt. Nopea käyttää pientä MobileNetiä (Googlen MediaPipesta): nopea, vähemmän tarkka. Aiemmin Tasapainoinen- tai Paras-asetuksella tehdyt mallit säilyttävät suuremman MobileNetin, jolla ne tehtiin.</string>
+    <string name="term_base_model_body">Mallisi perustuu valmiiseen kuvamalliin, joka tunnistaa jo yleisiä muotoja, värejä ja pintakuvioita. Vain viimeinen vaihe, luokkiesi erottaminen toisistaan, opitaan kuvistasi, ja siksi muutama kymmenen kuvaa riittää. Tarkin käyttää DINOv2:ta (Metalta): paljon tarkempi, mutta kunkin kuvan lukeminen kestää kauemmin (noin kymmenesosasekunti uudessa iPhonessa, noin sekunti keskitason puhelimessa), ja ensimmäisellä kerralla ladataan 23 Mt. Nopea käyttää pientä MobileNetiä (Googlen MediaPipesta): nopea, vähemmän tarkka. Aiemmin Tasapainoinen- tai Paras-asetuksella tehdyt mallit säilyttävät suuremman MobileNetin, jolla ne tehtiin.</string>
     <string name="term_training">Koulutus</string>
-    <string name="term_training_body">Mallin opettamista esimerkeistä. Annat sille kuvia lajeittain lajiteltuina; kierros kierrokselta se mukauttaa itseään, kunnes se osaa erottaa ne toisistaan. Täällä kaikki tapahtuu laitteellasi, eikä kuviasi lähetetä.</string>
+    <string name="term_training_body">Mallin opettamista esimerkeistä. Annat sille kuvia luokittain lajiteltuina; kierros kierrokselta se mukauttaa itseään, kunnes se osaa erottaa ne toisistaan. Täällä kaikki tapahtuu laitteellasi, eikä kuviasi lähetetä.</string>
     <string name="term_round">Kierros (epookki)</string>
     <string name="term_round_body">Yksi läpikäynti kaikista koulutuskuvista. Jokaisen kierroksen jälkeen malli tarkistetaan tarkistuskuvilla. Koulutus pysähtyy, kun se lakkaa paranemasta, tai kun kierrosten enimmäismäärä täyttyy.</string>
     <string name="term_checking_photos">Tarkistuskuvat (validointi)</string>
@@ -421,9 +418,9 @@
     <string name="term_loss">Virhe (häviö)</string>
     <string name="term_loss_body">Luku sille, kuinka väärässä mallin vastaukset ovat, ottaen huomioon kuinka varma se oli. Pienempi on parempi. Jos virhe kuvissa, joista se oppii, jatkaa laskuaan samalla kun virhe tarkistuskuvissa kasvaa, malli opettelee kuvansa ulkoa sen sijaan, että oppisi (ylisovitus).</string>
     <string name="term_confusion">Sekaannusmatriisi</string>
-    <string name="term_confusion_body">Taulukko testikuvista. Jokainen rivi on laji, jota kuva todella esittää; jokainen sarake on laji, jonka malli sanoi. Lävistäjän luvut ovat oikeita vastauksia; muut näyttävät, mitkä lajit se sekoittaa.</string>
+    <string name="term_confusion_body">Taulukko testikuvista. Jokainen rivi on luokka, jota kuva todella esittää; jokainen sarake on luokka, jonka malli sanoi. Lävistäjän luvut ovat oikeita vastauksia; muut näyttävät, mitkä luokat se sekoittaa.</string>
     <string name="term_continual">Laske, Säilytä vanhat tai Kouluta kaikki uudelleen</string>
-    <string name="term_continual_body">Laske muodostaa mallin kaikista kuvista: kunkin lajin keskimääräisen kuvan sekä sen, miten kuvat vaihtelevat, yhteisesti kaikille lajeille. Koulutuskierroksia ei ole, joten se kestää hetken, se ei koskaan unohda, ja se oli testeissämme tarkin. Kun lisäät myöhemmin lajeja tai kuvia, Säilytä vanhat kouluttaa uusilla kuvilla ja otoksella aiemmista, joten se on nopea eikä unohda, mitä se osasi (jatkuva oppiminen). Kouluta kaikki uudelleen aloittaa alusta kaikista kuvista: hitaampi, joskus hieman tarkempi.</string>
+    <string name="term_continual_body">Laske muodostaa mallin kaikista kuvista: kunkin luokan keskimääräisen kuvan sekä sen, miten kuvat vaihtelevat, yhteisesti kaikille luokille. Koulutuskierroksia ei ole, joten se kestää hetken, se ei koskaan unohda, ja se oli testeissämme tarkin. Kun lisäät myöhemmin luokkia tai kuvia, Säilytä vanhat kouluttaa uusilla kuvilla ja otoksella aiemmista, joten se on nopea eikä unohda, mitä se osasi (jatkuva oppiminen). Kouluta kaikki uudelleen aloittaa alusta kaikista kuvista: hitaampi, joskus hieman tarkempi.</string>
     <string name="term_learning_rate">Oppimisnopeus</string>
     <string name="term_learning_rate_body">Kuinka suuren askeleen malli ottaa joka kerta korjatessaan itseään. Liian suuri, niin se poukkoilee asettumatta; liian pieni, niin se oppii hyvin hitaasti.</string>
     <string name="term_batch_size">Erän koko</string>
@@ -436,10 +433,10 @@
     <string name="term_seed_body">Aloitusluku koulutuksen satunnaisille valinnoille, kuten sille, mitkä kuvat jätetään sivuun. Sama siemen ja samat kuvat tuottavat saman mallin, joten tuloksen voi toistaa.</string>
     <string name="term_hidden_layer">Piilokerros</string>
     <string name="term_hidden_layer_body">Ylimääräinen yksikkökerros perusmallin ja vastauksen välissä, jonka avulla malli voi oppia monimutkaisempia eroja. 0 tarkoittaa, ettei kerrosta ole: yksinkertaisempi, nopeampi ja yleensä riittävä.</string>
-    <string name="term_class_balance">Lajien tasapainotus</string>
-    <string name="term_class_balance_body">Kun joillakin lajeilla on paljon vähemmän kuvia, malli suosii helposti muita. Tasapainotus painottaa harvinaisemman lajin jokaista kuvaa enemmän, jotta kaikki lajit painavat yhtä paljon.</string>
+    <string name="term_class_balance">Luokkien tasapainotus</string>
+    <string name="term_class_balance_body">Kun joillakin luokilla on paljon vähemmän kuvia, malli suosii helposti muita. Tasapainotus painottaa harvinaisemman luokan jokaista kuvaa enemmän, jotta kaikki luokat painavat yhtä paljon.</string>
     <string name="term_tflite">TensorFlow Lite -tiedosto (.tflite)</string>
-    <string name="term_tflite_body">Vakiotiedostomuoto tekoälymalleille, jotka toimivat puhelimissa ja muissa pienissä laitteissa. Tällä tavalla tallennettu malli, jonka sisällä on lajiluettelo, toimii muissakin TensorFlow Lite -malleja käyttävissä sovelluksissa, ei vain Med Herb Lensissä.</string>
+    <string name="term_tflite_body">Vakiotiedostomuoto tekoälymalleille, jotka toimivat puhelimissa ja muissa pienissä laitteissa. Tällä tavalla tallennettu malli, jonka sisällä on luokkaluettelo, toimii muissakin TensorFlow Lite -malleja käyttävissä sovelluksissa, ei vain Med Herb Lensissä.</string>
     <string name="term_hugging_face">Hugging Face</string>
     <string name="term_hugging_face_body">Julkinen verkkosivusto, jossa tutkijat ja kehittäjät jakavat tekoälymalleja. Siellä julkaiseminen antaa muiden löytää, ladata ja viitata malliisi.</string>
     <string name="tip_open">Mikä tämä on: %1$s?</string>

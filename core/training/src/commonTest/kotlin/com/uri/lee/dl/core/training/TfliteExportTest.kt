@@ -4,6 +4,8 @@ import kotlin.test.Test
 import kotlin.test.assertContentEquals
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
+import kotlin.test.assertNotNull
+import kotlin.test.assertNull
 import kotlin.test.assertTrue
 
 class TfliteExportTest {
@@ -46,6 +48,27 @@ class TfliteExportTest {
         val model = FlatBufferReader(TfliteExport.export(identityBackbone(8), head, labels(head.classes)))
 
         model.tables(model.root, 4).drop(1).forEach { buffer -> assertEquals(0, (model.deref(model.field(buffer, 0)!!) + 4) % 16) }
+    }
+
+    @Test
+    fun givesTheEmbeddingInsteadOfTheProbabilities() {
+        val head = HeadTrainer.train(clusters(3, 10, 8, 0.3f), 3, TrainingOptions(maxEpochs = 2)).head
+        val exported = TfliteExport.export(identityBackbone(8), head, labels(head.classes))
+        val copy = assertNotNull(TfliteExport.embedder(exported))
+        val model = FlatBufferReader(copy)
+
+        val graph = model.tables(model.root, 2).single()
+        val output = model.tables(graph, TfliteExport.SUBGRAPH_TENSORS)[model.ints(graph, TfliteExport.SUBGRAPH_OUTPUTS).single()]
+        assertEquals(listOf(1, 8), model.ints(output, TfliteExport.TENSOR_SHAPE))
+        // Nothing else changed, and not in the model it was made from
+        assertEquals(exported.size, copy.size)
+        assertTrue(exported.indices.count { exported[it] != copy[it] } in 1..4)
+    }
+
+    @Test
+    fun onlyItsOwnModelsGiveTheEmbedding() {
+        assertNull(TfliteExport.embedder(identityBackbone(8)))
+        assertNull(TfliteExport.embedder(byteArrayOf(1, 2, 3)))
     }
 
     @Test

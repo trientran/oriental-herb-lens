@@ -22,6 +22,7 @@ import com.uri.lee.dl.testing.fakes.FakeAuthRepository
 import com.uri.lee.dl.testing.fakes.FakeCommunityModelRepository
 import com.uri.lee.dl.testing.fakes.FakeSettingsRepository
 import com.uri.lee.dl.testing.fakes.MemoryAppFiles
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.test.runTest
 import kotlin.test.Test
@@ -75,14 +76,20 @@ class SampleDatasetsTest : MainDispatcherTest() {
     private val reader = com.uri.lee.dl.domain.ml.PhotoReader { photo ->
         files.files[photo.uri]?.let { ReadPhoto(Pixels(it[0].toFloat()), 1, 1) }
     }
+    /** Holds the model back while it's set, as a slow device would. */
+    private var gate: CompletableDeferred<Unit>? = null
     private val embedders = ImageEmbedderLoader {
         object : ImageEmbedder {
-            override suspend fun embed(image: ClassifierImage) = floatArrayOf((image as Pixels).value, 1f)
+            override suspend fun embed(image: ClassifierImage): FloatArray {
+                gate?.await()
+                return floatArrayOf((image as Pixels).value, 1f)
+            }
         }
     }
     private val backbones = object : Backbones {
         override val available = listOf("dinov2_vits14")
         override suspend fun location(name: String, onDownloading: (received: Long, total: Long?) -> Unit) = name
+        override suspend fun isDownloaded(name: String) = true
         override suspend fun read(name: String) = ByteArray(0)
     }
     private val events = mutableListOf<AnalyticsEvent>()
@@ -154,6 +161,46 @@ class SampleDatasetsTest : MainDispatcherTest() {
 
         again.onAction(TrainingAction.DeleteModel(id))
         assertTrue(files.files.keys.none { it.startsWith("models/$id/") })
+    }
+
+    /** A sample's model as it is once trained, and its id. */
+    private suspend fun trainedSample(): String {
+        val vm = viewModel(Samples())
+        vm.onAction(TrainingAction.AddSample("invasive-plants", "Invasive plants"))
+        val model = assertNotNull(vm.state.value.model)
+        store.save(model.copy(trainedClasses = model.classes))
+        return model.id
+    }
+
+    @Test
+    fun `trying a model made from a sample starts with a photo it has not seen`() = runTest {
+        val id = trainedSample()
+        val vm = viewModel(Samples())
+        vm.onAction(TrainingAction.Open(TrainingScreen.Use(id)))
+
+        assertEquals(vm.state.value.samplePhotos.first().image.uri, vm.state.value.photo)
+        assertEquals(2, vm.state.value.predictions.size)
+
+        // The camera is still a tap away, and coming back starts with the photo again
+        vm.onAction(TrainingAction.BackToCamera)
+        assertNull(vm.state.value.photo)
+        vm.onAction(TrainingAction.Back)
+        vm.onAction(TrainingAction.Open(TrainingScreen.Use(id)))
+        assertNotNull(vm.state.value.photo)
+    }
+
+    @Test
+    fun `a photo's result is dropped once the user went to the camera`() = runTest {
+        val id = trainedSample()
+        val slow = CompletableDeferred<Unit>().also { gate = it }
+        val vm = viewModel(Samples())
+        vm.onAction(TrainingAction.Open(TrainingScreen.Use(id)))
+        assertNotNull(vm.state.value.photo)
+        vm.onAction(TrainingAction.BackToCamera)
+        slow.complete(Unit)
+
+        assertNull(vm.state.value.photo)
+        assertEquals(emptyList(), vm.state.value.predictions)
     }
 
     @Test

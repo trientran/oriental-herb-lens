@@ -240,10 +240,10 @@
     <string name="nav_train">Funza</string>
     <string name="train_models_title">Modeli zako</string>
     <string name="train_models_empty_title">Funza modeli yako ya kwanza</string>
-    <string name="train_models_empty_body">Ifundishe Herb Lens spishi zako mwenyewe: ongeza picha za kila spishi na itazijifunza kwenye kifaa hiki.</string>
+    <string name="train_models_empty_body">Ifundishe Herb Lens aina zako mwenyewe: ongeza picha za kila aina na itazijifunza kwenye kifaa hiki.</string>
     <string name="train_new_model">Modeli mpya</string>
     <string name="train_import_model">Leta modeli (.tflite)</string>
-    <string name="train_model_summary">Spishi %1$d · %2$s</string>
+    <string name="train_model_summary">Aina: %1$d · %2$s</string>
     <string name="train_model_untrained">bado haijafunzwa</string>
     <string name="train_model_imported">imeletwa</string>
     <string name="train_model_trained_here">imefunzwa hapa</string>
@@ -252,14 +252,14 @@
     <string name="train_name_placeholder">Magugu ya bustani</string>
     <string name="train_how_photos">Ungependa kuongeza picha vipi?</string>
     <string name="train_collect">Kusanya</string>
-    <string name="train_collect_body">Piga au chagua picha, spishi moja kwa wakati</string>
+    <string name="train_collect_body">Piga au chagua picha, aina moja kwa wakati</string>
     <string name="train_import_folder">Leta folda</string>
     <string name="train_import_zip">Leta zip</string>
-    <string name="train_import_body">Folda ndogo moja ya picha kwa kila spishi</string>
+    <string name="train_import_body">Folda ndogo moja ya picha kwa kila aina</string>
     <string name="train_photos_count">Picha %1$d</string>
     <string name="train_add_at_least">Picha %1$d · ongeza angalau %2$d</string>
-    <string name="train_add_species">Ongeza spishi</string>
-    <string name="train_species_name">Jina la spishi</string>
+    <string name="train_add_species">Ongeza aina</string>
+    <string name="train_species_name">Jina la aina</string>
     <string name="train_add">Ongeza</string>
     <string name="train_cancel">Ghairi</string>
     <string name="train_add_photos">Ongeza picha</string>
@@ -295,7 +295,7 @@
     <string name="train_quality_balanced">Uwiano</string>
     <string name="train_quality_best">Bora zaidi</string>
     <string name="train_quality_fixed">Ubora hauwezi kubadilishwa baada ya kuongeza picha: ndio unaoamua jinsi zilivyosomwa.</string>
-    <string name="train_when_adding">Unapoongeza spishi au picha baadaye</string>
+    <string name="train_when_adding">Unapoongeza aina au picha baadaye</string>
     <string name="train_update_calculate">Kokotoa (inapendekezwa)</string>
     <string name="train_update_replay">Hifadhi za zamani (kurudia)</string>
     <string name="train_update_retrain">Funza upya kila kitu</string>
@@ -308,20 +308,20 @@
     <string name="train_validation_share">Picha za ukaguzi (sehemu)</string>
     <string name="train_test_share">Picha za majaribio (sehemu)</string>
     <string name="train_seed">Mbegu</string>
-    <string name="train_class_balanced">Sawazisha spishi zenye picha chache</string>
+    <string name="train_class_balanced">Sawazisha aina zenye picha chache</string>
     <string name="train_hidden_units">Vipimo vya safu fiche (0 kwa hakuna)</string>
-    <string name="train_replay_per_class">Picha za awali zinazorudiwa kwa kila spishi</string>
+    <string name="train_replay_per_class">Picha za awali zinazorudiwa kwa kila aina</string>
     <string name="train_under_the_hood">Kinachoendelea ndani</string>
     <string name="train_confusion">Michanganyiko (mistari: halisi, safu: iliyotabiriwa)</string>
     <string name="train_save">Hifadhi</string>
     <string name="train_use_pick_photo">Chagua picha</string>
-    <string name="train_use_hint">Elekeza kamera kwenye mmea au chagua picha.</string>
+    <string name="train_use_hint">Elekeza kamera kwenye kile unachotaka kutambua au chagua picha.</string>
     <string name="train_error_read">Baadhi ya picha hazikuweza kusomwa na zimerukwa.</string>
     <string name="train_error_download">Modeli ya msingi haikuweza kupakuliwa. Kagua muunganisho wako na ujaribu tena.</string>
     <string name="train_error_train">Mafunzo yamesimama kwa sababu ya hitilafu. Jaribu tena.</string>
-    <string name="train_error_no_labels">Faili hii haina orodha ya spishi, kwa hivyo haiwezi kutumika. Modeli zilizotengenezwa kwenye Herb Lens zinayo.</string>
+    <string name="train_error_no_labels">Faili hii haina orodha ya aina, kwa hivyo haiwezi kutumika. Modeli zilizotengenezwa kwenye Herb Lens zinayo.</string>
     <string name="train_error_import">Haikuweza kusomwa. Jaribu tena.</string>
-    <string name="train_error_species">Kwanza ongeza picha za angalau spishi mbili.</string>
+    <string name="train_error_species">Kwanza ongeza picha za angalau aina mbili.</string>
     <string name="train_error_open">Modeli hii haikuweza kufunguliwa.</string>
     <string name="train_ok">Sawa</string>
     <string name="train_open">Fungua</string>
@@ -336,7 +336,7 @@
     <string name="train_model_imported_trainable">imeletwa · inaweza kuendelea kujifunza</string>
     <string name="train_rename">Badilisha jina</string>
     <string name="train_more_options">Chaguo zaidi</string>
-    <string name="train_knows_species">Kile inachoweza kutambua (spishi %1$d)</string>
+    <string name="train_knows_species">Kile inachoweza kutambua (Aina: %1$d)</string>
     <string name="train_community">Modeli zilizoshirikiwa na wengine</string>
     <string name="train_community_title">Modeli zilizoshirikiwa</string>
     <string name="train_community_intro">Modeli ambazo watu wamefunza kwenye Med Herb Lens na kushiriki chini ya leseni ya CC BY 4.0. Ongeza moja ili uijaribu au uendelee kuifunza. Modeli yoyote inaweza kukosea: kamwe usitumie mmea kwa sababu ya kile modeli inasema.</string>
@@ -363,7 +363,7 @@
     <string name="train_sharing">Inashiriki…</string>
     <string name="train_share_sign_in">Ingia ili kushiriki modeli na kila mtu, ili modeli iliyoshirikiwa iweze kufuatiliwa ikiripotiwa.</string>
     <string name="train_share_terms_title">Ushiriki na kila mtu?</string>
-    <string name="train_share_terms_body">Yeyote anayetumia Med Herb Lens ataweza kupata modeli hii, kuiongeza na kuendelea kuifunza.\n\n• Inashirikiwa chini ya leseni ya Creative Commons Attribution (CC BY 4.0) na, usipozima unaposhiriki, inachapishwa pia kwenye Hugging Face, ambapo yeyote anaweza kuipakua.\n• Ina jina lake, majina ya spishi uliyoandika na muhtasari wa picha zako unaoiwezesha kuendelea kujifunza. Picha zenyewe hazijajumuishwa, wala barua pepe yako. Ukiweka jina la kutajwa kwenye Wasifu, linaonyeshwa kama jina la aliyeshiriki.\n• Usitumie majina ya watu, taarifa za mawasiliano au chochote cha kuudhi. Modeli zilizoshirikiwa zinaweza kuripotiwa, na tunaondoa zinazokiuka masharti ya matumizi.\n• Unaweza kuacha kushiriki wakati wowote, jambo ambalo linaiondoa pia kwenye Hugging Face; nakala ambazo wengine wameshaongeza zinabaki kwao.</string>
+    <string name="train_share_terms_body">Yeyote anayetumia Med Herb Lens ataweza kupata modeli hii, kuiongeza na kuendelea kuifunza.\n\n• Inashirikiwa chini ya leseni ya Creative Commons Attribution (CC BY 4.0) na, usipozima unaposhiriki, inachapishwa pia kwenye Hugging Face, ambapo yeyote anaweza kuipakua.\n• Ina jina lake, majina ya aina uliyoandika na muhtasari wa picha zako unaoiwezesha kuendelea kujifunza. Picha zenyewe hazijajumuishwa, wala barua pepe yako. Ukiweka jina la kutajwa kwenye Wasifu, linaonyeshwa kama jina la aliyeshiriki.\n• Usitumie majina ya watu, taarifa za mawasiliano au chochote cha kuudhi. Modeli zilizoshirikiwa zinaweza kuripotiwa, na tunaondoa zinazokiuka masharti ya matumizi.\n• Unaweza kuacha kushiriki wakati wowote, jambo ambalo linaiondoa pia kwenye Hugging Face; nakala ambazo wengine wameshaongeza zinabaki kwao.</string>
     <string name="train_share_accept">Kubali na ushiriki</string>
     <string name="train_share_confirm_title">Ushiriki na kila mtu?</string>
     <string name="train_share_confirm_body">Yeyote anayetumia Med Herb Lens ataweza kuiongeza kwenye modeli zake na kuendelea kuifunza.</string>
@@ -373,7 +373,7 @@
     <string name="train_msg_shared_hf">Imeshirikiwa kwenye programu na kwenye Hugging Face.</string>
     <string name="train_msg_shared_hf_later">Imeshirikiwa. Itakuwa kwenye Hugging Face hivi karibuni.</string>
     <string name="train_msg_share_later">Bado haijashirikiwa: itashirikiwa mara tu kukiwa na muunganisho, hata ukifunga programu.</string>
-    <string name="train_share_invite_title">Wasaidie wengine kutambua mimea hii</string>
+    <string name="train_share_invite_title">Wasaidie wengine kutambua aina hizi</string>
     <string name="train_share_invite_body">Shiriki modeli yako na kila mtu: wengine wanaweza kuiongeza kwenye modeli zao, na hilo linasaidia utafiti ulio nyuma ya programu. Unaweza pia kuichapisha kwenye Hugging Face.</string>
     <string name="train_shared_already">Imeshirikiwa na kila mtu</string>
     <string name="train_training_share_note">Ikiwa tayari, unaweza kuishiriki na kila mtu ili wengine nao waweze kuitumia.</string>
@@ -381,9 +381,9 @@
     <string name="train_hf_requested">Bado haiko kwenye Hugging Face: tutaichapisha hivi karibuni.</string>
     <string name="train_hf_declined">Haijachapishwa kwenye Hugging Face.</string>
     <string name="train_share_problem_name">Jina la modeli iliyoshirikiwa linapaswa kuwa na herufi 1 hadi 60. Ibadilishe jina na uishiriki tena.</string>
-    <string name="train_share_problem_species">Modeli iliyoshirikiwa inahitaji angalau spishi 2 na isizidi 500.</string>
-    <string name="train_share_problem_contact">Jina lake au jina la spishi linaonekana kama taarifa za mawasiliano (barua pepe, kiungo au namba ya simu). Modeli zilizoshirikiwa ni za umma, kwa hivyo hilo haliwezi kushirikiwa.</string>
-    <string name="train_share_problem_words">Jina lake au jina la spishi lina neno lisiloweza kushirikiwa. Ibadilishe jina, au funza modeli kwa majina mengine.</string>
+    <string name="train_share_problem_species">Modeli iliyoshirikiwa inahitaji angalau aina 2 na isizidi 500.</string>
+    <string name="train_share_problem_contact">Jina lake au jina la aina linaonekana kama taarifa za mawasiliano (barua pepe, kiungo au namba ya simu). Modeli zilizoshirikiwa ni za umma, kwa hivyo hilo haliwezi kushirikiwa.</string>
+    <string name="train_share_problem_words">Jina lake au jina la aina lina neno lisiloweza kushirikiwa. Ibadilishe jina, au funza modeli kwa majina mengine.</string>
     <string name="train_share_problem_size">Modeli hii ni kubwa mno kushirikiwa (zaidi ya 25 MB).</string>
     <string name="train_msg_shared">Imeshirikiwa. Sasa yeyote anaweza kuiongeza kutoka Modeli zilizoshirikiwa na wengine.</string>
     <string name="train_msg_added">Imeongezwa kwenye modeli zako.</string>
@@ -392,12 +392,9 @@
     <string name="train_msg_removed">Haishirikiwi tena.</string>
     <string name="train_error_share">Modeli haikuweza kushirikiwa. Kagua muunganisho wako na ujaribu tena.</string>
     <string name="train_error_community">Modeli zilizoshirikiwa hazipatikani. Kagua muunganisho wako na ujaribu tena.</string>
-    <plurals name="train_species_count">
-        <item quantity="one">Spishi %1$d</item>
-        <item quantity="other">Spishi %1$d</item>
-    </plurals>
-    <string name="train_knows_hint">Inaweza kutaja spishi hizi pekee. Mmea usio mmoja wao bado hupata ulinganifu wa karibu zaidi, kwa hivyo kagua asilimia.</string>
-    <string name="train_use_only">Modeli hii inaweza kutambua, lakini haiwezi kuendelea kujifunza hapa: haikushirikiwa kutoka Herb Lens, au ni ya toleo la zamani. Modeli zilizoshirikiwa kutoka toleo jipya zaidi la Herb Lens zinaweza kupata spishi na picha mpya.</string>
+    <string name="train_knows_hint">Inajua aina hizi pekee. Picha ya kitu kingine chochote bado hupata mojawapo, wakati mwingine kwa 100%.</string>
+    <string name="train_unfamiliar">Hii haifanani sana na picha ambazo modeli ilijifunza kwazo, kwa hiyo matokeo yanaweza kuwa si sahihi.</string>
+    <string name="train_use_only">Modeli hii inaweza kutambua, lakini haiwezi kuendelea kujifunza hapa: haikushirikiwa kutoka Herb Lens, au ni ya toleo la zamani. Modeli zilizoshirikiwa kutoka toleo jipya zaidi la Herb Lens zinaweza kupata aina na picha mpya.</string>
 
     <!-- Tips on AI terms (InfoTip): a title and a plain explanation each -->
     <string name="term_ai_model">Modeli ya AI</string>
@@ -409,9 +406,9 @@
     <string name="term_identify_modes">Mwonekano mzima na Chagua mmea</string>
     <string name="term_identify_modes_body">Mwonekano mzima hutambua picha nzima kwa mara moja. Chagua mmea kwanza hupata kila mmea tofauti kwenye picha (ugunduzi wa vitu) na kuuwekea alama ya nukta, kisha hutambua mmea huo pekee. Husaidia mimea kadhaa inapoonekana.</string>
     <string name="term_base_model">Ubora: modeli yako imejengwa juu ya nini</string>
-    <string name="term_base_model_body">Modeli yako imejengwa juu ya modeli ya picha iliyo tayari inayotambua maumbo, rangi na umbile la jumla. Kutoka picha zako, hatua ya mwisho pekee ndiyo hujifunzwa, yaani kutofautisha spishi zako, ndiyo maana picha makumi kadhaa zinatosha. Sahihi zaidi hutumia DINOv2 (ya Meta): sahihi zaidi kwa mbali, lakini kusoma kila picha huchukua muda mrefu zaidi (takriban sehemu ya kumi ya sekunde kwenye iPhone mpya, takriban sekunde moja kwenye simu ya kiwango cha kati), na mara ya kwanza hupakua 23 MB. Haraka hutumia MobileNet ndogo (kutoka MediaPipe ya Google): haraka, si sahihi sana. Modeli zilizotengenezwa awali kwa Uwiano au Bora zaidi huendelea kutumia MobileNet kubwa iliyotumika kuzitengeneza.</string>
+    <string name="term_base_model_body">Modeli yako imejengwa juu ya modeli ya picha iliyo tayari inayotambua maumbo, rangi na umbile la jumla. Kutoka picha zako, hatua ya mwisho pekee ndiyo hujifunzwa, yaani kutofautisha aina zako, ndiyo maana picha makumi kadhaa zinatosha. Sahihi zaidi hutumia DINOv2 (ya Meta): sahihi zaidi kwa mbali, lakini kusoma kila picha huchukua muda mrefu zaidi (takriban sehemu ya kumi ya sekunde kwenye iPhone mpya, takriban sekunde moja kwenye simu ya kiwango cha kati), na mara ya kwanza hupakua 23 MB. Haraka hutumia MobileNet ndogo (kutoka MediaPipe ya Google): haraka, si sahihi sana. Modeli zilizotengenezwa awali kwa Uwiano au Bora zaidi huendelea kutumia MobileNet kubwa iliyotumika kuzitengeneza.</string>
     <string name="term_training">Mafunzo</string>
-    <string name="term_training_body">Kuifundisha modeli kwa mifano. Unaipa picha zilizopangwa kwa spishi; mzunguko baada ya mzunguko hujirekebisha hadi ijifunze kuzitofautisha. Hapa kila kitu kinafanyika kwenye kifaa chako na picha zako hazipakiwi.</string>
+    <string name="term_training_body">Kuifundisha modeli kwa mifano. Unaipa picha zilizopangwa kwa aina; mzunguko baada ya mzunguko hujirekebisha hadi ijifunze kuzitofautisha. Hapa kila kitu kinafanyika kwenye kifaa chako na picha zako hazipakiwi.</string>
     <string name="term_round">Mzunguko (epoch)</string>
     <string name="term_round_body">Kupitia picha zote za mafunzo mara moja. Baada ya kila mzunguko modeli hukaguliwa kwenye picha za ukaguzi. Mafunzo husimama inapoacha kuboreka au baada ya mizunguko ya juu zaidi.</string>
     <string name="term_checking_photos">Picha za ukaguzi (uthibitishaji)</string>
@@ -421,9 +418,9 @@
     <string name="term_loss">Kosa (hasara)</string>
     <string name="term_loss_body">Namba inayoonyesha jinsi majibu ya modeli yalivyo makosa, ikizingatia jinsi ilivyokuwa na uhakika. Chini ni bora. Ikiwa kosa kwenye picha inazojifunza kutoka linaendelea kushuka huku la picha za ukaguzi likipanda, modeli inakariri picha zake badala ya kujifunza (overfitting).</string>
     <string name="term_confusion">Jedwali la michanganyiko</string>
-    <string name="term_confusion_body">Jedwali la picha za majaribio. Kila mstari ni spishi ambayo picha inaonyesha kweli; kila safu ni spishi ambayo modeli ilisema. Namba kwenye mlalo ni majibu sahihi; nyingine zinaonyesha spishi zipi inazichanganya.</string>
+    <string name="term_confusion_body">Jedwali la picha za majaribio. Kila mstari ni aina ambayo picha inaonyesha kweli; kila safu ni aina ambayo modeli ilisema. Namba kwenye mlalo ni majibu sahihi; nyingine zinaonyesha aina zipi inazichanganya.</string>
     <string name="term_continual">Kokotoa, Hifadhi za zamani au Funza upya kila kitu</string>
-    <string name="term_continual_body">Kokotoa huweka modeli kutoka picha zote: picha ya wastani ya kila spishi, na jinsi picha zinavyotofautiana, jambo linaloshirikiwa na spishi zote. Hakuna mizunguko ya mafunzo, kwa hivyo huchukua muda mfupi tu, haisahau kamwe, na katika majaribio yetu ilikuwa sahihi zaidi. Unapoongeza spishi au picha baadaye, Hifadhi za zamani hufunza kwa picha mpya pamoja na sampuli ya zile za awali; ni haraka na haisahau ilichojua (ujifunzaji endelevu). Funza upya kila kitu huanza mwanzo kwa picha zote: polepole zaidi, wakati mwingine sahihi kidogo zaidi.</string>
+    <string name="term_continual_body">Kokotoa huweka modeli kutoka picha zote: picha ya wastani ya kila aina, na jinsi picha zinavyotofautiana, jambo linaloshirikiwa na aina zote. Hakuna mizunguko ya mafunzo, kwa hivyo huchukua muda mfupi tu, haisahau kamwe, na katika majaribio yetu ilikuwa sahihi zaidi. Unapoongeza aina au picha baadaye, Hifadhi za zamani hufunza kwa picha mpya pamoja na sampuli ya zile za awali; ni haraka na haisahau ilichojua (ujifunzaji endelevu). Funza upya kila kitu huanza mwanzo kwa picha zote: polepole zaidi, wakati mwingine sahihi kidogo zaidi.</string>
     <string name="term_learning_rate">Kasi ya kujifunza</string>
     <string name="term_learning_rate_body">Ukubwa wa hatua ambayo modeli huchukua kila inapojirekebisha. Ikiwa kubwa mno huruka huku na huko bila kutulia; ikiwa ndogo mno hujifunza polepole sana.</string>
     <string name="term_batch_size">Ukubwa wa kundi</string>
@@ -436,10 +433,10 @@
     <string name="term_seed_body">Namba ya kuanzia kwa machaguo ya nasibu ya mafunzo, kama picha zipi zitengwe. Mbegu ileile na picha zilezile hutoa modeli ileile, kwa hivyo matokeo yanaweza kurudiwa.</string>
     <string name="term_hidden_layer">Safu fiche</string>
     <string name="term_hidden_layer_body">Safu ya ziada ya vipimo kati ya modeli ya msingi na jibu, inayoiwezesha modeli kujifunza tofauti tata zaidi. 0 inamaanisha hakuna: rahisi, haraka na kwa kawaida inatosha.</string>
-    <string name="term_class_balance">Kusawazisha spishi</string>
-    <string name="term_class_balance_body">Spishi fulani zinapokuwa na picha chache sana, modeli huelekea kupendelea nyingine. Kusawazisha huhesabu kila picha ya spishi adimu zaidi, ili kila spishi iwe na uzito sawa.</string>
+    <string name="term_class_balance">Kusawazisha aina</string>
+    <string name="term_class_balance_body">Aina fulani zinapokuwa na picha chache sana, modeli huelekea kupendelea nyingine. Kusawazisha huhesabu kila picha ya aina adimu zaidi, ili kila aina iwe na uzito sawa.</string>
     <string name="term_tflite">Faili ya TensorFlow Lite (.tflite)</string>
-    <string name="term_tflite_body">Muundo wa kawaida wa faili kwa modeli za AI zinazofanya kazi kwenye simu na vifaa vingine vidogo. Modeli iliyohifadhiwa hivi, ikiwa na orodha ya spishi ndani, hufanya kazi pia kwenye programu nyingine zinazoendesha modeli za TensorFlow Lite, si kwenye Med Herb Lens pekee.</string>
+    <string name="term_tflite_body">Muundo wa kawaida wa faili kwa modeli za AI zinazofanya kazi kwenye simu na vifaa vingine vidogo. Modeli iliyohifadhiwa hivi, ikiwa na orodha ya aina ndani, hufanya kazi pia kwenye programu nyingine zinazoendesha modeli za TensorFlow Lite, si kwenye Med Herb Lens pekee.</string>
     <string name="term_hugging_face">Hugging Face</string>
     <string name="term_hugging_face_body">Tovuti ya umma ambapo watafiti na wasanidi programu hushiriki modeli za AI. Kuchapisha hapo huwawezesha wengine kupata, kupakua na kunukuu modeli yako.</string>
     <string name="tip_open">%1$s ni nini?</string>
@@ -447,7 +444,7 @@
     <string name="details_map_note">Mahali pa picha panatoka kwa watu walioshiriki picha hizo na hapajakaguliwa, kwa hivyo huenda pasiwe sahihi.</string>
     <string name="train_intro_title">Funza ni ya nini?</string>
     <string name="train_intro_body">Funza hutengeneza modeli yako mwenyewe ya AI inayotofautisha vitu unavyochagua, iliyojifunza kutoka picha zako mwenyewe. Si kwa mimea tu: inafanya kazi katika nyanja yoyote ambapo vitu vinaweza kutofautishwa kwenye picha, kama kilimo (kwa mfano kupanga nyanya zilizovunwa kwa ubora), misitu, usalama wa kibiolojia (kugundua wadudu waharibifu, magonjwa au magugu) au ufundishaji na utafiti katika tiba. Mafunzo hufanyika kwenye kifaa hiki.\n\nKwa sasa hutengeneza modeli za uainishaji wa picha pekee: modeli inayosema picha inaonyesha kategoria ipi kati ya zako (spishi, madaraja, hali). Modeli unazofunza ni kwa ajili ya kujifunza na utafiti: usizitegemee pekee katika maamuzi yanayohitaji mtaalamu, kama utambuzi wa ugonjwa au kama chakula ni salama.</string>
-    <string name="train_intro_steps">Ipe modeli jina, ongeza kila kategoria pamoja na picha zake, ifunze, kisha uijaribu kwa kamera.</string>
+    <string name="train_intro_steps">Ipe modeli jina, ongeza kila aina pamoja na picha zake, ifunze, kisha uijaribu kwa kamera.</string>
 
     <!-- Research survey invitation: the recruitment letter approved by UNE HREC, adapted only to say the app is on more than Android, to name the button instead of a link, and to give the email address -->
     <string name="survey_title">Dodoso la utafiti</string>

@@ -101,6 +101,9 @@ interface Backbones {
      */
     suspend fun location(name: String, onDownloading: (received: Long, total: Long?) -> Unit = { _, _ -> }): String
 
+    /** Whether the backbone is on the device, so [location] won't download it. */
+    suspend fun isDownloaded(name: String): Boolean
+
     /** The backbone file itself (to build a standalone .tflite from). */
     suspend fun read(name: String): ByteArray
 }

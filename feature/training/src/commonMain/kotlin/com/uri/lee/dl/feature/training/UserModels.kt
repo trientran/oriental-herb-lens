@@ -4,9 +4,11 @@ import com.uri.lee.dl.core.training.ClassifierHead
 import com.uri.lee.dl.core.training.EpochStats
 import com.uri.lee.dl.core.training.Evaluation
 import com.uri.lee.dl.core.training.Example
+import com.uri.lee.dl.core.training.Familiarity
 import com.uri.lee.dl.core.training.HeadTrainer
 import com.uri.lee.dl.core.training.ModelPack
 import com.uri.lee.dl.core.training.SldaClassifier
+import com.uri.lee.dl.core.training.TfliteExport
 import com.uri.lee.dl.core.training.TrainingOptions
 import com.uri.lee.dl.domain.media.LocalImage
 import com.uri.lee.dl.domain.training.AppFiles
@@ -18,9 +20,15 @@ import kotlin.random.Random
  * quality it was made with (it decides how its photos were read), so earlier choices stay for the
  * models that use them; new models are offered the [offered] ones.
  */
-enum class Quality(val backbone: String, val augment: Boolean, val offered: Boolean) {
+enum class Quality(
+    val backbone: String,
+    val augment: Boolean,
+    val offered: Boolean,
+    /** Whether its embeddings tell photos unlike the training photos well enough to warn of them (see [Familiarity]). */
+    val warnsOfUnfamiliar: Boolean = false,
+) {
     /** DINOv2 ViT-S/14: by far the most accurate (about 96 % on another phone's photos in the invasive-plants study, against 70–80 % for the MobileNets), slower to read photos. */
-    MOST_ACCURATE("dinov2_vits14", augment = false, offered = true),
+    MOST_ACCURATE("dinov2_vits14", augment = false, offered = true, warnsOfUnfamiliar = true),
 
     /** The small MobileNet: quickest to read photos and run, least accurate. */
     FAST("mobilenet_v3_small", augment = false, offered = true),
@@ -144,7 +152,8 @@ data class UserModel(
 /**
  * Models in the app's files, one folder each under models/: settings (meta.txt), species
  * (classes.txt), every photo's embedding (embeddings.bin), the trained layers (head.json), the
- * standalone classifier (model.tflite), the last report (report.txt) and, for a model made from a
+ * standalone classifier (model.tflite; embedder.tflite, a copy that gives embeddings, only where the
+ * backbone isn't on the device), the last report (report.txt) and, for a model made from a
  * sample dataset, its held-out photos (sample/). [photoFiles] opens those photos; without it (tests)
  * none are listed.
  */
@@ -203,6 +212,7 @@ class UserModelStore(private val files: AppFiles, private val photoFiles: PhotoF
     suspend fun saveTrained(model: UserModel, head: ClassifierHead, tflite: ByteArray) {
         files.write("$ROOT/${model.id}/head.json", ModelPack(model.backbone, model.trainedClasses, head).toJson().encodeToByteArray())
         files.write("$ROOT/${model.id}/model.tflite", tflite)
+        files.delete("$ROOT/${model.id}/embedder.tflite")
         save(model)
     }
 
@@ -276,6 +286,16 @@ class UserModelStore(private val files: AppFiles, private val photoFiles: PhotoF
 
     /** Where the embedder loader can open the model's .tflite. */
     suspend fun tfliteLocation(id: String): String = files.location("$ROOT/$id/model.tflite")
+
+    /**
+     * Where the embedder loader can open a copy of model [id] that gives a photo's embedding
+     * instead of its probabilities, made the first time; null if the model can't.
+     */
+    suspend fun embedderLocation(id: String): String? {
+        val name = "$ROOT/$id/embedder.tflite"
+        if ("embedder.tflite" !in files.list("$ROOT/$id")) files.write(name, TfliteExport.embedder(tflite(id) ?: return null) ?: return null)
+        return files.location(name)
+    }
 
     private fun values(text: String) = text.lines().filter { '=' in it }.associate { it.substringBefore('=') to it.substringAfter('=') }
 
@@ -432,9 +452,9 @@ object SharedModel {
 
     /** What a shared .tflite carries for further training, or null for any other model. */
     fun unpack(tflite: ByteArray): Unpacked? {
-        val json = com.uri.lee.dl.core.training.TfliteExport.packedFile(tflite, MODEL) ?: return null
+        val json = TfliteExport.packedFile(tflite, MODEL) ?: return null
         val pack = runCatching { ModelPack.fromJson(json.decodeToString()) }.getOrNull() ?: return null
-        val replay = com.uri.lee.dl.core.training.TfliteExport.packedFile(tflite, REPLAY)?.let(UserModelStore::decodeExamples).orEmpty()
+        val replay = TfliteExport.packedFile(tflite, REPLAY)?.let(UserModelStore::decodeExamples).orEmpty()
         return Unpacked(pack, replay)
     }
 
@@ -461,6 +481,10 @@ object ModelTrainer {
     enum class Share { TRAIN, VALIDATION, TEST }
 
     class Result(val head: ClassifierHead, val report: ModelReport, val trainedThrough: Int)
+
+    /** The embeddings of the photos [model] learned from: whole photos in its last training, but for its test photos. */
+    fun learned(model: UserModel, examples: List<StoredExample>): List<FloatArray> =
+        examples.filter { it.original && it.photo <= model.trainedThrough && share(it.photo, model.settings.expert) != Share.TEST }.map { it.embedding }
 
     fun share(photo: Int, expert: ExpertSettings): Share {
         val bucket = Random(expert.seed * 1_000_003 + photo).nextFloat()
