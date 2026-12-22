@@ -1,13 +1,15 @@
 Thank you for reviewing Med Herb Lens 2.8. No demo account is needed: everything except contributing works without an account.
 
-NEW SINCE 2.6 (Train tab, all optional)
+NEW SINCE 2.6
+- Species names: shown in the app's language when available, otherwise in English, otherwise the scientific name.
+In the Train tab (all optional):
 - Percentages: models trained on the device now show more realistic percentages.
 - Minimum confidence: the setting in Profile now also applies to models the user trained (Try it).
 - Unfamiliar photos: Try it shows a warning when a photo looks unlike the ones the model learned from.
 To see these: Train > Try a sample > Invasive plants > Download, then Train, then Try it.
 
 PURPOSE AND AUDIENCE
-Med Herb Lens identifies herbal plants, focusing on herbs used in Vietnam, and lets people browse 4,799 species with Vietnamese, English and scientific names. Identification and training run on the device and work offline. Free, no ads, no in-app purchases. Part of a PhD research project at the University of New England, Australia. For ages 13 and over: herbalists, students, researchers, gardeners. It gives no medical advice and says results must be checked with an expert.
+Med Herb Lens identifies herbal plants, focusing on herbs used in Vietnam, and lets people browse 4,799 species by common or scientific name. Identification and training run on the device and work offline. Free, no ads, no in-app purchases. Part of a PhD research project at the University of New England, Australia. For ages 13 and over: herbalists, students, researchers, gardeners. It gives no medical advice and says results must be checked with an expert.
 
 HOW TO USE IT
 - Identify: point the camera at a plant, or pick a photo. Sample photos with instructions: https://medherblens.com/sample-photos
@@ -28,7 +30,7 @@ EXTERNAL SERVICES
 - Qualtrics: optional anonymous research survey (Profile > Research survey).
 
 REGIONS
-Works the same everywhere; on devices set to Vietnamese or the Vietnam region, Vietnamese names come first.
+Works the same everywhere. Species names follow the app's language, not the region.
 
 REGULATED INDUSTRY / THIRD-PARTY MATERIAL
 Not a regulated industry; no medical or health services. Species data from GBIF (open licences); reference photos from GBIF and iNaturalist contributors under Creative Commons, each credited.
