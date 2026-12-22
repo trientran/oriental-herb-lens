@@ -1,3 +1,4 @@
+import java.security.MessageDigest
 import java.util.Properties
 import org.commonmark.parser.Parser
 import org.commonmark.renderer.html.HtmlRenderer
@@ -342,5 +343,17 @@ val site by tasks.registering(Sync::class) {
                 }
                 if (clean != text) page.writeText(clean)
             }
+
+        // Browsers keep herblens.js for hours (Cloudflare's Browser Cache TTL), but fetch the page and the app's
+        // text files anew each time. After a release, a returning visitor's old code would read the new text at the
+        // wrong places and stay on the loading screen. So the page asks for the code by its content: ?v=<hash>.
+        val app = destinationDir.resolve("app")
+        val hash = MessageDigest.getInstance("SHA-256").digest(app.resolve("herblens.js").readBytes())
+            .take(8).joinToString("") { "%02x".format(it) }
+        val appPage = app.resolve("index.html")
+        val script = "src=\"herblens.js\""
+        val html = appPage.readText()
+        check(script in html) { "app/index.html doesn't load herblens.js as expected: add the version to its new address" }
+        appPage.writeText(html.replace(script, "src=\"herblens.js?v=$hash\""))
     }
 }
