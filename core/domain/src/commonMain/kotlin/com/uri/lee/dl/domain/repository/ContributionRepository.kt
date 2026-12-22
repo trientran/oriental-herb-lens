@@ -9,6 +9,6 @@ data class UploadedImage(val url: String, val uploaderId: String, val location: 
 interface ContributionRepository {
     suspend fun addImages(herbId: Long, images: List<UploadedImage>)
 
-    /** A common (vernacular) name for the herb in [language], an ISO 639-1 code from NameLanguages.ENABLED. */
+    /** A common (vernacular) name for the herb in [language], an ISO 639-1 code from NameLanguages.SUGGESTIBLE. */
     suspend fun suggestName(herbId: Long, language: String, name: String)
 }

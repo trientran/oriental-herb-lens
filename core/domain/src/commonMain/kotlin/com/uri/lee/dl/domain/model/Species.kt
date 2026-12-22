@@ -30,19 +30,18 @@ data class Species(
         else -> otherNames[language].orEmpty()
     }
 
-    val preferredVietnameseName: String? get() = vietnameseNames.firstOrNull()
     val preferredEnglishName: String? get() = englishNames.firstOrNull()
 
-    /**
-     * The name shown first: Vietnamese for readers in or from Vietnam, English for everyone else,
-     * and the scientific name when the species has no common name in that language.
-     */
-    fun displayName(vietnameseFirst: Boolean): String =
-        (if (vietnameseFirst) preferredVietnameseName else preferredEnglishName) ?: scientificName
+    /** Its common names for a reader of [language]: in that language, or else in its closest relative (see [NameLanguages.related]). */
+    fun localNames(language: String): List<String> =
+        names(language).ifEmpty { NameLanguages.related(language)?.let(::names).orEmpty() }
 
-    /** The common name in the other language, shown under [displayName]; null when there's none. */
-    fun otherName(vietnameseFirst: Boolean): String? =
-        if (vietnameseFirst) preferredEnglishName else preferredVietnameseName
+    /** The name shown first: in the reader's [language], or else the English name, or else the scientific name. */
+    fun displayName(language: String): String =
+        localNames(language).firstOrNull() ?: preferredEnglishName ?: scientificName
+
+    /** The English name, shown under [displayName]; null when there's none or it's shown first already. */
+    fun otherName(language: String): String? = preferredEnglishName?.takeIf { it != displayName(language) }
 }
 
 /** The languages of species' common (vernacular) names, by ISO 639-1 code. */
@@ -50,11 +49,17 @@ object NameLanguages {
     const val VIETNAMESE = "vi"
     const val ENGLISH = "en"
 
-    /**
-     * The languages the app shows names in. The catalog may hold names in others
-     * (`vernacularName_<code>` columns); they're kept but not shown.
-     */
-    val ENABLED: List<String> = listOf(VIETNAMESE, ENGLISH)
+    /** The languages a species' names are listed in for a reader of [language]: that language, then English. */
+    fun shownTo(language: String): List<String> = listOf(language, ENGLISH).distinct()
+
+    /** The language whose names a reader of [language] can use when there are none in their own, or null. */
+    fun related(language: String): String? = when (language) {
+        "zh" -> "zh-Hant"
+        "zh-Hant" -> "zh"
+        "pt" -> "pt-BR"
+        "pt-BR" -> "pt"
+        else -> null
+    }
 
     /**
      * The languages users can suggest a name in: the interface's languages this run. The Firestore

@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Caută plante</string>
-    <string name="search_placeholder">Nume vietnamez, științific sau englezesc</string>
     <string name="cd_clear_search">Șterge căutarea</string>
     <string name="cd_voice_search">Caută vocal</string>
     <string name="search_no_results">Nicio plantă nu se potrivește cu „%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Adaugă fotografii</string>
     <string name="details_share_in_apps">Pentru a distribui fotografii cu această plantă, folosește aplicația Med Herb Lens pe Android sau iPhone.</string>
     <string name="details_names">Nume</string>
-    <string name="details_vietnamese_names">Vietnameză</string>
     <string name="details_english_names">Engleză</string>
     <string name="details_classification">Clasificare</string>
     <string name="details_family">Familie</string>

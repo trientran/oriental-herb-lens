@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">ශාක සොයන්න</string>
-    <string name="search_placeholder">වියට්නාම, විද්‍යාත්මක හෝ ඉංග්‍රීසි නම</string>
     <string name="cd_clear_search">සෙවීම හිස් කරන්න</string>
     <string name="cd_voice_search">හඬින් සොයන්න</string>
     <string name="search_no_results">“%1$s” ට ගැළපෙන ශාකයක් නැත</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">ඡායාරූප එක් කරන්න</string>
     <string name="details_share_in_apps">මෙම ශාකයේ ඡායාරූප බෙදා ගැනීමට Android හෝ iPhone හි Med Herb Lens යෙදුම භාවිත කරන්න.</string>
     <string name="details_names">නම්</string>
-    <string name="details_vietnamese_names">වියට්නාම</string>
     <string name="details_english_names">ඉංග්‍රීසි</string>
     <string name="details_classification">වර්ගීකරණය</string>
     <string name="details_family">කුලය</string>

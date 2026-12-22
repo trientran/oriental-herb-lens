@@ -1,6 +1,7 @@
 package com.uri.lee.dl.data.catalog
 
 import com.uri.lee.dl.core.common.text.PlatformTextNormalizer
+import com.uri.lee.dl.domain.model.AppLanguages
 import com.uri.lee.dl.domain.search.SpeciesSearchIndex
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -36,14 +37,14 @@ class BundledContentTest {
     fun `known species carry their Vietnamese names`() {
         val byName = catalog.species.associateBy { it.scientificName }
 
-        assertEquals("Đinh lăng", byName.getValue("Polyscias fruticosa").preferredVietnameseName)
-        assertEquals("Bạc hà", byName.getValue("Mentha arvensis").preferredVietnameseName)
+        assertEquals("Đinh lăng", byName.getValue("Polyscias fruticosa").vietnameseNames.firstOrNull())
+        assertEquals("Bạc hà", byName.getValue("Mentha arvensis").vietnameseNames.firstOrNull())
         assertEquals(listOf("Okra"), byName.getValue("Abelmoschus esculentus").englishNames)
     }
 
     @Test
     fun `search ranks the expected species first`() {
-        val index = SpeciesSearchIndex(catalog.species)
+        val index = SpeciesSearchIndex(catalog.species, "vi")
         fun first(q: String) = index.search(q).firstOrNull()?.species?.scientificName
 
         assertEquals("Polyscias fruticosa", first("dinh lang"))
@@ -57,5 +58,14 @@ class BundledContentTest {
     private companion object {
         /** Host tests run in the module directory. */
         val ASSETS = File("../../androidApp/assets")
+    }
+
+    @Test
+    fun `species have names in the interface's other languages`() {
+        val periwinkle = catalog.species.single { it.scientificName == "Catharanthus roseus" }
+
+        assertEquals("pervenche de Madagascar", periwinkle.displayName("fr"))
+        assertTrue(catalog.species.count { it.names("de").isNotEmpty() } > 700)
+        assertTrue(catalog.species.flatMap { it.otherNames.keys }.all { it in AppLanguages.CODES })
     }
 }

@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Hikaroka zavamaniry</string>
-    <string name="search_placeholder">Anarana vietnamiana, siantifika na anglisy</string>
     <string name="cd_clear_search">Fafao ny fikarohana</string>
     <string name="cd_voice_search">Fikarohana amin'ny feo</string>
     <string name="search_no_results">Tsy misy zavamaniry mifanaraka amin'ny “%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Hanampy sary</string>
     <string name="details_share_in_apps">Mba hizarana sarin'ity zavamaniry ity, ampiasao ny fampiharana Med Herb Lens amin'ny Android na iPhone.</string>
     <string name="details_names">Anarana</string>
-    <string name="details_vietnamese_names">Vietnamiana</string>
     <string name="details_english_names">Anglisy</string>
     <string name="details_classification">Fanasokajiana</string>
     <string name="details_family">Fianakaviana</string>

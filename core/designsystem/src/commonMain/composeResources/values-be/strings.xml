@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Шукаць расліны</string>
-    <string name="search_placeholder">В’етнамская, навуковая ці англійская назва</string>
     <string name="cd_clear_search">Ачысціць пошук</string>
     <string name="cd_voice_search">Пошук голасам</string>
     <string name="search_no_results">Няма раслін, што адпавядаюць «%1$s»</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Дадаць фота</string>
     <string name="details_share_in_apps">Каб падзяліцца фота гэтай расліны, карыстайцеся праграмай Med Herb Lens на Android або iPhone.</string>
     <string name="details_names">Назвы</string>
-    <string name="details_vietnamese_names">В’етнамскія</string>
     <string name="details_english_names">Англійскія</string>
     <string name="details_classification">Класіфікацыя</string>
     <string name="details_family">Сямейства</string>

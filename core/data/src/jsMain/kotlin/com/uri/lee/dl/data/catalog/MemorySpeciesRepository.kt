@@ -4,6 +4,7 @@ import co.touchlab.kermit.Logger
 import com.uri.lee.dl.core.common.text.VietnameseText
 import com.uri.lee.dl.data.content.ReleaseSource
 import com.uri.lee.dl.domain.model.ContentKind
+import com.uri.lee.dl.domain.model.NamePreference
 import com.uri.lee.dl.domain.model.Species
 import com.uri.lee.dl.domain.repository.SpeciesRepository
 import com.uri.lee.dl.domain.search.SpeciesMatch
@@ -27,15 +28,13 @@ internal class MemorySpeciesRepository(
     private val http: HttpClient,
     private val releases: ReleaseSource,
     private val reader: SpeciesCsvReader,
+    private val names: NamePreference,
 ) : SpeciesRepository {
 
-    private class Catalog(species: List<Species>) {
+    private class Catalog(species: List<Species>, language: String) {
         val byId = species.associateBy { it.id }
-        val byVietnamese = species.sortedWith(
-            compareBy<Species> { it.sortVietnamese.isEmpty() }.thenBy { it.sortVietnamese }.thenBy { it.sortScientific },
-        )
         val byScientific = species.sortedBy { it.sortScientific }
-        val index = SpeciesSearchIndex(species)
+        val index = SpeciesSearchIndex(species, language)
     }
 
     private val mutex = Mutex()
@@ -50,15 +49,13 @@ internal class MemorySpeciesRepository(
 
     override suspend fun all(): List<Species> = catalog().byScientific
 
-    override suspend fun page(offset: Int, limit: Int, sortByVietnameseName: Boolean): List<Species> {
-        val sorted = if (sortByVietnameseName) catalog().byVietnamese else catalog().byScientific
-        return sorted.drop(offset).take(limit)
-    }
+    override suspend fun page(offset: Int, limit: Int): List<Species> =
+        catalog().byScientific.drop(offset).take(limit)
 
     override suspend fun search(query: String, limit: Int): List<SpeciesMatch> = catalog().index.search(query, limit)
 
     private suspend fun catalog(): Catalog = catalog ?: mutex.withLock {
-        catalog ?: Catalog(load()).also { catalog = it }
+        catalog ?: Catalog(load(), names.language()).also { catalog = it }
     }
 
     private suspend fun load(): List<Species> {
@@ -102,8 +99,7 @@ internal class MemorySpeciesRepository(
         const val BUNDLED_CATALOG = "herb_catalog.csv"
         val log = Logger.withTag("Catalog")
 
-        // The same order as the SQLite catalog's sort columns
-        val Species.sortVietnamese get() = VietnameseText.normalizeQuery(preferredVietnameseName.orEmpty())
+        // The same order as the SQLite catalog's sort column
         val Species.sortScientific get() = VietnameseText.normalizeQuery(scientificName)
     }
 }

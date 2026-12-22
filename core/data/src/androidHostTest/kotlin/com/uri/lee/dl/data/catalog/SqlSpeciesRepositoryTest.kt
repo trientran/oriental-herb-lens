@@ -28,7 +28,7 @@ class SqlSpeciesRepositoryTest {
     private val dispatcher = StandardTestDispatcher()
     private val scope = TestScope(dispatcher)
     private val db = HerbLensDatabase(JdbcSqliteDriver(JdbcSqliteDriver.IN_MEMORY).also { HerbLensDatabase.Schema.create(it) })
-    private val repository = SqlSpeciesRepository(db, source, SpeciesCsvReader(PlatformTextNormalizer), AppDispatchers(dispatcher, dispatcher, dispatcher))
+    private val repository = SqlSpeciesRepository(db, source, SpeciesCsvReader(PlatformTextNormalizer), AppDispatchers(dispatcher, dispatcher, dispatcher), { "vi" })
 
     @Test
     fun `species round-trip through the database with all their names`() = scope.runTest {
@@ -51,10 +51,9 @@ class SqlSpeciesRepositoryTest {
     }
 
     @Test
-    fun `Vietnamese order ignores diacritics and puts unnamed species last`() = scope.runTest {
-        assertEquals(listOf(1L, 3L, 2L), repository.page(0, 10, sortByVietnameseName = true).map { it.id })
-        assertEquals(listOf(2L, 1L, 3L), repository.page(0, 10, sortByVietnameseName = false).map { it.id })
-        assertEquals(listOf(3L), repository.page(1, 1, sortByVietnameseName = true).map { it.id })
+    fun `species are listed by scientific name`() = scope.runTest {
+        assertEquals(listOf(2L, 1L, 3L), repository.page(0, 10).map { it.id })
+        assertEquals(listOf(1L), repository.page(1, 1).map { it.id })
     }
 
     @Test

@@ -72,11 +72,22 @@ nobody runs an older version, then delete it along with the Firebase Storage fil
 
 Each species' common names are in the catalog CSV, names separated by `; `, the preferred one
 first: `vietnameseName` for Vietnamese and `vernacularName` for English. Names in other languages
-go in a column per language, `vernacularName_<code>` with an ISO 639-1 code (e.g.
-`vernacularName_zh`). The app reads them all, but shows, and takes suggestions in, only the
-languages in `NameLanguages.ENABLED` (Vietnamese and English), until the research ethics approval
-for others. Accepted user suggestions (`tools/moderate.py suggestions`) go in the column for their
-language.
+go in a column per language, `vernacularName_<code>` with an `AppLanguages` code (e.g.
+`vernacularName_zh`).
+
+Species are named in the interface's language, whichever it is, with the English name under it;
+without a name in that language the English one is shown, or else the scientific one. A species'
+page lists its names in the interface's language and in English. Search finds names in every
+language. Simplified and Traditional Chinese stand in for each other, as do the two Portugueses.
+
+The catalog holds only the columns the app reads; the rest of GBIF's export (internal keys, crawl
+dates) is left out to keep the bundled file small. `speciesKey` finds a species' full record on GBIF.
+
+The names in other languages come from the GBIF Backbone Taxonomy (CC BY 4.0), like the species
+themselves. `tools/species_names.py` fills them in: run it alone to see the numbers, and with
+`--apply` to write the catalog. They are published names, never machine translations. Accepted user
+suggestions (`tools/moderate.py suggestions`) go in the column for their language, and the script
+keeps them.
 
 ## Publishing a new version
 

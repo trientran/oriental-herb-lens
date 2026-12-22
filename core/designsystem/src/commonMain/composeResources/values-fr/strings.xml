@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Rechercher des plantes</string>
-    <string name="search_placeholder">Nom vietnamien, scientifique ou anglais</string>
     <string name="cd_clear_search">Effacer la recherche</string>
     <string name="cd_voice_search">Recherche vocale</string>
     <string name="search_no_results">Aucune plante ne correspond à « %1$s »</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Ajouter des photos</string>
     <string name="details_share_in_apps">Pour partager des photos de cette plante, utilisez l’application Med Herb Lens sur Android ou iPhone.</string>
     <string name="details_names">Noms</string>
-    <string name="details_vietnamese_names">Vietnamien</string>
     <string name="details_english_names">Anglais</string>
     <string name="details_classification">Classification</string>
     <string name="details_family">Famille</string>

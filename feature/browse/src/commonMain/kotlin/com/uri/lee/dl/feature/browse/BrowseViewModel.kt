@@ -52,7 +52,6 @@ data class BrowseState(
 @OptIn(FlowPreview::class, ExperimentalCoroutinesApi::class)
 class BrowseViewModel(
     private val catalog: SpeciesRepository,
-    private val sortByVietnameseName: Boolean,
     private val classifier: HerbClassifier,
 ) : MviViewModel<BrowseState, BrowseAction>(BrowseState()) {
 
@@ -104,7 +103,7 @@ class BrowseViewModel(
                 setState { copy(needsPhotos = false, needsPhotosAvailable = false) }
                 return@launch
             }
-            val needed = catalog.all().filter { it.id !in known }.sortedWith(catalogOrder())
+            val needed = catalog.all().filter { it.id !in known }.sortedBy { it.scientificName }
             setState { copy(needsPhotosSpecies = needed) }
         } catch (e: CancellationException) {
             throw e
@@ -114,17 +113,12 @@ class BrowseViewModel(
         }
     }
 
-    /** The order [SpeciesRepository.page] lists the catalog in. */
-    private fun catalogOrder(): Comparator<Species> =
-        if (sortByVietnameseName) compareBy<Species>({ it.preferredVietnameseName == null }, { it.preferredVietnameseName?.lowercase() }, { it.scientificName })
-        else compareBy { it.scientificName }
-
     private fun loadMore() {
         if (!hasMore || loading?.isActive == true || currentState.hasError) return
         loading = viewModelScope.launch {
             setState { copy(isLoading = true) }
             try {
-                val page = catalog.page(currentState.species.size, PAGE_SIZE, sortByVietnameseName)
+                val page = catalog.page(currentState.species.size, PAGE_SIZE)
                 hasMore = page.size == PAGE_SIZE
                 setState { copy(species = species + page, isLoading = false) }
             } catch (e: CancellationException) {

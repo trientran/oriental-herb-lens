@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Tìm cây thuốc</string>
-    <string name="search_placeholder">Tên tiếng Việt, tên khoa học hoặc tiếng Anh</string>
     <string name="cd_clear_search">Xóa nội dung tìm</string>
     <string name="cd_voice_search">Tìm bằng giọng nói</string>
     <string name="search_no_results">Không tìm thấy “%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Thêm ảnh</string>
     <string name="details_share_in_apps">Để chia sẻ ảnh loài này, hãy dùng ứng dụng Med Herb Lens trên Android hoặc iPhone.</string>
     <string name="details_names">Tên gọi</string>
-    <string name="details_vietnamese_names">Tiếng Việt</string>
     <string name="details_english_names">Tiếng Anh</string>
     <string name="details_classification">Phân loại</string>
     <string name="details_family">Họ</string>

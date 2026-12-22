@@ -71,7 +71,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.uri.lee.dl.core.designsystem.LegalLinks
-import com.uri.lee.dl.core.designsystem.LocalVietnameseFirst
+import com.uri.lee.dl.core.designsystem.LocalLanguageName
+import com.uri.lee.dl.core.designsystem.LocalNameLanguage
 import com.uri.lee.dl.core.designsystem.component.DialogLayer
 import com.uri.lee.dl.core.designsystem.component.EmptyState
 import com.uri.lee.dl.core.designsystem.component.ErrorState
@@ -106,7 +107,6 @@ import com.uri.lee.dl.core.designsystem.resources.details_place_photo
 import com.uri.lee.dl.core.designsystem.resources.details_place_photos
 import com.uri.lee.dl.core.designsystem.resources.details_share_in_apps
 import com.uri.lee.dl.core.designsystem.resources.details_suggest_name
-import com.uri.lee.dl.core.designsystem.resources.details_vietnamese_names
 import com.uri.lee.dl.core.designsystem.resources.details_view_on_gbif
 import com.uri.lee.dl.core.designsystem.resources.generic_error
 import com.uri.lee.dl.core.designsystem.resources.notice_contributor_hidden
@@ -170,7 +170,7 @@ fun HerbDetailsRoute(
         PhotoViewer(
             photos = state.photos,
             startIndex = index.coerceIn(0, (state.photos.size - 1).coerceAtLeast(0)),
-            speciesName = species?.displayName(LocalVietnameseFirst.current).orEmpty(),
+            speciesName = species?.displayName(LocalNameLanguage.current).orEmpty(),
             onDismiss = { viewModel.onAction(HerbDetailsAction.ViewPhoto(null)) },
             onReport = { photo, reason -> viewModel.onAction(HerbDetailsAction.Report(photo, reason)) },
             onHideContributor = { viewModel.onAction(HerbDetailsAction.HideContributor(it)) },
@@ -218,7 +218,7 @@ fun HerbDetailsScreen(
             TopAppBar(
                 title = {
                     Text(
-                        state.species?.displayName(LocalVietnameseFirst.current).orEmpty(),
+                        state.species?.displayName(LocalNameLanguage.current).orEmpty(),
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                     )
@@ -288,13 +288,14 @@ private fun DetailsContent(
             onDismiss = { showInfo = false },
         )
     }
+    val names = shownNames(species)
     LazyColumn(
         modifier = Modifier.widthIn(max = spacing.maxContentWidth).fillMaxWidth(),
         contentPadding = PaddingValues(spacing.lg),
         verticalArrangement = Arrangement.spacedBy(spacing.lg),
     ) {
         item("photos") {
-            val name = species.displayName(LocalVietnameseFirst.current)
+            val name = species.displayName(LocalNameLanguage.current)
             when {
                 photos.isNotEmpty() -> PhotoCarousel(photos, name) { onAction(HerbDetailsAction.ViewPhoto(it)) }
                 photosLoading -> PhotosLoading()
@@ -305,7 +306,7 @@ private fun DetailsContent(
         item("title") {
             SelectionContainer {
                 Column(verticalArrangement = Arrangement.spacedBy(spacing.xs)) {
-                    val commonName = species.displayName(LocalVietnameseFirst.current).takeIf { it != species.scientificName }
+                    val commonName = species.displayName(LocalNameLanguage.current).takeIf { it != species.scientificName }
                     commonName?.let { Text(it, style = MaterialTheme.typography.headlineMedium) }
                     ScientificName(
                         species.scientificName,
@@ -342,13 +343,13 @@ private fun DetailsContent(
         }
         // Where photos can't be shared (the web), where they can
         if (onAddPhotos == null) item("share-in-apps") { ShareInApps() }
-        // Every common name in the languages the app shows, with a warning that nobody checked them
-        if (NameLanguages.ENABLED.any { species.names(it).isNotEmpty() }) {
+        // Every common name in the reader's language and in English, with a warning that nobody checked them
+        if (names.isNotEmpty()) {
             item("names") {
                 SectionCard(stringResource(Res.string.details_names), titleAction = { UnverifiedNames() }) {
                     SelectionContainer {
                         Column(verticalArrangement = Arrangement.spacedBy(spacing.sm)) {
-                            NameLanguages.ENABLED.forEach { language -> NameList(languageName(language), species.names(language)) }
+                            names.forEach { (language, list) -> LabeledValue(languageName(language), list.joinToString(" · ")) }
                         }
                     }
                 }
@@ -447,18 +448,16 @@ private fun formatCoordinates(location: GeoLocation): String {
     return "${four(location.latitude)}, ${four(location.longitude)}"
 }
 
+/** Its common names in the reader's language and in English, by language, leaving out a language without any. */
 @Composable
-private fun NameList(label: String, names: List<String>) {
-    if (names.isEmpty()) return
-    LabeledValue(label, names.joinToString(" · "))
-}
+internal fun shownNames(species: Species): Map<String, List<String>> = NameLanguages.shownTo(LocalNameLanguage.current)
+    .associateWith(species::localNames).filterValues { it.isNotEmpty() }
 
 /** A language's name, from its ISO 639-1 code. */
 @Composable
 internal fun languageName(code: String): String = when (code) {
-    NameLanguages.VIETNAMESE -> stringResource(Res.string.details_vietnamese_names)
     NameLanguages.ENGLISH -> stringResource(Res.string.details_english_names)
-    else -> code.uppercase()
+    else -> LocalLanguageName.current(code)
 }
 
 /** A warning beside "Names": common names come from GBIF and users, and experts haven't checked them. */

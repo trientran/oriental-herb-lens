@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Cari tanaman obat</string>
-    <string name="search_placeholder">Nama Vietnam, ilmiah, atau Inggris</string>
     <string name="cd_clear_search">Hapus pencarian</string>
     <string name="cd_voice_search">Cari dengan suara</string>
     <string name="search_no_results">Tidak ada tanaman obat yang cocok dengan “%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Tambahkan foto</string>
     <string name="details_share_in_apps">Untuk membagikan foto tanaman ini, gunakan aplikasi Med Herb Lens di Android atau iPhone.</string>
     <string name="details_names">Nama</string>
-    <string name="details_vietnamese_names">Vietnam</string>
     <string name="details_english_names">Inggris</string>
     <string name="details_classification">Klasifikasi</string>
     <string name="details_family">Famili</string>

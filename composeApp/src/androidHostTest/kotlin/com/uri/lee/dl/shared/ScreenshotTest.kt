@@ -13,7 +13,7 @@ import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onRoot
 import com.github.takahirom.roborazzi.captureRoboImage
-import com.uri.lee.dl.core.designsystem.LocalVietnameseFirst
+import com.uri.lee.dl.core.designsystem.LocalNameLanguage
 import com.uri.lee.dl.core.designsystem.theme.HerbLensTheme
 import com.uri.lee.dl.domain.media.LocalImage
 import com.uri.lee.dl.domain.ml.Region
@@ -232,7 +232,7 @@ class ScreenshotTest {
 
     @Config(qualifiers = "+vi")
     @Test fun browseVietnamese() = light("browse_vi") {
-        CompositionLocalProvider(LocalVietnameseFirst provides true) {
+        CompositionLocalProvider(LocalNameLanguage provides "vi") {
             BrowseScreen(BrowseState(species = Samples.catalog, isLoading = false), {}, {}, selectedId = null)
         }
     }
@@ -291,10 +291,10 @@ private object Samples {
         Species(6, "Piper sarmentosum", "Roxb.", "Piperaceae", "Piper", listOf("Lá lốt"), emptyList()),
     )
     val matches = listOf(
-        SpeciesMatch(dinhLang, "Đinh lăng", NameKind.VIETNAMESE, 0..8, 1030),
+        SpeciesMatch(dinhLang, "Đinh lăng", NameKind.LOCAL, 0..8, 1030),
         SpeciesMatch(
             Species(1, "Polyscias guilfoylei", "", "Araliaceae", "Polyscias", listOf("Đinh lăng lá tròn"), emptyList()),
-            "Đinh lăng lá tròn", NameKind.VIETNAMESE, 0..8, 830,
+            "Đinh lăng lá tròn", NameKind.LOCAL, 0..8, 830,
         ),
     )
     val photos = listOf(

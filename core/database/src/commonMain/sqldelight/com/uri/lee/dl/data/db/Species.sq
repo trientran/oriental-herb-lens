@@ -7,7 +7,7 @@ CREATE TABLE species (
     genus TEXT NOT NULL,
     vietnamese_names TEXT NOT NULL,
     english_names TEXT NOT NULL,
-    -- Folded preferred names, for diacritic-insensitive sorting
+    -- sort_vietnamese is unused (kept, as dropping it takes a migration); sort_scientific is the folded name to sort by
     sort_vietnamese TEXT NOT NULL,
     sort_scientific TEXT NOT NULL,
     -- Taxonomy, added in schema 2 (1.sqm); new columns go last, as ALTER TABLE appends them
@@ -43,12 +43,6 @@ SELECT * FROM species;
 
 count:
 SELECT count(*) FROM species;
-
--- Species without a Vietnamese name go last.
-pageByVietnamese:
-SELECT * FROM species
-ORDER BY sort_vietnamese = '', sort_vietnamese, sort_scientific
-LIMIT :limit OFFSET :offset;
 
 pageByScientific:
 SELECT * FROM species

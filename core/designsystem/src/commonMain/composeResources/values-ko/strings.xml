@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">식물 검색</string>
-    <string name="search_placeholder">베트남어명, 학명 또는 영어명</string>
     <string name="cd_clear_search">검색어 지우기</string>
     <string name="cd_voice_search">음성으로 검색</string>
     <string name="search_no_results">‘%1$s’와 일치하는 식물이 없습니다</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">사진 추가</string>
     <string name="details_share_in_apps">이 식물의 사진을 공유하려면 Android 또는 iPhone에서 Med Herb Lens 앱을 사용하세요.</string>
     <string name="details_names">이름</string>
-    <string name="details_vietnamese_names">베트남어</string>
     <string name="details_english_names">영어</string>
     <string name="details_classification">분류</string>
     <string name="details_family">과</string>

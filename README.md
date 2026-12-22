@@ -23,17 +23,19 @@ on Android, iOS and the web.
   be, with its confidence. *Whole view* identifies everything in sight; *Pick a plant* finds each
   plant and identifies one at a time. Identification happens on the device and works offline.
 - **Browse and search.** 4,799 species from the [GBIF](https://www.gbif.org) backbone taxonomy,
-  searchable by Vietnamese (with or without diacritics), English or scientific name. Each species
-  shows its names, classification and full GBIF record, with reference photos from GBIF and
-  iNaturalist contributors and photos shared by users.
+  searchable by common name in any language (with or without diacritics) or scientific name. Each
+  species shows its names in your language and in English, classification and full GBIF record, with
+  reference photos from GBIF and iNaturalist contributors and photos shared by users.
 - **Saved.** Favourites and the herbs you viewed recently.
 - **Contribute.** Signed-in users share photos of herbs (with where they were taken) and suggest
   common names in any of the interface's languages. Shared photos can be reported, and a
   contributor's photos hidden.
 - **In 60 languages.** The interface follows the device's language (or, on the web, the one you
   pick): English and Vietnamese, written for the app, and 58 more, machine-translated, laid out
-  right to left for Arabic, Persian, Hebrew and Urdu. Species names, the privacy policy and the
-  terms stay in English and Vietnamese, and the research survey's letter in English.
+  right to left for Arabic, Persian, Hebrew and Urdu. Species names are
+  published ones from GBIF, never machine-translated: English where your language has none. The
+  privacy policy and the terms stay in English and Vietnamese, and the research survey's letter in
+  English.
 - **Train your own model.** Collect photos of the plants you care about, train a classifier on the
   device and try it with the camera. Share it as a standard `.tflite` file that carries its own
   species list, so it works in any app that runs TensorFlow Lite models; imported into Med Herb

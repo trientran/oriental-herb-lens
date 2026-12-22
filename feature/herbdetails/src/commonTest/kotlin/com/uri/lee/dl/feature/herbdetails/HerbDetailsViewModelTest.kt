@@ -79,7 +79,7 @@ class HerbDetailsViewModelTest : MainDispatcherTest() {
 
     @Test
     fun `shows the species from the catalog`() {
-        assertEquals("Đinh lăng", viewModel().state.value.species?.preferredVietnameseName)
+        assertEquals("Đinh lăng", viewModel().state.value.species?.vietnameseNames?.firstOrNull())
     }
 
     @Test

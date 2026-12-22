@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Plantas quaere</string>
-    <string name="search_placeholder">Nomen Vietnamicum, scientificum vel Anglicum</string>
     <string name="cd_clear_search">Quaesitionem dele</string>
     <string name="cd_voice_search">Voce quaere</string>
     <string name="search_no_results">Nulla planta cum „%1$s” congruit</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Imagines adde</string>
     <string name="details_share_in_apps">Ut imagines huius plantae communices, applicatione Med Herb Lens in Android vel iPhone utere.</string>
     <string name="details_names">Nomina</string>
-    <string name="details_vietnamese_names">Vietnamica</string>
     <string name="details_english_names">Anglica</string>
     <string name="details_classification">Classificatio</string>
     <string name="details_family">Familia</string>
