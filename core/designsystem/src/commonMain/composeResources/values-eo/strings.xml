@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Serĉi plantojn</string>
-    <string name="search_placeholder">Vjetnama, scienca aŭ angla nomo</string>
     <string name="cd_clear_search">Forviŝi serĉon</string>
     <string name="cd_voice_search">Voĉa serĉo</string>
     <string name="search_no_results">Neniu planto kongruas kun „%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Aldoni fotojn</string>
     <string name="details_share_in_apps">Por kunhavigi fotojn de ĉi tiu planto, uzu la aplikaĵon Med Herb Lens en Android aŭ iPhone.</string>
     <string name="details_names">Nomoj</string>
-    <string name="details_vietnamese_names">Vjetnamaj</string>
     <string name="details_english_names">Anglaj</string>
     <string name="details_classification">Klasifiko</string>
     <string name="details_family">Familio</string>

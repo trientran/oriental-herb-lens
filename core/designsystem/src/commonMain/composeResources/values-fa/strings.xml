@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">جست‌وجوی گیاهان</string>
-    <string name="search_placeholder">نام ویتنامی، علمی یا انگلیسی</string>
     <string name="cd_clear_search">پاک کردن جست‌وجو</string>
     <string name="cd_voice_search">جست‌وجوی صوتی</string>
     <string name="search_no_results">هیچ گیاهی با «%1$s» مطابقت ندارد</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">افزودن عکس</string>
     <string name="details_share_in_apps">برای هم‌رسانی عکس‌های این گیاه، از برنامهٔ Med Herb Lens در Android یا iPhone استفاده کنید.</string>
     <string name="details_names">نام‌ها</string>
-    <string name="details_vietnamese_names">ویتنامی</string>
     <string name="details_english_names">انگلیسی</string>
     <string name="details_classification">رده‌بندی</string>
     <string name="details_family">تیره</string>

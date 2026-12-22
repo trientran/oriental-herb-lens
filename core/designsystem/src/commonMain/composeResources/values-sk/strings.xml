@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Hľadať byliny</string>
-    <string name="search_placeholder">Vietnamský, vedecký alebo anglický názov</string>
     <string name="cd_clear_search">Vymazať hľadanie</string>
     <string name="cd_voice_search">Hľadať hlasom</string>
     <string name="search_no_results">Hľadaniu „%1$s“ nezodpovedá žiadna bylina</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Pridať fotky</string>
     <string name="details_share_in_apps">Ak chcete zdieľať fotky tejto byliny, použite aplikáciu Med Herb Lens v Androide alebo iPhone.</string>
     <string name="details_names">Názvy</string>
-    <string name="details_vietnamese_names">Vietnamské</string>
     <string name="details_english_names">Anglické</string>
     <string name="details_classification">Klasifikácia</string>
     <string name="details_family">Čeľaď</string>

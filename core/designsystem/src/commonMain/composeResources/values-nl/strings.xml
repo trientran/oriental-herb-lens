@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Planten zoeken</string>
-    <string name="search_placeholder">Vietnamese, wetenschappelijke of Engelse naam</string>
     <string name="cd_clear_search">Zoekopdracht wissen</string>
     <string name="cd_voice_search">Zoeken met je stem</string>
     <string name="search_no_results">Geen planten gevonden voor ‘%1$s’</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Foto’s toevoegen</string>
     <string name="details_share_in_apps">Gebruik de app Med Herb Lens op Android of iPhone om foto’s van deze plant te delen.</string>
     <string name="details_names">Namen</string>
-    <string name="details_vietnamese_names">Vietnamees</string>
     <string name="details_english_names">Engels</string>
     <string name="details_classification">Indeling</string>
     <string name="details_family">Familie</string>

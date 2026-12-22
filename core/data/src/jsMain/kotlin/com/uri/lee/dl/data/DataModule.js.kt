@@ -20,7 +20,7 @@ private const val BUNDLED_MODEL = "herb_model.tflite"
 
 /** The browser: the catalog in memory, the library in `localStorage`, the model served with the site. */
 internal actual val platformDataModule: Module = module {
-    single<SpeciesRepository> { MemorySpeciesRepository(get(), get(), get()) }
+    single<SpeciesRepository> { MemorySpeciesRepository(get(), get(), get(), get()) }
     single<UserLibraryRepository> { WebUserLibraryRepository(get(named(PreferenceStore.SETTINGS))) }
     // Earlier versions never ran in a browser: nothing to copy
     single { LibraryMigration {} }

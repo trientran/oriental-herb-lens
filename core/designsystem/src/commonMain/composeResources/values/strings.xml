@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Search herbs</string>
-    <string name="search_placeholder">Vietnamese, scientific or English name</string>
     <string name="cd_clear_search">Clear search</string>
     <string name="cd_voice_search">Search by voice</string>
     <string name="search_no_results">No herbs match “%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Add photos</string>
     <string name="details_share_in_apps">To share photos of this herb, use the Med Herb Lens app on Android or iPhone.</string>
     <string name="details_names">Names</string>
-    <string name="details_vietnamese_names">Vietnamese</string>
     <string name="details_english_names">English</string>
     <string name="details_classification">Classification</string>
     <string name="details_family">Family</string>

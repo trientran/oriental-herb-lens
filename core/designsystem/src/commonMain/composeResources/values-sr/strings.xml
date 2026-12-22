@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Претражи биљке</string>
-    <string name="search_placeholder">Вијетнамски, научни или енглески назив</string>
     <string name="cd_clear_search">Обриши претрагу</string>
     <string name="cd_voice_search">Гласовна претрага</string>
     <string name="search_no_results">Ниједна биљка не одговара упиту „%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Додај фотографије</string>
     <string name="details_share_in_apps">Да бисте делили фотографије ове биљке, користите апликацију Med Herb Lens на Android-у или iPhone-у.</string>
     <string name="details_names">Називи</string>
-    <string name="details_vietnamese_names">Вијетнамски</string>
     <string name="details_english_names">Енглески</string>
     <string name="details_classification">Класификација</string>
     <string name="details_family">Породица</string>

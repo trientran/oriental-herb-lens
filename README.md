@@ -23,8 +23,8 @@ on Android, iOS and the web.
   be, with its confidence. *Whole view* identifies everything in sight; *Pick a plant* finds each
   plant and identifies one at a time. Identification happens on the device and works offline.
 - **Browse and search.** 4,799 species from the [GBIF](https://www.gbif.org) backbone taxonomy,
-  searchable by Vietnamese (with or without diacritics), English or scientific name. Each species
-  shows its names, classification and full GBIF record, with reference photos from GBIF and
+  searchable by common name in any language (with or without diacritics) or scientific name. Each
+  species shows its names in your language and in English, classification and full GBIF record, with reference photos from GBIF and
   iNaturalist contributors and photos shared by users.
 - **Saved.** Favourites and the herbs you viewed recently.
 - **Contribute.** Signed-in users share photos of herbs (with where they were taken) and suggest

@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Növények keresése</string>
-    <string name="search_placeholder">Vietnámi, tudományos vagy angol név</string>
     <string name="cd_clear_search">Keresés törlése</string>
     <string name="cd_voice_search">Hangalapú keresés</string>
     <string name="search_no_results">Nincs a(z) „%1$s” keresésnek megfelelő növény</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Fotók hozzáadása</string>
     <string name="details_share_in_apps">A növény fotóinak megosztásához használd a Med Herb Lens alkalmazást Androidon vagy iPhone-on.</string>
     <string name="details_names">Nevek</string>
-    <string name="details_vietnamese_names">Vietnámi</string>
     <string name="details_english_names">Angol</string>
     <string name="details_classification">Rendszertan</string>
     <string name="details_family">Család</string>

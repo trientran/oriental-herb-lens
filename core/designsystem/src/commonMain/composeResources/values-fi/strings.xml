@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Hae yrttejä</string>
-    <string name="search_placeholder">Vietnamilainen, tieteellinen tai englanninkielinen nimi</string>
     <string name="cd_clear_search">Tyhjennä haku</string>
     <string name="cd_voice_search">Hae puheella</string>
     <string name="search_no_results">Mikään yrtti ei vastaa hakua ”%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Lisää kuvia</string>
     <string name="details_share_in_apps">Jaa kuvia tästä yrtistä Med Herb Lens -sovelluksella Androidilla tai iPhonella.</string>
     <string name="details_names">Nimet</string>
-    <string name="details_vietnamese_names">Vietnam</string>
     <string name="details_english_names">Englanti</string>
     <string name="details_classification">Luokittelu</string>
     <string name="details_family">Heimo</string>

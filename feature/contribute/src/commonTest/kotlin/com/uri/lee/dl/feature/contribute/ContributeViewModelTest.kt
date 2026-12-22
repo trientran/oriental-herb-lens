@@ -41,7 +41,7 @@ class ContributeViewModelTest : MainDispatcherTest() {
     }
     private val notifier = UploadNotifier { id, name, uploaded, failed -> notified += Notified(id, name, uploaded, failed) }
 
-    private fun viewModel(vietnameseFirst: Boolean = true) = ContributeViewModel(
+    private fun viewModel(language: String = "vi") = ContributeViewModel(
         herbId = 5,
         catalog = FakeSpeciesRepository(listOf(species(5, "Polyscias fruticosa", vi = listOf("Đinh lăng")))),
         auth = auth,
@@ -52,7 +52,7 @@ class ContributeViewModelTest : MainDispatcherTest() {
         appScope = appScope,
         notifier = notifier,
         plantCheck = { photo -> photo.uri !in notPlants },
-        names = NamePreference { vietnameseFirst },
+        names = NamePreference { language },
     )
 
     /** Photos the plant check finds no plant in. */
@@ -65,7 +65,7 @@ class ContributeViewModelTest : MainDispatcherTest() {
     fun `shows which species the photos are for`() {
         assertEquals("Đinh lăng", viewModel().state.value.speciesName)
         // Outside Vietnam: no English name in the sample, so the scientific name
-        assertEquals("Polyscias fruticosa", viewModel(vietnameseFirst = false).state.value.speciesName)
+        assertEquals("Polyscias fruticosa", viewModel(language = "en").state.value.speciesName)
     }
 
     @Test

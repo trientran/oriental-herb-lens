@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Otsi ravimtaimi</string>
-    <string name="search_placeholder">Vietnami, teaduslik või ingliskeelne nimi</string>
     <string name="cd_clear_search">Tühjenda otsing</string>
     <string name="cd_voice_search">Otsi häälega</string>
     <string name="search_no_results">Otsingule „%1$s” ei vasta ükski ravimtaim</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Lisa fotosid</string>
     <string name="details_share_in_apps">Selle taime fotode jagamiseks kasutage Med Herb Lensi rakendust Androidis või iPhone'is.</string>
     <string name="details_names">Nimed</string>
-    <string name="details_vietnamese_names">Vietnami</string>
     <string name="details_english_names">Inglise</string>
     <string name="details_classification">Klassifikatsioon</string>
     <string name="details_family">Sugukond</string>

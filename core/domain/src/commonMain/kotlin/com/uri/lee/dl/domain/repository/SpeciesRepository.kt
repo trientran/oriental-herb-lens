@@ -12,8 +12,8 @@ interface SpeciesRepository {
 
     suspend fun all(): List<Species>
 
-    /** A page of all species, sorted by preferred Vietnamese name (unnamed last) or by scientific name. */
-    suspend fun page(offset: Int, limit: Int, sortByVietnameseName: Boolean): List<Species>
+    /** A page of all species, sorted by scientific name. */
+    suspend fun page(offset: Int, limit: Int): List<Species>
 
     /** Diacritic-insensitive search over every name; best matches first. */
     suspend fun search(query: String, limit: Int = 50): List<SpeciesMatch>

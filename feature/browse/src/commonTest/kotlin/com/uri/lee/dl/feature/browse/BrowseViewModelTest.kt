@@ -25,7 +25,7 @@ class BrowseViewModelTest : MainDispatcherTest(StandardTestDispatcher()) {
 
     private val classifier = FakeHerbClassifier(known = (1L..88L).toSet())
 
-    private fun viewModel() = BrowseViewModel(catalog, sortByVietnameseName = true, classifier)
+    private fun viewModel() = BrowseViewModel(catalog, classifier)
 
     @Test
     fun `needs photos lists the species the model does not know yet`() = runTest(testDispatcher) {
@@ -33,7 +33,7 @@ class BrowseViewModelTest : MainDispatcherTest(StandardTestDispatcher()) {
         viewModel.onAction(BrowseAction.SetNeedsPhotos(true))
         advanceUntilIdle()
 
-        assertEquals(listOf("Cây 089", "Cây 090", "Đinh lăng"), viewModel.state.value.needsPhotosSpecies?.map { it.vietnameseNames.first() })
+        assertEquals(listOf("Đinh lăng", "Cây 089", "Cây 090"), viewModel.state.value.needsPhotosSpecies?.map { it.vietnameseNames.first() })
         viewModel.onAction(BrowseAction.SetNeedsPhotos(false))
         assertFalse(viewModel.state.value.needsPhotos)
     }

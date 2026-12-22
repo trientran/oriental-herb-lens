@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">উদ্ভিদ খুঁজুন</string>
-    <string name="search_placeholder">ভিয়েতনামি, বৈজ্ঞানিক বা ইংরেজি নাম</string>
     <string name="cd_clear_search">অনুসন্ধান মুছুন</string>
     <string name="cd_voice_search">কণ্ঠস্বরে অনুসন্ধান</string>
     <string name="search_no_results">“%1$s” এর সাথে কোনো উদ্ভিদ মেলেনি</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">ছবি যোগ করুন</string>
     <string name="details_share_in_apps">এই উদ্ভিদের ছবি শেয়ার করতে Android বা iPhone-এ Med Herb Lens অ্যাপ ব্যবহার করুন।</string>
     <string name="details_names">নাম</string>
-    <string name="details_vietnamese_names">ভিয়েতনামি</string>
     <string name="details_english_names">ইংরেজি</string>
     <string name="details_classification">শ্রেণিবিন্যাস</string>
     <string name="details_family">গোত্র</string>

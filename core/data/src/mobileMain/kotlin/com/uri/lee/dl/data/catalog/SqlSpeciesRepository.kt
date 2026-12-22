@@ -3,6 +3,7 @@ package com.uri.lee.dl.data.catalog
 import com.uri.lee.dl.core.common.AppDispatchers
 import com.uri.lee.dl.core.common.text.VietnameseText
 import com.uri.lee.dl.data.db.HerbLensDatabase
+import com.uri.lee.dl.domain.model.NamePreference
 import com.uri.lee.dl.domain.model.Species
 import com.uri.lee.dl.domain.model.Taxonomy
 import com.uri.lee.dl.domain.repository.SpeciesRepository
@@ -25,6 +26,7 @@ internal class SqlSpeciesRepository(
     private val source: CatalogSource,
     private val reader: SpeciesCsvReader,
     private val dispatchers: AppDispatchers,
+    private val names: NamePreference,
 ) : SpeciesRepository {
 
     private val mutex = Mutex()
@@ -46,19 +48,14 @@ internal class SqlSpeciesRepository(
 
     override suspend fun all(): List<Species> = query { db.speciesQueries.all().executeAsList().map { it.toDomain() } }
 
-    override suspend fun page(offset: Int, limit: Int, sortByVietnameseName: Boolean): List<Species> = query {
-        val q = if (sortByVietnameseName) {
-            db.speciesQueries.pageByVietnamese(limit.toLong(), offset.toLong())
-        } else {
-            db.speciesQueries.pageByScientific(limit.toLong(), offset.toLong())
-        }
-        q.executeAsList().map { it.toDomain() }
+    override suspend fun page(offset: Int, limit: Int): List<Species> = query {
+        db.speciesQueries.pageByScientific(limit.toLong(), offset.toLong()).executeAsList().map { it.toDomain() }
     }
 
     override suspend fun search(query: String, limit: Int): List<SpeciesMatch> {
         val species = if (searchIndex == null) all() else emptyList()
         return withContext(dispatchers.default) {
-            val index = searchIndex ?: SpeciesSearchIndex(species).also { searchIndex = it }
+            val index = searchIndex ?: SpeciesSearchIndex(species, names.language()).also { searchIndex = it }
             index.search(query, limit)
         }
     }
@@ -125,7 +122,8 @@ internal class SqlSpeciesRepository(
             genus = genus,
             vietnamese_names = vietnameseNames.joinToString(NAME_SEPARATOR) { it.replace('\n', ' ') },
             english_names = englishNames.joinToString(NAME_SEPARATOR) { it.replace('\n', ' ') },
-            sort_vietnamese = VietnameseText.normalizeQuery(preferredVietnameseName.orEmpty()),
+            // No longer used: every language is sorted by scientific name. Dropping the column would take a migration
+            sort_vietnamese = "",
             sort_scientific = VietnameseText.normalizeQuery(scientificName),
             kingdom = taxonomy.kingdom,
             phylum = taxonomy.phylum,

@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">חיפוש צמחי מרפא</string>
-    <string name="search_placeholder">שם וייטנאמי, מדעי או אנגלי</string>
     <string name="cd_clear_search">ניקוי החיפוש</string>
     <string name="cd_voice_search">חיפוש קולי</string>
     <string name="search_no_results">אין צמחי מרפא שתואמים ל„%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">הוספת תמונות</string>
     <string name="details_share_in_apps">כדי לשתף תמונות של הצמח הזה, יש להשתמש באפליקציית Med Herb Lens ב־Android או ב־iPhone.</string>
     <string name="details_names">שמות</string>
-    <string name="details_vietnamese_names">וייטנאמית</string>
     <string name="details_english_names">אנגלית</string>
     <string name="details_classification">מיון</string>
     <string name="details_family">משפחה</string>

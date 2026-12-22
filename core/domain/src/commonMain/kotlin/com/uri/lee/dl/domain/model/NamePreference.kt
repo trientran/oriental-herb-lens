@@ -1,6 +1,6 @@
 package com.uri.lee.dl.domain.model
 
-/** Whether species are named in Vietnamese first, as [Species.displayName] does; decided by the app. */
+/** The language species are named in, an [AppLanguages] code: the interface's. Decided by the app. */
 fun interface NamePreference {
-    fun vietnameseFirst(): Boolean
+    fun language(): String
 }

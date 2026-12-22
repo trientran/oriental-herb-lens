@@ -78,7 +78,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.window.core.layout.WindowSizeClass
-import com.uri.lee.dl.core.designsystem.LocalVietnameseFirst
+import com.uri.lee.dl.core.designsystem.LocalNameLanguage
 import com.uri.lee.dl.core.designsystem.component.AiTerm
 import com.uri.lee.dl.core.designsystem.component.ConfidenceChip
 import com.uri.lee.dl.core.designsystem.component.InfoTip
@@ -505,9 +505,9 @@ private fun hintFor(state: ScanState): String = when {
 private fun ResultRow(herb: RecognizedHerb, onOpenSpecies: (Long) -> Unit) {
     val species = herb.species
     HerbCard(
-        title = AnnotatedString(species?.displayName(LocalVietnameseFirst.current) ?: stringResource(Res.string.scan_unknown_species, herb.label)),
+        title = AnnotatedString(species?.displayName(LocalNameLanguage.current) ?: stringResource(Res.string.scan_unknown_species, herb.label)),
         scientificName = species?.scientificName.orEmpty(),
-        supporting = species?.otherName(LocalVietnameseFirst.current),
+        supporting = species?.otherName(LocalNameLanguage.current),
         onClick = { species?.let { onOpenSpecies(it.id) } },
         trailing = { ConfidenceChip(herb.confidence) },
     )
@@ -589,7 +589,7 @@ private fun CompactResult(herb: RecognizedHerb, onOpenSpecies: (Long) -> Unit) {
     ) {
         Column(Modifier.weight(1f)) {
             Text(
-                species?.displayName(LocalVietnameseFirst.current) ?: stringResource(Res.string.scan_unknown_species, herb.label),
+                species?.displayName(LocalNameLanguage.current) ?: stringResource(Res.string.scan_unknown_species, herb.label),
                 style = MaterialTheme.typography.titleSmall,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,

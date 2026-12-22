@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Cari herba</string>
-    <string name="search_placeholder">Nama Vietnam, saintifik atau Inggeris</string>
     <string name="cd_clear_search">Kosongkan carian</string>
     <string name="cd_voice_search">Cari dengan suara</string>
     <string name="search_no_results">Tiada herba yang sepadan dengan “%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Tambah foto</string>
     <string name="details_share_in_apps">Untuk berkongsi foto herba ini, gunakan aplikasi Med Herb Lens pada Android atau iPhone.</string>
     <string name="details_names">Nama</string>
-    <string name="details_vietnamese_names">Vietnam</string>
     <string name="details_english_names">Inggeris</string>
     <string name="details_classification">Pengelasan</string>
     <string name="details_family">Famili</string>

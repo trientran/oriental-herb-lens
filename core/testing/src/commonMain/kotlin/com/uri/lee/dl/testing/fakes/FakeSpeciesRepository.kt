@@ -19,12 +19,12 @@ class FakeSpeciesRepository(species: List<Species> = emptyList()) : SpeciesRepos
 
     override suspend fun all(): List<Species> = byId.values.toList()
 
-    override suspend fun page(offset: Int, limit: Int, sortByVietnameseName: Boolean): List<Species> =
-        byId.values.sortedBy { if (sortByVietnameseName) it.preferredVietnameseName ?: "\uFFFF" else it.scientificName }
+    override suspend fun page(offset: Int, limit: Int): List<Species> =
+        byId.values.sortedBy { it.scientificName }
             .drop(offset).take(limit)
 
     override suspend fun search(query: String, limit: Int): List<SpeciesMatch> =
-        SpeciesSearchIndex(byId.values.toList()).search(query, limit)
+        SpeciesSearchIndex(byId.values.toList(), "en").search(query, limit)
 }
 
 fun species(id: Long, scientificName: String, vi: List<String> = emptyList(), en: List<String> = emptyList()) =

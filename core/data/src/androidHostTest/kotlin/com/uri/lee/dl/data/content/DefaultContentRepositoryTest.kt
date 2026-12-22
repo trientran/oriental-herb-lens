@@ -76,7 +76,7 @@ class DefaultContentRepositoryTest {
         }
         val reader = SpeciesCsvReader(PlatformTextNormalizer)
         val driver = JdbcSqliteDriver(JdbcSqliteDriver.IN_MEMORY).also { HerbLensDatabase.Schema.create(it) }
-        catalog = SqlSpeciesRepository(HerbLensDatabase(driver), source, reader, dispatchers)
+        catalog = SqlSpeciesRepository(HerbLensDatabase(driver), source, reader, dispatchers, { "vi" })
         repository = DefaultContentRepository(
             releases = { emptyMap() },
             installedReleases = installed,
@@ -103,7 +103,7 @@ class DefaultContentRepositoryTest {
         assertEquals(newCatalog, files.installed(CATALOG).toFile().readText())
         assertFalse(files.staging(CATALOG).toFile().exists())
         assertEquals(release, repository.installedRelease(CATALOG))
-        assertEquals("Hai", catalog.get(2)?.preferredVietnameseName) // cached catalog was reloaded
+        assertEquals("Hai", catalog.get(2)?.vietnameseNames?.firstOrNull()) // cached catalog was reloaded
     }
 
     @Test

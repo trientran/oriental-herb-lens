@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Iskanje zelišč</string>
-    <string name="search_placeholder">Vietnamsko, znanstveno ali angleško ime</string>
     <string name="cd_clear_search">Počisti iskanje</string>
     <string name="cd_voice_search">Iskanje z glasom</string>
     <string name="search_no_results">Nobeno zelišče se ne ujema z »%1$s«</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Dodaj fotografije</string>
     <string name="details_share_in_apps">Za deljenje fotografij tega zelišča uporabite aplikacijo Med Herb Lens v Androidu ali iPhonu.</string>
     <string name="details_names">Imena</string>
-    <string name="details_vietnamese_names">Vietnamsko</string>
     <string name="details_english_names">Angleško</string>
     <string name="details_classification">Razvrstitev</string>
     <string name="details_family">Družina</string>

@@ -4,7 +4,8 @@ import com.uri.lee.dl.core.common.text.FoldedText
 import com.uri.lee.dl.core.common.text.VietnameseText
 import com.uri.lee.dl.domain.model.Species
 
-enum class NameKind { VIETNAMESE, SCIENTIFIC, ENGLISH }
+/** [LOCAL]: a common name in the reader's language; [OTHER]: one in any other language. */
+enum class NameKind { LOCAL, SCIENTIFIC, OTHER }
 
 /** A species that matched, with the name that matched best and where the match is in that name. */
 data class SpeciesMatch(
@@ -20,9 +21,10 @@ data class SpeciesMatch(
  * Diacritic-insensitive search over every name of every species: "dinh lang", "ĐINH LĂNG" and
  * "lang dinh" all find Đinh lăng, and one typo per word is forgiven (in words of 4+ letters, keeping
  * the first letter).
+ * Names in every language are found; those in the reader's [language] rank first.
  * The whole catalog is a few thousand species, so it's searched in memory.
  */
-class SpeciesSearchIndex(species: List<Species>) {
+class SpeciesSearchIndex(species: List<Species>, language: String) {
 
     private class Name(val text: String, val kind: NameKind, val preferred: Boolean) {
         val folded: FoldedText = VietnameseText.foldWithIndex(text)
@@ -35,9 +37,12 @@ class SpeciesSearchIndex(species: List<Species>) {
         Entry(
             s,
             buildList {
-                s.vietnameseNames.forEachIndexed { i, n -> add(Name(n, NameKind.VIETNAMESE, preferred = i == 0)) }
+                val local = s.localNames(language)
+                local.forEachIndexed { i, n -> add(Name(n, NameKind.LOCAL, preferred = i == 0)) }
                 add(Name(s.scientificName, NameKind.SCIENTIFIC, preferred = true))
-                s.englishNames.forEachIndexed { i, n -> add(Name(n, NameKind.ENGLISH, preferred = i == 0)) }
+                (listOf(s.englishNames, s.vietnameseNames) + s.otherNames.values).filter { it != local }.forEach { names ->
+                    names.forEachIndexed { i, n -> add(Name(n, NameKind.OTHER, preferred = i == 0)) }
+                }
             },
         )
     }
@@ -73,9 +78,9 @@ class SpeciesSearchIndex(species: List<Species>) {
             else -> fuzzyScore(tokens, words)?.let { it to null } ?: return null
         }
         val score = tier + when (name.kind) {
-            NameKind.VIETNAMESE -> if (name.preferred) 30 else 20
+            NameKind.LOCAL -> if (name.preferred) 30 else 20
             NameKind.SCIENTIFIC -> 15
-            NameKind.ENGLISH -> if (name.preferred) 10 else 5
+            NameKind.OTHER -> if (name.preferred) 10 else 5
         }
         return SpeciesMatch(species, name.text, name.kind, range?.let(name.folded::toSourceRange), score)
     }

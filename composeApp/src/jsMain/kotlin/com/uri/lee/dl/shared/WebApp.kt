@@ -80,8 +80,6 @@ fun startWebApp(config: WebConfig) {
         platform = "web",
         isDebug = config.isDebug,
         photoUploadUrl = config.photoUploadUrl,
-        // A stand-in for the visitor's country, which the browser doesn't know
-        inVietnam = js("Intl.DateTimeFormat().resolvedOptions().timeZone") as? String in setOf("Asia/Ho_Chi_Minh", "Asia/Saigon"),
     )
     val koin = startKoin {
         modules(

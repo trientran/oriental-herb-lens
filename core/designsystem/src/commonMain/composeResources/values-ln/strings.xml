@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Luka banzete</string>
-    <string name="search_placeholder">Nkombo na Vietnamien, ya siansi to na Lingelesi</string>
     <string name="cd_clear_search">Longola boluki</string>
     <string name="cd_voice_search">Boluki na mongongo</string>
     <string name="search_no_results">Nzete moko te ekokani na “%1$s”</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Bakisa bafoto</string>
     <string name="details_share_in_apps">Mpo na kokabola bafoto ya nzete oyo, salela application Med Herb Lens na Android to iPhone.</string>
     <string name="details_names">Bankombo</string>
-    <string name="details_vietnamese_names">Vietnamien</string>
     <string name="details_english_names">Lingelesi</string>
     <string name="details_classification">Bokaboli</string>
     <string name="details_family">Libota</string>

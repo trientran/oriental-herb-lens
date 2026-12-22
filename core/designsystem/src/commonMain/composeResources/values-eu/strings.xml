@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">Bilatu belarrak</string>
-    <string name="search_placeholder">Izen vietnamdarra, zientifikoa edo ingelesa</string>
     <string name="cd_clear_search">Garbitu bilaketa</string>
     <string name="cd_voice_search">Bilatu ahotsez</string>
     <string name="search_no_results">Ez dago «%1$s» bilaketarekin bat datorren belarrik</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">Gehitu argazkiak</string>
     <string name="details_share_in_apps">Belar honen argazkiak partekatzeko, erabili Med Herb Lens aplikazioa Android edo iPhone gailuan.</string>
     <string name="details_names">Izenak</string>
-    <string name="details_vietnamese_names">Vietnamera</string>
     <string name="details_english_names">Ingelesa</string>
     <string name="details_classification">Sailkapena</string>
     <string name="details_family">Familia</string>

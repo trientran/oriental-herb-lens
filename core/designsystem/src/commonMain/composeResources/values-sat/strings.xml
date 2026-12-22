@@ -22,7 +22,6 @@
 
     <!-- Browse and search -->
     <string name="search_hint">ᱨᱟᱱ ᱫᱟᱨᱮ ᱥᱮᱸᱫᱽᱨᱟ</string>
-    <string name="search_placeholder">ᱣᱤᱭᱮᱛᱱᱟᱢᱤ, ᱥᱟᱭᱮᱸᱥ ᱟᱨᱵᱟᱝ ᱟᱝᱜᱽᱨᱮᱡᱤ ᱧᱩᱛᱩᱢ</string>
     <string name="cd_clear_search">ᱥᱮᱸᱫᱽᱨᱟ ᱢᱮᱴᱟᱣ</string>
     <string name="cd_voice_search">ᱨᱚᱲ ᱛᱮ ᱥᱮᱸᱫᱽᱨᱟ</string>
     <string name="search_no_results">“%1$s” ᱥᱟᱶ ᱪᱮᱫ ᱨᱟᱱ ᱫᱟᱨᱮ ᱦᱚᱸ ᱵᱟᱝ ᱢᱤᱞᱟᱹᱣᱚᱜ ᱠᱟᱱᱟ</string>
@@ -47,7 +46,6 @@
     <string name="details_add_photos">ᱪᱤᱛᱟᱹᱨ ᱥᱮᱞᱮᱫ</string>
     <string name="details_share_in_apps">ᱱᱚᱶᱟ ᱫᱟᱨᱮ ᱨᱮᱭᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱦᱟᱹᱴᱤᱧ ᱞᱟᱹᱜᱤᱫ Android ᱟᱨᱵᱟᱝ iPhone ᱨᱮ Med Herb Lens ᱮᱯ ᱵᱮᱵᱷᱟᱨ ᱢᱮ᱾</string>
     <string name="details_names">ᱧᱩᱛᱩᱢ ᱠᱚ</string>
-    <string name="details_vietnamese_names">ᱣᱤᱭᱮᱛᱱᱟᱢᱤ</string>
     <string name="details_english_names">ᱟᱝᱜᱽᱨᱮᱡᱤ</string>
     <string name="details_classification">ᱦᱟᱹᱴᱤᱧ ᱦᱟᱹᱴᱤᱧ</string>
     <string name="details_family">ᱜᱷᱟᱨᱚᱸᱡᱽ</string>
