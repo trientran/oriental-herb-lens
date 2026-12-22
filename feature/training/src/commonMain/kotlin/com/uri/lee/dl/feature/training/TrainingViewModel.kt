@@ -2,7 +2,9 @@ package com.uri.lee.dl.feature.training
 
 import androidx.lifecycle.viewModelScope
 import co.touchlab.kermit.Logger
+import com.uri.lee.dl.core.training.ClassifierHead
 import com.uri.lee.dl.core.training.EpochStats
+import com.uri.lee.dl.core.training.Familiarity
 import com.uri.lee.dl.core.training.TfliteExport
 import com.uri.lee.dl.core.ui.MviViewModel
 import com.uri.lee.dl.domain.media.LocalImage
@@ -103,6 +105,8 @@ data class TrainingState(
     val history: List<EpochStats> = emptyList(),
     /** What the model in use sees: species and probability, most likely first. */
     val predictions: List<Pair<String, Float>> = emptyList(),
+    /** Whether what [predictions] are about looks unlike the photos the model learned from. */
+    val unfamiliar: Boolean = false,
     /** A picked photo being identified instead of the camera, until the user goes back to the camera. */
     val photo: String? = null,
     val error: TrainingError? = null,
@@ -185,7 +189,10 @@ class TrainingViewModel(
     private var job: Job? = null
     private val embedderLock = Mutex()
     private var embedder: Pair<String, ImageEmbedder>? = null
-    private var classifier: Pair<String, ImageEmbedder>? = null
+    private var classifier: Classifier? = null
+
+    /** Camera frames in a row that disagree with [TrainingState.unfamiliar]. */
+    private var disagreeing = 0
     private var communityJob: Job? = null
 
     init {
@@ -223,13 +230,8 @@ class TrainingViewModel(
             }
             is TrainingAction.Rename -> rename(action.id, action.name)
             is TrainingAction.ImportModel -> importModel(action.fileName, action.bytes)
-            is TrainingAction.ClassifyPhoto -> viewModelScope.launch {
-                // The camera stops updating the results while a photo is shown
-                setState { copy(photo = action.photo.uri, predictions = emptyList()) }
-                val image = reader.read(action.photo)?.image
-                if (image == null) setState { copy(photo = null, error = TrainingError.READ_PHOTOS) } else classify(image, fromCamera = false)
-            }
-            TrainingAction.BackToCamera -> setState { copy(photo = null, predictions = emptyList()) }
+            is TrainingAction.ClassifyPhoto -> viewModelScope.launch { classifyPhoto(action.photo) }
+            TrainingAction.BackToCamera -> setState { copy(photo = null, predictions = emptyList(), unfamiliar = false) }
             TrainingAction.DismissError -> setState { copy(error = null) }
             TrainingAction.ShareWithEveryone -> shareWithEveryone(termsAccepted = false)
             is TrainingAction.ShareModel -> viewModelScope.launch {
@@ -465,14 +467,34 @@ class TrainingViewModel(
             is TrainingScreen.Use -> screen.id
             else -> null
         }
-        setState { copy(screen = screen, predictions = emptyList(), photo = null) }
+        setState { copy(screen = screen, predictions = emptyList(), unfamiliar = false, photo = null) }
         watchCommunity(screen is TrainingScreen.Community || screen is TrainingScreen.CommunityModel)
         if (screen is TrainingScreen.Community || screen is TrainingScreen.CommunityModel) return
         if (id == null) {
             refresh()
-        } else if (currentState.model?.id != id) {
-            viewModelScope.launch { load(id) }
+        } else {
+            viewModelScope.launch {
+                if (currentState.model?.id != id) load(id)
+                if (screen is TrainingScreen.Use) showSamplePhoto(screen)
+            }
         }
+    }
+
+    /**
+     * Try it opens on a photo the model hasn't seen, for a model made from a sample: a fair first
+     * example, with its real category shown, where the camera would most likely be on none of them.
+     */
+    private suspend fun showSamplePhoto(screen: TrainingScreen.Use) {
+        val first = currentState.samplePhotos.firstOrNull() ?: return
+        // Unless the user already left, or picked a photo
+        if (currentState.screen == screen && currentState.photo == null) classifyPhoto(first.image)
+    }
+
+    private suspend fun classifyPhoto(photo: LocalImage) {
+        // The camera stops updating the results while a photo is shown
+        setState { copy(photo = photo.uri, predictions = emptyList(), unfamiliar = false) }
+        val image = reader.read(photo)?.image
+        if (image == null) setState { copy(photo = null, error = TrainingError.READ_PHOTOS) } else classify(image, photo.uri)
     }
 
     private suspend fun load(id: String) {
@@ -622,7 +644,7 @@ class TrainingViewModel(
                     },
                 ),
             )
-            classifier?.second?.close()
+            classifier?.runner?.close()
             classifier = null
             load(model.id)
             backStack.removeLastOrNull()
@@ -711,30 +733,74 @@ class TrainingViewModel(
         setState { copy(models = models) }
     }
 
-    /** What the model in use thinks [image] shows: a camera frame, unless a picked photo is on screen. */
-    suspend fun classify(image: ClassifierImage, fromCamera: Boolean = true) {
-        if (fromCamera && currentState.photo != null) return
+    /**
+     * What the model in use thinks [image] shows: the [photo] on screen, or a camera frame (null).
+     * Dropped if the user has since moved on to another photo, or to or from the camera.
+     */
+    suspend fun classify(image: ClassifierImage, photo: String? = null) {
+        if (currentState.photo != photo) return
         val model = currentState.model ?: return
-        val runner = classifierFor(model) ?: return
-        val probabilities = runCatching { runner.embed(image) }.getOrElse { e ->
+        val classifier = classifierFor(model) ?: return
+        val seen = runCatching { classifier.classify(image) }.getOrElse { e ->
             log.e(e) { "Couldn't classify" }
             return
         }
         val labels = model.trainedClasses
+        val probabilities = seen.probabilities
         val top = probabilities.indices.filter { it < labels.size }.sortedByDescending { probabilities[it] }.take(3)
-        if (fromCamera && currentState.photo != null) return
-        setState { copy(predictions = top.map { labels[it] to probabilities[it] }) }
+        if (currentState.photo != photo || currentState.model?.id != model.id) return
+        // A single blurred camera frame doesn't bring the warning up, or take it away
+        disagreeing = if (seen.unfamiliar == currentState.unfamiliar) 0 else disagreeing + 1
+        val unfamiliar = if (photo != null || disagreeing >= FRAMES_TO_AGREE) seen.unfamiliar.also { disagreeing = 0 } else currentState.unfamiliar
+        setState { copy(predictions = top.map { labels[it] to probabilities[it] }, unfamiliar = unfamiliar) }
     }
 
-    private suspend fun classifierFor(model: UserModel): ImageEmbedder? = embedderLock.withLock {
-        classifier?.takeIf { it.first == model.id }?.second ?: run {
-            classifier?.second?.close()
-            runCatching { embedders.load(store.tfliteLocation(model.id)) }.getOrElse { e ->
+    private class Seen(val probabilities: FloatArray, val unfamiliar: Boolean)
+
+    /**
+     * Model [id] ready to use: [runner] is its .tflite, or, with [check], gives a photo's embedding,
+     * which its trained layers then classify: one run of the backbone for the result and the check.
+     */
+    private class Classifier(val id: String, val runner: ImageEmbedder, val check: Pair<ClassifierHead, Familiarity>? = null) {
+        suspend fun classify(image: ClassifierImage): Seen {
+            val output = runner.embed(image)
+            val (head, familiarity) = check ?: return Seen(output, unfamiliar = false)
+            return Seen(head.probabilities(output), familiarity.isUnfamiliar(output))
+        }
+    }
+
+    private suspend fun classifierFor(model: UserModel): Classifier? = embedderLock.withLock {
+        classifier?.takeIf { it.id == model.id } ?: run {
+            classifier?.runner?.close()
+            classifier = null
+            val opened = checkingClassifier(model) ?: runCatching { Classifier(model.id, embedders.load(store.tfliteLocation(model.id))) }.getOrElse { e ->
                 log.e(e) { "Couldn't open ${model.id}" }
                 setState { copy(error = TrainingError.OPEN_MODEL) }
                 return@withLock null
-            }.also { classifier = model.id to it }
+            }
+            opened.also { classifier = it }
         }
+    }
+
+    /** [model] with a check for photos unlike the ones it learned from; null when it can't have one. */
+    private suspend fun checkingClassifier(model: UserModel): Classifier? = try {
+        val familiarity = if (model.imported || !model.settings.quality.warnsOfUnfamiliar) null else {
+            val learned = ModelTrainer.learned(model, store.examples(model.id))
+            if (learned.size < Familiarity.MIN_PHOTOS) null else withContext(Dispatchers.Default) { Familiarity.of(learned) }
+        }
+        val head = if (familiarity == null) null else store.head(model.id)
+        // Never a download: a model shared by someone else has the backbone inside
+        val location = when {
+            head == null -> null
+            backbones.isDownloaded(model.backbone) -> backbones.location(model.backbone)
+            else -> store.embedderLocation(model.id)
+        }
+        if (familiarity == null || head == null || location == null) null else Classifier(model.id, embedders.load(location), head to familiarity)
+    } catch (e: CancellationException) {
+        throw e
+    } catch (e: Exception) {
+        log.w(e) { "No check for unfamiliar photos with ${model.id}" }
+        null
     }
 
     /** The model's .tflite and a file name for it, to share. */
@@ -778,7 +844,7 @@ class TrainingViewModel(
 
     override fun onCleared() {
         embedder?.second?.close()
-        classifier?.second?.close()
+        classifier?.runner?.close()
     }
 
     private object NoSampleDatasets : SampleDatasetRepository {
@@ -789,6 +855,9 @@ class TrainingViewModel(
     private companion object {
         val log = Logger.withTag("Training")
         const val SAVE_EVERY = 100
+
+        /** Camera frames in a row it takes to show or hide the unfamiliar photo warning. */
+        const val FRAMES_TO_AGREE = 2
 
         /** Extra views of each photo for the best quality: a slightly and a closely zoomed middle. */
         val CROPS = listOf(Region(0.1f, 0.1f, 0.9f, 0.9f), Region(0.2f, 0.2f, 0.8f, 0.8f))

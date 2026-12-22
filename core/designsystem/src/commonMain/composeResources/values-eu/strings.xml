@@ -240,10 +240,10 @@
     <string name="nav_train">Entrenatu</string>
     <string name="train_models_title">Zure ereduak</string>
     <string name="train_models_empty_title">Entrenatu zure lehen eredua</string>
-    <string name="train_models_empty_body">Irakatsi Herb Lensi zure espezieak: gehitu bakoitzaren argazkiak, eta gailu honetan ikasiko ditu.</string>
+    <string name="train_models_empty_body">Irakatsi Herb Lensi zure kategoriak: gehitu bakoitzaren argazkiak, eta gailu honetan ikasiko ditu.</string>
     <string name="train_new_model">Eredu berria</string>
     <string name="train_import_model">Inportatu eredu bat (.tflite)</string>
-    <string name="train_model_summary">%1$d espezie · %2$s</string>
+    <string name="train_model_summary">Kategoriak: %1$d · %2$s</string>
     <string name="train_model_untrained">oraindik entrenatu gabe</string>
     <string name="train_model_imported">inportatua</string>
     <string name="train_model_trained_here">hemen entrenatua</string>
@@ -252,14 +252,14 @@
     <string name="train_name_placeholder">Lorategiko belar txarrak</string>
     <string name="train_how_photos">Nola gehitu nahi dituzu argazkiak?</string>
     <string name="train_collect">Bildu</string>
-    <string name="train_collect_body">Atera edo aukeratu argazkiak, espezie bat aldi bakoitzean</string>
+    <string name="train_collect_body">Atera edo aukeratu argazkiak, kategoria bat aldi bakoitzean</string>
     <string name="train_import_folder">Inportatu karpeta bat</string>
     <string name="train_import_zip">Inportatu zip bat</string>
-    <string name="train_import_body">Argazki-azpikarpeta bat espezie bakoitzeko</string>
+    <string name="train_import_body">Argazki-azpikarpeta bat kategoria bakoitzeko</string>
     <string name="train_photos_count">%1$d argazki</string>
     <string name="train_add_at_least">%1$d argazki · gehitu gutxienez %2$d</string>
-    <string name="train_add_species">Gehitu espezie bat</string>
-    <string name="train_species_name">Espeziearen izena</string>
+    <string name="train_add_species">Gehitu kategoria bat</string>
+    <string name="train_species_name">Kategoriaren izena</string>
     <string name="train_add">Gehitu</string>
     <string name="train_cancel">Utzi</string>
     <string name="train_add_photos">Gehitu argazkiak</string>
@@ -295,7 +295,7 @@
     <string name="train_quality_balanced">Orekatua</string>
     <string name="train_quality_best">Onena</string>
     <string name="train_quality_fixed">Kalitatea ezin da aldatu argazkiak gehitu ondoren: horrek erabakitzen du nola irakurri ziren.</string>
-    <string name="train_when_adding">Geroago espezieak edo argazkiak gehitzean</string>
+    <string name="train_when_adding">Geroago kategoriak edo argazkiak gehitzean</string>
     <string name="train_update_calculate">Kalkulatu (gomendatua)</string>
     <string name="train_update_replay">Gorde zaharrak (errepikapena)</string>
     <string name="train_update_retrain">Entrenatu dena berriro</string>
@@ -308,20 +308,20 @@
     <string name="train_validation_share">Egiaztatze-argazkiak (zatia)</string>
     <string name="train_test_share">Proba-argazkiak (zatia)</string>
     <string name="train_seed">Hazia</string>
-    <string name="train_class_balanced">Orekatu argazki gutxiagoko espezieak</string>
+    <string name="train_class_balanced">Orekatu argazki gutxiagoko kategoriak</string>
     <string name="train_hidden_units">Geruza ezkutuko unitateak (0 = bat ere ez)</string>
-    <string name="train_replay_per_class">Espezie bakoitzeko errepikatutako argazki zaharrak</string>
+    <string name="train_replay_per_class">Kategoria bakoitzeko errepikatutako argazki zaharrak</string>
     <string name="train_under_the_hood">Kapotaren azpian</string>
     <string name="train_confusion">Nahasmena (errenkadak: benetakoa, zutabeak: aurreikusia)</string>
     <string name="train_save">Gorde</string>
     <string name="train_use_pick_photo">Aukeratu argazki bat</string>
-    <string name="train_use_hint">Zuzendu kamera landare batera, edo aukeratu argazki bat.</string>
+    <string name="train_use_hint">Zuzendu kamera identifikatu nahi duzunera, edo aukeratu argazki bat.</string>
     <string name="train_error_read">Argazki batzuk ezin izan dira irakurri eta kanpoan utzi dira.</string>
     <string name="train_error_download">Ezin izan da ereduaren oinarria deskargatu. Egiaztatu konexioa eta saiatu berriro.</string>
     <string name="train_error_train">Entrenamendua errore batekin gelditu da. Saiatu berriro.</string>
-    <string name="train_error_no_labels">Fitxategi honek ez du espezie-zerrendarik, beraz ezin da erabili. Herb Lensekin egindako ereduek badute.</string>
+    <string name="train_error_no_labels">Fitxategi honek ez du kategoria-zerrendarik, beraz ezin da erabili. Herb Lensekin egindako ereduek badute.</string>
     <string name="train_error_import">Ezin izan da irakurri. Saiatu berriro.</string>
-    <string name="train_error_species">Gehitu lehenik gutxienez bi espezieren argazkiak.</string>
+    <string name="train_error_species">Gehitu lehenik gutxienez bi kategoriaren argazkiak.</string>
     <string name="train_error_open">Ezin izan da eredu hau ireki.</string>
     <string name="train_ok">OK</string>
     <string name="train_open">Ireki</string>
@@ -336,7 +336,7 @@
     <string name="train_model_imported_trainable">inportatua · gehiago ikas dezake</string>
     <string name="train_rename">Aldatu izena</string>
     <string name="train_more_options">Aukera gehiago</string>
-    <string name="train_knows_species">Zer identifika dezakeen (%1$d espezie)</string>
+    <string name="train_knows_species">Zer identifika dezakeen (Kategoriak: %1$d)</string>
     <string name="train_community">Besteek partekatutako ereduak</string>
     <string name="train_community_title">Partekatutako ereduak</string>
     <string name="train_community_intro">Jendeak Med Herb Lensen entrenatu eta CC BY 4.0 lizentziarekin partekatutako ereduak. Gehitu bat probatzeko edo gehiago entrenatzeko. Edozein eredu oker egon daiteke: ez erabili inoiz landare bat eredu batek esaten duelako.</string>
@@ -363,7 +363,7 @@
     <string name="train_sharing">Partekatzen…</string>
     <string name="train_share_sign_in">Hasi saioa ereduak guztiekin partekatzeko, partekatutako eredu bat salatzen badute jarraipena egin ahal izateko.</string>
     <string name="train_share_terms_title">Guztiekin partekatu?</string>
-    <string name="train_share_terms_body">Med Herb Lens erabiltzen duen edonork aurkitu, gehitu eta gehiago entrenatu ahal izango du eredu hau.\n\n• Creative Commons Aitortu lizentziarekin (CC BY 4.0) partekatzen da, eta, partekatzean marka kentzen ez baduzu, Hugging Facen ere argitaratzen da, non edonork deskarga dezakeen.\n• Bere izena, idatzi dituzun espezie-izenak eta zure argazkien laburpen trinko bat ditu, ikasten jarraitzeko aukera ematen diona. Zure argazkiak berak ez daude barne, ezta zure helbide elektronikoa ere. Profilean aitortza-izen bat ezarri baduzu, partekatzaile gisa erakusten da.\n• Ez erabili pertsonen izenik, harremanetarako daturik edo ezer iraingarririk. Partekatutako ereduak salatu daitezke, eta zerbitzu-baldintzak urratzen dituztenak kentzen ditugu.\n• Edozein unetan utz diezaiokezu partekatzeari, eta horrek Hugging Facetik ere kentzen du; besteek dagoeneko gehitutako kopiak haiekin geratzen dira.</string>
+    <string name="train_share_terms_body">Med Herb Lens erabiltzen duen edonork aurkitu, gehitu eta gehiago entrenatu ahal izango du eredu hau.\n\n• Creative Commons Aitortu lizentziarekin (CC BY 4.0) partekatzen da, eta, partekatzean marka kentzen ez baduzu, Hugging Facen ere argitaratzen da, non edonork deskarga dezakeen.\n• Bere izena, idatzi dituzun kategoria-izenak eta zure argazkien laburpen trinko bat ditu, ikasten jarraitzeko aukera ematen diona. Zure argazkiak berak ez daude barne, ezta zure helbide elektronikoa ere. Profilean aitortza-izen bat ezarri baduzu, partekatzaile gisa erakusten da.\n• Ez erabili pertsonen izenik, harremanetarako daturik edo ezer iraingarririk. Partekatutako ereduak salatu daitezke, eta zerbitzu-baldintzak urratzen dituztenak kentzen ditugu.\n• Edozein unetan utz diezaiokezu partekatzeari, eta horrek Hugging Facetik ere kentzen du; besteek dagoeneko gehitutako kopiak haiekin geratzen dira.</string>
     <string name="train_share_accept">Onartu eta partekatu</string>
     <string name="train_share_confirm_title">Guztiekin partekatu?</string>
     <string name="train_share_confirm_body">Med Herb Lens erabiltzen duen edonork bere ereduetara gehitu eta gehiago entrenatu ahal izango du.</string>
@@ -373,7 +373,7 @@
     <string name="train_msg_shared_hf">Partekatuta, aplikazioan eta Hugging Facen.</string>
     <string name="train_msg_shared_hf_later">Partekatuta. Laster egongo da Hugging Facen.</string>
     <string name="train_msg_share_later">Oraindik ez da partekatu: konexioa dagoen bezain laster partekatuko da, aplikazioa ixten baduzu ere.</string>
-    <string name="train_share_invite_title">Lagundu besteei landare hauek identifikatzen</string>
+    <string name="train_share_invite_title">Lagundu besteei kategoria hauek identifikatzen</string>
     <string name="train_share_invite_body">Partekatu zure eredua guztiekin: besteek beren ereduetara gehi dezakete, eta aplikazioaren atzean dagoen ikerketari laguntzen dio. Hugging Facen ere argitara dezakezu.</string>
     <string name="train_shared_already">Guztiekin partekatua</string>
     <string name="train_training_share_note">Prest dagoenean, guztiekin parteka dezakezu, besteek ere erabil dezaten.</string>
@@ -381,9 +381,9 @@
     <string name="train_hf_requested">Oraindik ez dago Hugging Facen: laster argitaratuko dugu.</string>
     <string name="train_hf_declined">Ez da Hugging Facen argitaratu.</string>
     <string name="train_share_problem_name">Partekatutako eredu baten izenak 1 eta 60 karaktere artean izan behar ditu. Aldatu izena, eta partekatu berriro.</string>
-    <string name="train_share_problem_species">Partekatutako eredu batek gutxienez 2 espezie behar ditu, eta gehienez 500.</string>
-    <string name="train_share_problem_contact">Bere izenak edo espezie-izen batek harremanetarako datuen itxura du (helbide elektronikoa, esteka edo telefono-zenbakia). Partekatutako ereduak publikoak dira, beraz ezin dira partekatu.</string>
-    <string name="train_share_problem_words">Bere izenak edo espezie-izen batek partekatu ezin den hitz bat du. Aldatu izena, edo entrenatu eredu bat beste izen batzuekin.</string>
+    <string name="train_share_problem_species">Partekatutako eredu batek gutxienez 2 kategoria behar ditu, eta gehienez 500.</string>
+    <string name="train_share_problem_contact">Bere izenak edo kategoria-izen batek harremanetarako datuen itxura du (helbide elektronikoa, esteka edo telefono-zenbakia). Partekatutako ereduak publikoak dira, beraz ezin dira partekatu.</string>
+    <string name="train_share_problem_words">Bere izenak edo kategoria-izen batek partekatu ezin den hitz bat du. Aldatu izena, edo entrenatu eredu bat beste izen batzuekin.</string>
     <string name="train_share_problem_size">Eredu hau handiegia da partekatzeko (25 MB baino gehiago).</string>
     <string name="train_msg_shared">Partekatuta. Orain edonork gehi dezake Besteek partekatutako ereduak ataletik.</string>
     <string name="train_msg_added">Zure ereduetara gehitu da.</string>
@@ -392,12 +392,9 @@
     <string name="train_msg_removed">Ez da gehiago partekatzen.</string>
     <string name="train_error_share">Ezin izan da eredua partekatu. Egiaztatu konexioa eta saiatu berriro.</string>
     <string name="train_error_community">Ezin izan da partekatutako ereduetara iritsi. Egiaztatu konexioa eta saiatu berriro.</string>
-    <plurals name="train_species_count">
-        <item quantity="one">Espezie %1$d</item>
-        <item quantity="other">%1$d espezie</item>
-    </plurals>
-    <string name="train_knows_hint">Espezie hauek bakarrik izenda ditzake. Haietako bat ez den landare batek ere antzekoena jasoko du, beraz egiaztatu ehunekoa.</string>
-    <string name="train_use_only">Eredu honek identifika dezake, baina ezin du hemen gehiago ikasi: ez zen Herb Lensetik partekatu, edo bertsio zaharrago batetik partekatu zen. Herb Lensen azken bertsiotik partekatutako ereduei espezie eta argazki berriak gehi dakizkieke.</string>
+    <string name="train_knows_hint">Kategoria hauek bakarrik ezagutzen ditu. Beste edozeren argazki batek ere haietako bat jasoko du, batzuetan % 100ekin.</string>
+    <string name="train_unfamiliar">Honek ez du antz handirik ereduak ikasteko erabili zituen argazkiekin; beraz, emaitza okerra izan daiteke.</string>
+    <string name="train_use_only">Eredu honek identifika dezake, baina ezin du hemen gehiago ikasi: ez zen Herb Lensetik partekatu, edo bertsio zaharrago batetik partekatu zen. Herb Lensen azken bertsiotik partekatutako ereduei kategoria eta argazki berriak gehi dakizkieke.</string>
 
     <!-- Tips on AI terms (InfoTip): a title and a plain explanation each -->
     <string name="term_ai_model">AA eredua</string>
@@ -409,9 +406,9 @@
     <string name="term_identify_modes">Ikuspegi osoa eta Aukeratu landare bat</string>
     <string name="term_identify_modes_body">Ikuspegi osoak irudi osoa identifikatzen du aldi berean. Aukeratu landare batek lehenik irudiko landare bereizi bakoitza aurkitzen du (objektuen detekzioa) eta puntu batekin markatzen du, eta ondoren landare hori bakarrik identifikatzen du. Lagungarria da hainbat landare ikusten direnean.</string>
     <string name="term_base_model">Kalitatea: zure eredua zertan oinarritzen den</string>
-    <string name="term_base_model_body">Zure eredua forma, kolore eta ehundura orokorrak dagoeneko ezagutzen dituen irudi-eredu prest batean oinarritzen da. Azken urratsa bakarrik, zure espezieak bereiztea, ikasten da zure argazkietatik, eta horregatik dozena batzuk argazki nahikoak dira. Zehatzenak DINOv2 erabiltzen du (Metarena): askoz zehatzagoa, baina argazki bakoitza irakurtzeak denbora gehiago behar du (segundo baten hamarren bat inguru iPhone berri batean, segundo bat inguru maila ertaineko mugikor batean), eta lehen aldian 23 MB deskargatu behar dira. Azkarrak MobileNet txiki bat erabiltzen du (Googleren MediaPipe-tik): azkarra, ez hain zehatza. Lehenago Orekatua edo Onena aukerekin egindako ereduek egin ziren MobileNet handiagoa gordetzen dute.</string>
+    <string name="term_base_model_body">Zure eredua forma, kolore eta ehundura orokorrak dagoeneko ezagutzen dituen irudi-eredu prest batean oinarritzen da. Azken urratsa bakarrik, zure kategoriak bereiztea, ikasten da zure argazkietatik, eta horregatik dozena batzuk argazki nahikoak dira. Zehatzenak DINOv2 erabiltzen du (Metarena): askoz zehatzagoa, baina argazki bakoitza irakurtzeak denbora gehiago behar du (segundo baten hamarren bat inguru iPhone berri batean, segundo bat inguru maila ertaineko mugikor batean), eta lehen aldian 23 MB deskargatu behar dira. Azkarrak MobileNet txiki bat erabiltzen du (Googleren MediaPipe-tik): azkarra, ez hain zehatza. Lehenago Orekatua edo Onena aukerekin egindako ereduek egin ziren MobileNet handiagoa gordetzen dute.</string>
     <string name="term_training">Entrenamendua</string>
-    <string name="term_training_body">Eredu bati adibideetatik irakastea. Espezieka sailkatutako argazkiak ematen dizkiozu; txandaz txanda bere burua doitzen du bereizteko gai izan arte. Hemen dena zure gailuan gertatzen da, eta zure argazkiak ez dira igotzen.</string>
+    <string name="term_training_body">Eredu bati adibideetatik irakastea. Kategoriaka sailkatutako argazkiak ematen dizkiozu; txandaz txanda bere burua doitzen du bereizteko gai izan arte. Hemen dena zure gailuan gertatzen da, eta zure argazkiak ez dira igotzen.</string>
     <string name="term_round">Txanda (epoka)</string>
     <string name="term_round_body">Entrenamendu-argazki guztietatik pasaldi bat. Txanda bakoitzaren ondoren, eredua egiaztatze-argazkiekin egiaztatzen da. Entrenamendua hobetzeari uzten dionean gelditzen da, edo gehienezko txanda kopurura iristean.</string>
     <string name="term_checking_photos">Egiaztatze-argazkiak (balidazioa)</string>
@@ -421,9 +418,9 @@
     <string name="term_loss">Errorea (galera)</string>
     <string name="term_loss_body">Ereduaren erantzunak zenbateraino diren okerrak adierazten duen zenbaki bat, zenbateraino zegoen ziur kontuan hartuta. Zenbat eta txikiagoa, hobe. Ikasteko argazkietako errorea jaisten jarraitzen badu egiaztatze-argazkietakoa igotzen den bitartean, eredua argazkiak buruz ikasten ari da ikasi beharrean (gehiegizko doikuntza).</string>
     <string name="term_confusion">Nahasmen-matrizea</string>
-    <string name="term_confusion_body">Proba-argazkien taula bat. Errenkada bakoitza argazki batek benetan erakusten duen espeziea da; zutabe bakoitza ereduak esandako espeziea. Diagonaleko zenbakiak erantzun zuzenak dira; besteek erakusten dute zein espezie nahasten dituen.</string>
+    <string name="term_confusion_body">Proba-argazkien taula bat. Errenkada bakoitza argazki batek benetan erakusten duen kategoria da; zutabe bakoitza ereduak esandako kategoria. Diagonaleko zenbakiak erantzun zuzenak dira; besteek erakusten dute zein kategoria nahasten dituen.</string>
     <string name="term_continual">Kalkulatu, Gorde zaharrak edo Entrenatu dena berriro</string>
-    <string name="term_continual_body">Kalkulatuk argazki guztietatik ateratzen du eredua: espezie bakoitzaren batez besteko argazkia, gehi argazkiak nola aldatzen diren, espezie guztiek partekatua. Ez dago entrenamendu-txandarik, beraz une bat besterik ez du behar, ez du inoiz ahazten, eta gure probetan zehatzena izan zen. Geroago espezieak edo argazkiak gehitzen dituzunean, Gorde zaharrak aukerak argazki berriekin eta lehenagoko batzuen lagin batekin entrenatzen du, beraz azkarra da eta ez du ahazten zekiena (etengabeko ikaskuntza). Entrenatu dena berriro aukerak argazki guztietatik hasten da berriro: motelagoa, batzuetan pixka bat zehatzagoa.</string>
+    <string name="term_continual_body">Kalkulatuk argazki guztietatik ateratzen du eredua: kategoria bakoitzaren batez besteko argazkia, gehi argazkiak nola aldatzen diren, kategoria guztiek partekatua. Ez dago entrenamendu-txandarik, beraz une bat besterik ez du behar, ez du inoiz ahazten, eta gure probetan zehatzena izan zen. Geroago kategoriak edo argazkiak gehitzen dituzunean, Gorde zaharrak aukerak argazki berriekin eta lehenagoko batzuen lagin batekin entrenatzen du, beraz azkarra da eta ez du ahazten zekiena (etengabeko ikaskuntza). Entrenatu dena berriro aukerak argazki guztietatik hasten da berriro: motelagoa, batzuetan pixka bat zehatzagoa.</string>
     <string name="term_learning_rate">Ikaste-tasa</string>
     <string name="term_learning_rate_body">Ereduak bere burua zuzentzen duen bakoitzean ematen duen urratsaren tamaina. Altuegia bada, jauzika ibiltzen da egonkortu gabe; baxuegia bada, oso poliki ikasten du.</string>
     <string name="term_batch_size">Sortaren tamaina</string>
@@ -436,10 +433,10 @@
     <string name="term_seed_body">Entrenamenduko ausazko aukeretarako hasierako zenbaki bat, adibidez zein argazki uzten diren bazterrean. Hazi berak eta argazki berek eredu bera ematen dute, beraz emaitza bat errepika daiteke.</string>
     <string name="term_hidden_layer">Geruza ezkutua</string>
     <string name="term_hidden_layer_body">Oinarrizko ereduaren eta erantzunaren arteko unitate-geruza gehigarri bat, ereduari desberdintasun konplexuagoak ikasteko aukera ematen diona. 0k esan nahi du bat ere ez: sinpleagoa, azkarragoa eta normalean nahikoa.</string>
-    <string name="term_class_balance">Espezieak orekatzea</string>
-    <string name="term_class_balance_body">Espezie batzuek argazki askoz gutxiago dituztenean, ereduak besteen alde egiteko joera du. Orekatzeak espezie urriago baten argazki bakoitzari pisu handiagoa ematen dio, espezie guztiek pisu bera izan dezaten.</string>
+    <string name="term_class_balance">Kategoriak orekatzea</string>
+    <string name="term_class_balance_body">Kategoria batzuek argazki askoz gutxiago dituztenean, ereduak besteen alde egiteko joera du. Orekatzeak kategoria urriago baten argazki bakoitzari pisu handiagoa ematen dio, kategoria guztiek pisu bera izan dezaten.</string>
     <string name="term_tflite">TensorFlow Lite fitxategia (.tflite)</string>
-    <string name="term_tflite_body">Mugikorretan eta beste gailu txiki batzuetan exekutatzen diren AA ereduen fitxategi-formatu estandarra. Horrela gordetako eredu batek, barruan espezie-zerrenda duela, TensorFlow Lite ereduak exekutatzen dituzten beste aplikazio batzuetan ere funtzionatzen du, ez Med Herb Lensen bakarrik.</string>
+    <string name="term_tflite_body">Mugikorretan eta beste gailu txiki batzuetan exekutatzen diren AA ereduen fitxategi-formatu estandarra. Horrela gordetako eredu batek, barruan kategoria-zerrenda duela, TensorFlow Lite ereduak exekutatzen dituzten beste aplikazio batzuetan ere funtzionatzen du, ez Med Herb Lensen bakarrik.</string>
     <string name="term_hugging_face">Hugging Face</string>
     <string name="term_hugging_face_body">Ikertzaileek eta garatzaileek AA ereduak partekatzen dituzten webgune publiko bat. Bertan argitaratzeak besteei zure eredua aurkitzeko, deskargatzeko eta aipatzeko aukera ematen die.</string>
     <string name="tip_open">Zer da hau: %1$s?</string>

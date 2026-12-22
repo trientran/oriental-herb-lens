@@ -248,10 +248,10 @@
     <string name="nav_train">Uči</string>
     <string name="train_models_title">Vaši modeli</string>
     <string name="train_models_empty_title">Naučite svoj prvi model</string>
-    <string name="train_models_empty_body">Naučite Herb Lens svoje vrste: dodajte fotografije vsake in jih bo spoznal v tej napravi.</string>
+    <string name="train_models_empty_body">Naučite Herb Lens svoje kategorije: dodajte fotografije vsake in jih bo spoznal v tej napravi.</string>
     <string name="train_new_model">Nov model</string>
     <string name="train_import_model">Uvozi model (.tflite)</string>
-    <string name="train_model_summary">Vrste: %1$d · %2$s</string>
+    <string name="train_model_summary">Kategorije: %1$d · %2$s</string>
     <string name="train_model_untrained">še ni naučen</string>
     <string name="train_model_imported">uvožen</string>
     <string name="train_model_trained_here">naučen tukaj</string>
@@ -260,14 +260,14 @@
     <string name="train_name_placeholder">Plevel na vrtu</string>
     <string name="train_how_photos">Kako želite dodati fotografije?</string>
     <string name="train_collect">Zberite jih</string>
-    <string name="train_collect_body">Posnemite ali izberite fotografije, eno vrsto naenkrat</string>
+    <string name="train_collect_body">Posnemite ali izberite fotografije, eno kategorijo naenkrat</string>
     <string name="train_import_folder">Uvozi mapo</string>
     <string name="train_import_zip">Uvozi zip</string>
-    <string name="train_import_body">Ena podmapa fotografij za vsako vrsto</string>
+    <string name="train_import_body">Ena podmapa fotografij za vsako kategorijo</string>
     <string name="train_photos_count">Fotografije: %1$d</string>
     <string name="train_add_at_least">Fotografije: %1$d · dodajte vsaj %2$d</string>
-    <string name="train_add_species">Dodaj vrsto</string>
-    <string name="train_species_name">Ime vrste</string>
+    <string name="train_add_species">Dodaj kategorijo</string>
+    <string name="train_species_name">Ime kategorije</string>
     <string name="train_add">Dodaj</string>
     <string name="train_cancel">Prekliči</string>
     <string name="train_add_photos">Dodaj fotografije</string>
@@ -303,7 +303,7 @@
     <string name="train_quality_balanced">Uravnotežena</string>
     <string name="train_quality_best">Najboljša</string>
     <string name="train_quality_fixed">Kakovosti ni mogoče spremeniti, ko so fotografije dodane: določa, kako so bile prebrane.</string>
-    <string name="train_when_adding">Ko pozneje dodajate vrste ali fotografije</string>
+    <string name="train_when_adding">Ko pozneje dodajate kategorije ali fotografije</string>
     <string name="train_update_calculate">Izračunaj (priporočeno)</string>
     <string name="train_update_replay">Ohrani stare (ponavljanje)</string>
     <string name="train_update_retrain">Znova nauči vse</string>
@@ -316,20 +316,20 @@
     <string name="train_validation_share">Kontrolne fotografije (delež)</string>
     <string name="train_test_share">Preizkusne fotografije (delež)</string>
     <string name="train_seed">Seme</string>
-    <string name="train_class_balanced">Uravnoteži vrste z manj fotografijami</string>
+    <string name="train_class_balanced">Uravnoteži kategorije z manj fotografijami</string>
     <string name="train_hidden_units">Enote skrite plasti (0 = brez)</string>
-    <string name="train_replay_per_class">Prejšnje fotografije, ponovljene na vrsto</string>
+    <string name="train_replay_per_class">Prejšnje fotografije, ponovljene na kategorijo</string>
     <string name="train_under_the_hood">Pod pokrovom</string>
     <string name="train_confusion">Zamenjave (vrstice: dejansko, stolpci: napovedano)</string>
     <string name="train_save">Shrani</string>
     <string name="train_use_pick_photo">Izberi fotografijo</string>
-    <string name="train_use_hint">Usmerite kamero v rastlino ali izberite fotografijo.</string>
+    <string name="train_use_hint">Usmerite kamero v to, kar želite prepoznati, ali izberite fotografijo.</string>
     <string name="train_error_read">Nekaterih fotografij ni bilo mogoče prebrati in so izpuščene.</string>
     <string name="train_error_download">Osnove modela ni bilo mogoče prenesti. Preverite povezavo in poskusite znova.</string>
     <string name="train_error_train">Učenje se je ustavilo zaradi napake. Poskusite znova.</string>
-    <string name="train_error_no_labels">Ta datoteka nima seznama vrst, zato je ni mogoče uporabiti. Modeli, narejeni s Herb Lens, ga imajo.</string>
+    <string name="train_error_no_labels">Ta datoteka nima seznama kategorij, zato je ni mogoče uporabiti. Modeli, narejeni s Herb Lens, ga imajo.</string>
     <string name="train_error_import">Tega ni bilo mogoče prebrati. Poskusite znova.</string>
-    <string name="train_error_species">Najprej dodajte fotografije vsaj dveh vrst.</string>
+    <string name="train_error_species">Najprej dodajte fotografije vsaj dveh kategorij.</string>
     <string name="train_error_open">Tega modela ni bilo mogoče odpreti.</string>
     <string name="train_ok">OK</string>
     <string name="train_open">Odpri</string>
@@ -344,7 +344,7 @@
     <string name="train_model_imported_trainable">uvožen · lahko se uči naprej</string>
     <string name="train_rename">Preimenuj</string>
     <string name="train_more_options">Več možnosti</string>
-    <string name="train_knows_species">Kaj lahko prepozna (vrste: %1$d)</string>
+    <string name="train_knows_species">Kaj lahko prepozna (Kategorije: %1$d)</string>
     <string name="train_community">Modeli, ki so jih delili drugi</string>
     <string name="train_community_title">Deljeni modeli</string>
     <string name="train_community_intro">Modeli, ki so jih ljudje naučili v Med Herb Lens in delili pod licenco CC BY 4.0. Dodajte enega, da ga preizkusite ali naprej učite. Vsak model se lahko moti: nikoli ne uporabite rastline zaradi tega, kar pravi model.</string>
@@ -371,7 +371,7 @@
     <string name="train_sharing">Deljenje…</string>
     <string name="train_share_sign_in">Za deljenje modelov z vsemi se prijavite, da je deljeni model mogoče obravnavati, če ga kdo prijavi.</string>
     <string name="train_share_terms_title">Želite deliti z vsemi?</string>
-    <string name="train_share_terms_body">Vsak, ki uporablja Med Herb Lens, bo lahko našel ta model, ga dodal in naprej učil.\n\n• Deljen je pod licenco Creative Commons Priznanje avtorstva (CC BY 4.0) in, razen če ob deljenju odstranite kljukico, objavljen tudi na Hugging Face, kjer ga lahko kdor koli prenese.\n• Vsebuje svoje ime, imena vrst, ki ste jih vpisali, in strnjen povzetek vaših fotografij, ki mu omogoča nadaljnje učenje. Same vaše fotografije niso vključene, prav tako ne vaš e-poštni naslov. Če ste v Profilu nastavili ime za navedbo, je prikazano kot ime osebe, ki deli.\n• Ne uporabljajte imen ljudi, kontaktnih podatkov ali česar koli žaljivega. Deljene modele je mogoče prijaviti, tiste, ki kršijo pogoje storitve, pa odstranimo.\n• Deljenje lahko kadar koli prenehate, s čimer ga odstranite tudi s Hugging Face; kopije, ki so jih drugi že dodali, ostanejo pri njih.</string>
+    <string name="train_share_terms_body">Vsak, ki uporablja Med Herb Lens, bo lahko našel ta model, ga dodal in naprej učil.\n\n• Deljen je pod licenco Creative Commons Priznanje avtorstva (CC BY 4.0) in, razen če ob deljenju odstranite kljukico, objavljen tudi na Hugging Face, kjer ga lahko kdor koli prenese.\n• Vsebuje svoje ime, imena kategorij, ki ste jih vpisali, in strnjen povzetek vaših fotografij, ki mu omogoča nadaljnje učenje. Same vaše fotografije niso vključene, prav tako ne vaš e-poštni naslov. Če ste v Profilu nastavili ime za navedbo, je prikazano kot ime osebe, ki deli.\n• Ne uporabljajte imen ljudi, kontaktnih podatkov ali česar koli žaljivega. Deljene modele je mogoče prijaviti, tiste, ki kršijo pogoje storitve, pa odstranimo.\n• Deljenje lahko kadar koli prenehate, s čimer ga odstranite tudi s Hugging Face; kopije, ki so jih drugi že dodali, ostanejo pri njih.</string>
     <string name="train_share_accept">Strinjam se in delim</string>
     <string name="train_share_confirm_title">Želite deliti z vsemi?</string>
     <string name="train_share_confirm_body">Vsak, ki uporablja Med Herb Lens, ga bo lahko dodal med svoje modele in naprej učil.</string>
@@ -381,7 +381,7 @@
     <string name="train_msg_shared_hf">Deljeno v aplikaciji in na Hugging Face.</string>
     <string name="train_msg_shared_hf_later">Deljeno. Kmalu bo na Hugging Face.</string>
     <string name="train_msg_share_later">Še ni deljen: deljen bo takoj, ko bo povezava na voljo, tudi če zaprete aplikacijo.</string>
-    <string name="train_share_invite_title">Pomagajte drugim prepoznati te rastline</string>
+    <string name="train_share_invite_title">Pomagajte drugim prepoznati te kategorije</string>
     <string name="train_share_invite_body">Delite svoj model z vsemi: drugi ga lahko dodajo med svoje modele, kar pomaga raziskavi, na kateri temelji aplikacija. Lahko ga tudi objavite na Hugging Face.</string>
     <string name="train_shared_already">Deljeno z vsemi</string>
     <string name="train_training_share_note">Ko bo pripravljen, ga lahko delite z vsemi, da ga bodo lahko uporabljali tudi drugi.</string>
@@ -389,9 +389,9 @@
     <string name="train_hf_requested">Še ni na Hugging Face: kmalu ga bomo objavili.</string>
     <string name="train_hf_declined">Ni objavljeno na Hugging Face.</string>
     <string name="train_share_problem_name">Ime deljenega modela mora imeti od 1 do 60 znakov. Preimenujte ga in delite znova.</string>
-    <string name="train_share_problem_species">Deljeni model potrebuje vsaj 2 vrsti in največ 500.</string>
-    <string name="train_share_problem_contact">Njegovo ime ali ime vrste je videti kot kontaktni podatek (e-pošta, povezava ali telefonska številka). Deljeni modeli so javni, zato jih ni mogoče deliti.</string>
-    <string name="train_share_problem_words">Njegovo ime ali ime vrste vsebuje besedo, ki je ni mogoče deliti. Preimenujte ga ali naučite model z drugimi imeni.</string>
+    <string name="train_share_problem_species">Deljeni model potrebuje vsaj 2 kategoriji in največ 500.</string>
+    <string name="train_share_problem_contact">Njegovo ime ali ime kategorije je videti kot kontaktni podatek (e-pošta, povezava ali telefonska številka). Deljeni modeli so javni, zato jih ni mogoče deliti.</string>
+    <string name="train_share_problem_words">Njegovo ime ali ime kategorije vsebuje besedo, ki je ni mogoče deliti. Preimenujte ga ali naučite model z drugimi imeni.</string>
     <string name="train_share_problem_size">Ta model je prevelik za deljenje (več kot 25 MB).</string>
     <string name="train_msg_shared">Deljeno. Zdaj ga lahko kdor koli doda iz Modelov, ki so jih delili drugi.</string>
     <string name="train_msg_added">Dodano med vaše modele.</string>
@@ -400,14 +400,9 @@
     <string name="train_msg_removed">Ni več deljeno.</string>
     <string name="train_error_share">Modela ni bilo mogoče deliti. Preverite povezavo in poskusite znova.</string>
     <string name="train_error_community">Do deljenih modelov ni bilo mogoče dostopati. Preverite povezavo in poskusite znova.</string>
-    <plurals name="train_species_count">
-        <item quantity="one">%1$d vrsta</item>
-        <item quantity="two">%1$d vrsti</item>
-        <item quantity="few">%1$d vrste</item>
-        <item quantity="other">%1$d vrst</item>
-    </plurals>
-    <string name="train_knows_hint">Poimenuje lahko samo te vrste. Rastlina, ki ni nobena od njih, vseeno dobi najbližje ujemanje, zato preverite odstotek.</string>
-    <string name="train_use_only">Ta model lahko prepoznava, tukaj pa se ne more učiti naprej: ni bil deljen iz Herb Lens ali pa je bil deljen iz starejše različice. Modelom, deljenim iz najnovejše različice Herb Lens, lahko dodate nove vrste in fotografije.</string>
+    <string name="train_knows_hint">Pozna samo te kategorije. Fotografija česar koli drugega vseeno dobi eno od njih, včasih s 100 %.</string>
+    <string name="train_unfamiliar">To ni zelo podobno fotografijam, iz katerih se je model učil, zato je rezultat lahko napačen.</string>
+    <string name="train_use_only">Ta model lahko prepoznava, tukaj pa se ne more učiti naprej: ni bil deljen iz Herb Lens ali pa je bil deljen iz starejše različice. Modelom, deljenim iz najnovejše različice Herb Lens, lahko dodate nove kategorije in fotografije.</string>
 
     <!-- Tips on AI terms (InfoTip): a title and a plain explanation each -->
     <string name="term_ai_model">Model umetne inteligence</string>
@@ -419,9 +414,9 @@
     <string name="term_identify_modes">Cel prizor in Izberi rastlino</string>
     <string name="term_identify_modes_body">Cel prizor prepozna celotno sliko naenkrat. Izberi rastlino najprej najde vsako ločeno rastlino na sliki (zaznavanje predmetov) in jo označi s piko, nato pa prepozna samo to rastlino. Pomaga, ko je v prizoru več rastlin.</string>
     <string name="term_base_model">Kakovost: na čem temelji vaš model</string>
-    <string name="term_base_model_body">Vaš model temelji na že pripravljenem slikovnem modelu, ki že prepoznava splošne oblike, barve in teksture. Iz vaših fotografij se nauči samo zadnji korak, razlikovanje vaših vrst, zato zadošča nekaj deset fotografij. Najnatančnejša uporablja DINOv2 (podjetja Meta): veliko natančnejša, a branje vsake fotografije traja dlje (približno desetinko sekunde na novejšem iPhonu, približno sekundo na telefonu srednjega razreda), prvič pa je treba prenesti 23 MB. Hitra uporablja majhen MobileNet (iz Googlovega MediaPipe): hitra, manj natančna. Modeli, narejeni prej z možnostjo Uravnotežena ali Najboljša, ohranijo večji MobileNet, s katerim so bili narejeni.</string>
+    <string name="term_base_model_body">Vaš model temelji na že pripravljenem slikovnem modelu, ki že prepoznava splošne oblike, barve in teksture. Iz vaših fotografij se nauči samo zadnji korak, razlikovanje vaših kategorij, zato zadošča nekaj deset fotografij. Najnatančnejša uporablja DINOv2 (podjetja Meta): veliko natančnejša, a branje vsake fotografije traja dlje (približno desetinko sekunde na novejšem iPhonu, približno sekundo na telefonu srednjega razreda), prvič pa je treba prenesti 23 MB. Hitra uporablja majhen MobileNet (iz Googlovega MediaPipe): hitra, manj natančna. Modeli, narejeni prej z možnostjo Uravnotežena ali Najboljša, ohranijo večji MobileNet, s katerim so bili narejeni.</string>
     <string name="term_training">Učenje</string>
-    <string name="term_training_body">Učenje modela na primerih. Daste mu fotografije, razvrščene po vrstah; krog za krogom se prilagaja, dokler jih ne zna razlikovati. Tukaj vse poteka v vaši napravi in vaše fotografije se ne nalagajo.</string>
+    <string name="term_training_body">Učenje modela na primerih. Daste mu fotografije, razvrščene po kategorijah; krog za krogom se prilagaja, dokler jih ne zna razlikovati. Tukaj vse poteka v vaši napravi in vaše fotografije se ne nalagajo.</string>
     <string name="term_round">Krog (epoha)</string>
     <string name="term_round_body">En prehod skozi vse učne fotografije. Po vsakem krogu se model preveri na kontrolnih fotografijah. Učenje se ustavi, ko se neha izboljševati, ali pri največjem številu krogov.</string>
     <string name="term_checking_photos">Kontrolne fotografije (validacija)</string>
@@ -431,9 +426,9 @@
     <string name="term_loss">Napaka (loss)</string>
     <string name="term_loss_body">Število, ki pove, kako napačni so odgovori modela, upoštevajoč, kako gotov je bil. Nižje je bolje. Če napaka na fotografijah, iz katerih se uči, še naprej pada, napaka na kontrolnih fotografijah pa narašča, si model fotografije zapomni, namesto da bi se učil (prekomerno prilagajanje).</string>
     <string name="term_confusion">Matrika zamenjav</string>
-    <string name="term_confusion_body">Tabela preizkusnih fotografij. Vsaka vrstica je vrsta, ki jo fotografija dejansko prikazuje; vsak stolpec je vrsta, ki jo je navedel model. Števila na diagonali so pravilni odgovori; druga kažejo, katere vrste zamenjuje.</string>
+    <string name="term_confusion_body">Tabela preizkusnih fotografij. Vsaka vrstica je kategorija, ki jo fotografija dejansko prikazuje; vsak stolpec je kategorija, ki jo je navedel model. Števila na diagonali so pravilni odgovori; druga kažejo, katere kategorije zamenjuje.</string>
     <string name="term_continual">Izračunaj, Ohrani stare ali Znova nauči vse</string>
-    <string name="term_continual_body">Izračunaj izpelje model iz vseh fotografij: povprečno fotografijo vsake vrste in še to, kako se fotografije razlikujejo, skupno za vse vrste. Učnih krogov ni, zato traja le trenutek, nikoli ne pozabi in je bil v naših preizkusih najnatančnejši. Ko pozneje dodate vrste ali fotografije, Ohrani stare uči na novih fotografijah in vzorcu prejšnjih, zato je hiter in ne pozabi, kar je znal (nenehno učenje). Znova nauči vse začne znova iz vseh fotografij: počasneje, včasih malo natančneje.</string>
+    <string name="term_continual_body">Izračunaj izpelje model iz vseh fotografij: povprečno fotografijo vsake kategorije in še to, kako se fotografije razlikujejo, skupno za vse kategorije. Učnih krogov ni, zato traja le trenutek, nikoli ne pozabi in je bil v naših preizkusih najnatančnejši. Ko pozneje dodate kategorije ali fotografije, Ohrani stare uči na novih fotografijah in vzorcu prejšnjih, zato je hiter in ne pozabi, kar je znal (nenehno učenje). Znova nauči vse začne znova iz vseh fotografij: počasneje, včasih malo natančneje.</string>
     <string name="term_learning_rate">Hitrost učenja</string>
     <string name="term_learning_rate_body">Kako velik korak naredi model vsakič, ko se popravi. Previsoka in poskakuje, ne da bi se umiril; prenizka in se uči zelo počasi.</string>
     <string name="term_batch_size">Velikost paketa</string>
@@ -446,10 +441,10 @@
     <string name="term_seed_body">Začetno število za naključne izbire pri učenju, na primer katere fotografije se odložijo. Isto seme in iste fotografije dajo isti model, zato je rezultat mogoče ponoviti.</string>
     <string name="term_hidden_layer">Skrita plast</string>
     <string name="term_hidden_layer_body">Dodatna plast enot med osnovnim modelom in odgovorom, ki modelu omogoča učenje zapletenejših razlik. 0 pomeni brez: preprosteje, hitreje in običajno dovolj.</string>
-    <string name="term_class_balance">Uravnoteženje vrst</string>
-    <string name="term_class_balance_body">Ko imajo nekatere vrste veliko manj fotografij, model rad daje prednost drugim. Uravnoteženje vsako fotografijo redkejše vrste šteje več, da ima vsaka vrsta enako težo.</string>
+    <string name="term_class_balance">Uravnoteženje kategorij</string>
+    <string name="term_class_balance_body">Ko imajo nekatere kategorije veliko manj fotografij, model rad daje prednost drugim. Uravnoteženje vsako fotografijo redkejše kategorije šteje več, da ima vsaka kategorija enako težo.</string>
     <string name="term_tflite">Datoteka TensorFlow Lite (.tflite)</string>
-    <string name="term_tflite_body">Standardna oblika datotek za modele umetne inteligence, ki delujejo v telefonih in drugih majhnih napravah. Model, shranjen na ta način, s seznamom vrst v sebi, deluje v drugih aplikacijah, ki poganjajo modele TensorFlow Lite, ne le v Med Herb Lens.</string>
+    <string name="term_tflite_body">Standardna oblika datotek za modele umetne inteligence, ki delujejo v telefonih in drugih majhnih napravah. Model, shranjen na ta način, s seznamom kategorij v sebi, deluje v drugih aplikacijah, ki poganjajo modele TensorFlow Lite, ne le v Med Herb Lens.</string>
     <string name="term_hugging_face">Hugging Face</string>
     <string name="term_hugging_face_body">Javno spletno mesto, kjer raziskovalci in razvijalci delijo modele umetne inteligence. Objava tam drugim omogoča, da vaš model najdejo, prenesejo in citirajo.</string>
     <string name="tip_open">Kaj je to: %1$s?</string>

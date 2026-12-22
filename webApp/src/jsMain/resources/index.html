@@ -15,8 +15,34 @@
   html, body { margin: 0; height: 100%; overflow: hidden; background: #f6fbf3; }
   @media (prefers-color-scheme: dark) { html, body { background: #101510; } }
   #app { width: 100%; height: 100%; }
+  #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+    background: #f6fbf3; color: #2e6b3a; font: 600 20px system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #loading svg { width: 56px; height: 56px; }
+  #loading i { width: 160px; height: 4px; border-radius: 2px; overflow: hidden; background: #cfe3cf; }
+  #loading i::after { content: ""; display: block; width: 40%; height: 100%; border-radius: 2px; background: currentColor; animation: slide 1.4s ease-in-out infinite; }
+  #loading p { display: none; margin: 0; padding: 0 24px; max-width: 480px; text-align: center; font-size: 16px; font-weight: 400; line-height: 1.5; }
+  #loading.failed i { display: none; }
+  #loading.failed p { display: block; }
+  @keyframes slide { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+  @media (prefers-color-scheme: dark) { #loading { background: #101510; color: #98d4a1; } #loading i { background: #2a352a; } }
+  @media (prefers-reduced-motion: reduce) { #loading i::after { width: 100%; animation: none; opacity: .5; } }
 </style>
-<script src="herblens.js" defer></script>
+<script>
+  // The app's script didn't download, or failed while starting: say so instead of loading for ever
+  function loadingFailed() { var e = document.getElementById('loading'); if (e) e.className = 'failed'; }
+  window.addEventListener('error', loadingFailed);
+</script>
+<script src="herblens.js" defer onerror="loadingFailed()"></script>
 </head>
-<body><div id="app"></div></body>
+<body>
+<div id="app"></div>
+<!-- Shown while the app downloads (several MB) and starts; WebApp.kt removes it once the app has drawn -->
+<div id="loading" role="status">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c2 2.5 2.5 5 1.6 7.4 2.4-1.6 5.5-2 8.4-1.4-.4 5.4-4.5 10-10 10S2.4 13.4 2 8c2.9-.6 6-.2 8.4 1.4C9.5 7 10 4.5 12 2z"/></svg>
+  <span>Med Herb Lens</span>
+  <i></i>
+  <p lang="en">The app couldn’t load. Check your connection, then reload this page.</p>
+  <p lang="vi">Không tải được ứng dụng. Hãy kiểm tra kết nối mạng rồi tải lại trang.</p>
+</div>
+</body>
 </html>

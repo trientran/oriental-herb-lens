@@ -122,9 +122,10 @@ private enum class TopLevel(val route: Any, val routeClass: KClass<*>, val icon:
  * Saved show the species beside the list when there's room.
  *
  * @param openHerbId a species to show, e.g. one picked on a scan screen; null shows nothing extra.
+ * @param openTrain opens on the Train tab instead of Browse (the website's link to it).
  */
 @Composable
-fun App(actions: PlatformActions, openHerbId: Long? = null) {
+fun App(actions: PlatformActions, openHerbId: Long? = null, openTrain: Boolean = false) {
     val vietnameseFirst = koinInject<NamePreference>().vietnameseFirst()
     val analytics = koinInject<Analytics>()
     val tipViewed = remember(analytics) { { term: AiTerm -> analytics.log(AnalyticsEvent.TipViewed(term.name.lowercase())) } }
@@ -139,19 +140,22 @@ fun App(actions: PlatformActions, openHerbId: Long? = null) {
             LocalLayoutDirection provides direction,
             LocalLanguageName provides (actions.languageName ?: { code -> AppLanguages.of(code)?.nativeName ?: code }),
         ) {
-            AppContent(actions, openHerbId)
+            AppContent(actions, openHerbId, openTrain)
         }
     }
 }
 
 @Composable
-private fun AppContent(actions: PlatformActions, openHerbId: Long?) {
+private fun AppContent(actions: PlatformActions, openHerbId: Long?, openTrain: Boolean) {
     val navController = rememberNavController()
     val appInfo = koinInject<AppInfo>()
     val isDebug = appInfo.isDebug
     var showResearch by remember { mutableStateOf(false) }
     LaunchedEffect(openHerbId) {
         if (openHerbId != null) navController.navigateTopLevel(BrowseDestination(openHerbId))
+    }
+    LaunchedEffect(openTrain) {
+        if (openTrain) navController.navigateTopLevel(TrainDestination)
     }
     val current = navController.currentBackStackEntryAsState().value?.destination
     val analytics = koinInject<Analytics>()

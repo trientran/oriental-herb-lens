@@ -243,7 +243,7 @@
     <string name="train_models_empty_body">Teya Herb Lens mintindo na yo moko: bakisa bafoto ya lolenge moko na moko mpe ekoyekola yango na appareil oyo.</string>
     <string name="train_new_model">Modèle ya sika</string>
     <string name="train_import_model">Kotisa modèle (.tflite)</string>
-    <string name="train_model_summary">Mintindo %1$d · %2$s</string>
+    <string name="train_model_summary">Mitindo: %1$d · %2$s</string>
     <string name="train_model_untrained">naino eteyami te</string>
     <string name="train_model_imported">ekotisami</string>
     <string name="train_model_trained_here">eteyami awa</string>
@@ -315,7 +315,7 @@
     <string name="train_confusion">Bosangisi (milongo: ya solo, makonzi: oyo esakolami)</string>
     <string name="train_save">Bomba</string>
     <string name="train_use_pick_photo">Pona foto</string>
-    <string name="train_use_hint">Tala na kamera epai ya nzete to pona foto.</string>
+    <string name="train_use_hint">Tala na kamera eloko oyo olingi koyeba to pona foto.</string>
     <string name="train_error_read">Bafoto mosusu ekoki kotangama te mpe etikami.</string>
     <string name="train_error_download">Modèle ya moboko ekoki kokita te. Tala connexion na yo mpe meka lisusu.</string>
     <string name="train_error_train">Koteya etelemi mpo na libunga. Meka lisusu.</string>
@@ -336,7 +336,7 @@
     <string name="train_model_imported_trainable">ekotisami · ekoki koyekola lisusu</string>
     <string name="train_rename">Pesa nkombo mosusu</string>
     <string name="train_more_options">Maponi mosusu</string>
-    <string name="train_knows_species">Oyo ekoki koyeba (mintindo %1$d)</string>
+    <string name="train_knows_species">Oyo ekoki koyeba (Mitindo: %1$d)</string>
     <string name="train_community">Ba modèles oyo basusu bakabolaki</string>
     <string name="train_community_title">Ba modèles ekabolami</string>
     <string name="train_community_intro">Ba modèles oyo bato bateyaki na Med Herb Lens mpe bakabolaki na licence CC BY 4.0. Bakisa moko mpo na komeka yango to koteya yango lisusu. Modèle nyonso ekoki kosala libunga: kosalela te nzete mpo na oyo modèle elobi.</string>
@@ -373,7 +373,7 @@
     <string name="train_msg_shared_hf">Ekabolami na application mpe na Hugging Face.</string>
     <string name="train_msg_shared_hf_later">Ekabolami. Ekozala na Hugging Face kala te.</string>
     <string name="train_msg_share_later">Naino ekabolami te: ekosalema ntango connexion ekozala, ata soki okangi application.</string>
-    <string name="train_share_invite_title">Salisa basusu bayeba banzete oyo</string>
+    <string name="train_share_invite_title">Salisa basusu bayeba mintindo oyo</string>
     <string name="train_share_invite_body">Kabola modèle na yo na bato nyonso: basusu bakoki kobakisa yango na ba modèles na bango, mpe yango esalisaka bolukiluki oyo ezali sima ya application. Okoki mpe kobimisa yango na Hugging Face.</string>
     <string name="train_shared_already">Ekabolami na bato nyonso</string>
     <string name="train_training_share_note">Ntango ekozala malamu, okoki kokabola yango na bato nyonso mpo basusu mpe basalela yango.</string>
@@ -392,11 +392,8 @@
     <string name="train_msg_removed">Ekabolami lisusu te.</string>
     <string name="train_error_share">Modèle ekoki kokabolama te. Tala connexion na yo mpe meka lisusu.</string>
     <string name="train_error_community">Ba modèles ekabolami ezali te sikoyo. Tala connexion na yo mpe meka lisusu.</string>
-    <plurals name="train_species_count">
-        <item quantity="one">Lolenge %1$d</item>
-        <item quantity="other">Mintindo %1$d</item>
-    </plurals>
-    <string name="train_knows_hint">Ekoki kopesa kaka bankombo ya mintindo oyo. Nzete oyo ezali moko na yango te ezwaka kaka oyo ekokani na yango koleka, yango wana tala pourcentage.</string>
+    <string name="train_knows_hint">Eyebi kaka mintindo oyo. Foto ya eloko mosusu nyonso ezwaka kaka moko na yango, ntango mosusu na 100%.</string>
+    <string name="train_unfamiliar">Oyo ekokani mingi te na bafoto oyo modèle eyekolaki na yango, yango wana mbano ekoki kozala ya mabe.</string>
     <string name="train_use_only">Modèle oyo ekoki koyeba, kasi awa ekoki koyekola lisusu te: ekabolamaki uta na Herb Lens te, to ezali ya version ya kala. Ba modèles oyo ekabolami uta na version ya sika ya Herb Lens ekoki kozwa mintindo mpe bafoto ya sika.</string>
 
     <!-- Tips on AI terms (InfoTip): a title and a plain explanation each -->
