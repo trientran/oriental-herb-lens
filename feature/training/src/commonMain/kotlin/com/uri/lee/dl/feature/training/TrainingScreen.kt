@@ -1318,7 +1318,12 @@ private fun UseScreen(state: TrainingState, onAction: (TrainingAction) -> Unit, 
         }
         // With the results, never instead of them: it can be wrong too
         if (state.unfamiliar && state.predictions.isNotEmpty()) UnfamiliarPhoto()
-        state.predictions.forEach { (species, probability) ->
+        if (state.notRecognised) {
+            // Nothing certain enough: say which setting hides the results (Profile), rather than show nothing
+            Text(stringResource(Res.string.profile_min_confidence, (state.minConfidence * 100).roundToInt()), style = MaterialTheme.typography.bodyLarge)
+            Text(stringResource(Res.string.profile_min_confidence_body), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        state.shownPredictions.forEach { (species, probability) ->
             Row(
                 Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp)).padding(vertical = spacing.xs),
                 verticalAlignment = Alignment.CenterVertically,

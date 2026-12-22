@@ -1,5 +1,6 @@
 package com.uri.lee.dl.feature.training
 
+import com.uri.lee.dl.core.training.Calibration
 import com.uri.lee.dl.core.training.ClassifierHead
 import com.uri.lee.dl.core.training.EpochStats
 import com.uri.lee.dl.core.training.Evaluation
@@ -111,6 +112,8 @@ data class ModelReport(
     val confusion: List<List<Int>> = emptyList(),
     /** How long training (or calculating) took on this device; 0 for reports made before it was timed. */
     val trainMillis: Long = 0,
+    /** What the model's scores were divided by to make its percentages honest (Calculate); 1 when they weren't. */
+    val temperature: Float = 1f,
 )
 
 /** The sample dataset a model was made from: its id, and whom the photos are by (kept with the model, to credit them). */
@@ -359,6 +362,7 @@ class UserModelStore(private val files: AppFiles, private val photoFiles: PhotoF
         appendLine("epochs=${r.epochs}")
         appendLine("heldOut=${r.heldOut}")
         appendLine("trainMillis=${r.trainMillis}")
+        appendLine("temperature=${r.temperature}")
         r.confused?.let { appendLine("confused=${it.first}$SEPARATOR${it.second}") }
         r.perClass.forEach { (name, accuracy) -> appendLine("class=$accuracy$SEPARATOR$name") }
         r.confusion.forEach { row -> appendLine("confusion=${row.joinToString(",")}") }
@@ -382,6 +386,7 @@ class UserModelStore(private val files: AppFiles, private val photoFiles: PhotoF
             },
             confusion = lines.filter { it.startsWith("confusion=") }.map { l -> l.substringAfter('=').split(',').mapNotNull { it.toIntOrNull() } },
             trainMillis = value("trainMillis")?.toLongOrNull() ?: 0,
+            temperature = value("temperature")?.toFloatOrNull() ?: 1f,
         )
     }
 
@@ -506,7 +511,8 @@ object ModelTrainer {
         val byShare = examples.groupBy { share(it.photo, expert) }
         fun Iterable<StoredExample>.toExamples() = map { Example(it.embedding, it.classIndex) }
         val trainAll = byShare[Share.TRAIN].orEmpty()
-        val validation = byShare[Share.VALIDATION].orEmpty().filter { it.original }.toExamples()
+        val checking = byShare[Share.VALIDATION].orEmpty().filter { it.original }
+        val validation = checking.toExamples()
         val test = byShare[Share.TEST].orEmpty().filter { it.original }.toExamples()
         val lastPhoto = examples.maxOfOrNull { it.photo } ?: -1
 
@@ -514,9 +520,11 @@ object ModelTrainer {
             // Nothing to stop early, so the checking photos are learnt from too
             val learn = (trainAll.toExamples() + validation)
             require(learn.isNotEmpty()) { "No photos to learn from" }
-            val head = SldaClassifier(learn.first().embedding.size).apply { learn(learn) }.head()
+            val slda = SldaClassifier(learn.first().embedding.size).apply { learn(learn) }
+            val temperature = Calibration.temperature(slda, learn, (trainAll + checking).map { it.photo })
+            val head = slda.head().softened(temperature)
             val evaluation = Evaluation.of(head, test.ifEmpty { learn }, classes)
-            return Result(head, report(model.classes, evaluation, 0, test.isNotEmpty(), emptyList()), lastPhoto)
+            return Result(head, report(model.classes, evaluation, 0, test.isNotEmpty(), emptyList()).copy(temperature = temperature), lastPhoto)
         }
         val replay = previous != null && model.settings.update == UpdateMode.REPLAY &&
             model.trainedClasses.isNotEmpty() && model.classes.take(model.trainedClasses.size) == model.trainedClasses

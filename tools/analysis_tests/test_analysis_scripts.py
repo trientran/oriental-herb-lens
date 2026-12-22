@@ -56,6 +56,18 @@ class ReproduceTest(ExportFolder):
         self.assertEqual(len(rows), 30)
         self.assertEqual(sum(r["correct"] == "True" for r in rows), 29)
 
+    def test_reproduces_a_model_whose_scores_were_softened(self):
+        head = json.loads((self.dir / "head.json").read_text())
+        head["params"] = [p / 17.5 for p in head["params"]]
+        (self.dir / "head.json").write_text(json.dumps(head))
+        manifest = json.loads((self.dir / "manifest.json").read_text())
+        self.assertNotIn("temperature", manifest)  # exports from before there was one still work
+        manifest["temperature"] = 17.5
+        (self.dir / "manifest.json").write_text(json.dumps(manifest))
+        result = self.reproduce()
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("Reproduced: everything matches.", result.stdout)
+
     def test_fails_when_the_exported_weights_were_changed(self):
         head = json.loads((self.dir / "head.json").read_text())
         params = np.asarray(head["params"], dtype=np.float64)

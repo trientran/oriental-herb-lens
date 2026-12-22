@@ -98,6 +98,8 @@ class SampleDatasetsTest : MainDispatcherTest() {
         override fun screen(name: String) = Unit
     }
 
+    private val settings = FakeSettingsRepository()
+
     private fun viewModel(samples: SampleDatasetRepository): TrainingViewModel {
         val appScope = ApplicationScope(CoroutineScope(testDispatcher))
         val auth = FakeAuthRepository()
@@ -109,7 +111,7 @@ class SampleDatasetsTest : MainDispatcherTest() {
         val shareQueue = ModelShareQueue(MemoryAppFiles(), store, community, notifier, NoAnalytics)
         return TrainingViewModel(
             store, backbones, reader, embedders, cropper = { image, _ -> image }, community = community, auth = auth,
-            settings = FakeSettingsRepository(), appScope = appScope, notifier = notifier, shareQueue = shareQueue,
+            settings = settings, appScope = appScope, notifier = notifier, shareQueue = shareQueue,
             scheduler = {}, samples = samples, analytics = analytics,
         )
     }
@@ -201,6 +203,24 @@ class SampleDatasetsTest : MainDispatcherTest() {
 
         assertNull(vm.state.value.photo)
         assertEquals(emptyList(), vm.state.value.predictions)
+    }
+
+    @Test
+    fun `the minimum confidence in Profile applies to trained models too`() = runTest {
+        val vm = viewModel(Samples())
+        settings.setMinConfidence(0.6f)
+        assertEquals(0.6f, vm.state.value.minConfidence)
+
+        val sure = vm.state.value.copy(predictions = listOf("Mimosa pigra" to 0.7f, "Lantana camara" to 0.3f))
+        assertEquals(listOf("Mimosa pigra" to 0.7f), sure.shownPredictions)
+        assertTrue(!sure.notRecognised)
+
+        val unsure = sure.copy(predictions = listOf("Mimosa pigra" to 0.55f, "Lantana camara" to 0.45f))
+        assertEquals(emptyList(), unsure.shownPredictions)
+        assertTrue(unsure.notRecognised)
+
+        // Nothing looked at yet isn't "not recognised"
+        assertTrue(!vm.state.value.notRecognised)
     }
 
     @Test

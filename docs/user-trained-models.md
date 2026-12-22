@@ -189,7 +189,13 @@ hidden layer is a setting and an ablation in the study.
 - **Adding species or photos later:** by default the model replays 20 earlier photos per species
   from the last model, with new species starting from their mean embedding; "Retrain all" trains
   from scratch instead. Every training option is under Advanced.
+- **Honest percentages:** Calculate (streaming LDA) has fewer photos than embedding dimensions, so
+  its raw scores are far too large and almost every answer, right or wrong, came out near 100 %.
+  They're divided by a temperature (`Calibration`, 10-fold on the photos learnt from, never on the
+  test photos), which doesn't change any answer. It's part of the saved weights, so a shared
+  .tflite has it too; models trained before this need training again. Research mode is unchanged.
 - **Try it:** the live camera, or a photo (which then replaces the camera with its own result).
+  Predictions below Profile's minimum confidence aren't shown; with none left, it says so.
   **Unfamiliar photos** (`Familiarity`): with Most accurate models, a warning is shown with the
   results when the photo is less like its 3 nearest training photos (mean cosine similarity) than
   99 % of the training photos are like theirs, so each model has its own cutoff. Test photos and

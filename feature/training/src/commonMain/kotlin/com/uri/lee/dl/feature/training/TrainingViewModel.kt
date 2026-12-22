@@ -14,6 +14,7 @@ import com.uri.lee.dl.domain.ml.ImageEmbedder
 import com.uri.lee.dl.domain.ml.ImageEmbedderLoader
 import com.uri.lee.dl.domain.ml.PhotoReader
 import com.uri.lee.dl.domain.ml.Region
+import com.uri.lee.dl.domain.model.ScanSettings
 import com.uri.lee.dl.domain.training.Backbones
 import com.uri.lee.dl.domain.training.Dataset
 import com.uri.lee.dl.domain.training.SampleCatalog
@@ -107,6 +108,8 @@ data class TrainingState(
     val predictions: List<Pair<String, Float>> = emptyList(),
     /** Whether what [predictions] are about looks unlike the photos the model learned from. */
     val unfamiliar: Boolean = false,
+    /** Predictions less certain than this aren't shown (Profile → Minimum confidence). */
+    val minConfidence: Float = ScanSettings.DEFAULT_MIN_CONFIDENCE,
     /** A picked photo being identified instead of the camera, until the user goes back to the camera. */
     val photo: String? = null,
     val error: TrainingError? = null,
@@ -122,6 +125,12 @@ data class TrainingState(
     val samplePhotos: List<SamplePhoto> = emptyList(),
 ) {
     val hasChanges: Boolean get() = model?.hasChanges(lastPhoto) == true
+
+    /** The predictions certain enough to show. */
+    val shownPredictions: List<Pair<String, Float>> get() = predictions.filter { it.second >= minConfidence }
+
+    /** The model looked, but isn't certain enough of anything. */
+    val notRecognised: Boolean get() = predictions.isNotEmpty() && shownPredictions.isEmpty()
 }
 
 sealed interface TrainingAction {
@@ -199,6 +208,10 @@ class TrainingViewModel(
         refresh()
         loadCatalog()
         followShares()
+        settings.scanSettings
+            .onEach { setState { copy(minConfidence = it.minConfidence) } }
+            .catch { log.w(it) { "Settings unavailable" } }
+            .launchIn(viewModelScope)
         auth.observeUserId()
             .onEach { setState { copy(userId = it) } }
             .catch { log.w(it) { "Sign-in state unavailable" } }
