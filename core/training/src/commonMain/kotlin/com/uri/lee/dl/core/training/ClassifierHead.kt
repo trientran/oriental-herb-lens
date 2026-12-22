@@ -84,6 +84,14 @@ class ClassifierHead(
         return grown
     }
 
+    /** This head with its scores divided by [temperature]: the same answers, less sure when it's above 1. */
+    fun softened(temperature: Float): ClassifierHead {
+        require(temperature > 0f) { "Temperature must be positive" }
+        val soft = copy()
+        for (i in outputOffset until soft.params.size) soft.params[i] /= temperature
+        return soft
+    }
+
     /**
      * Weight imprinting (Qi et al., 2018): sets class [c]'s output weights to the mean direction
      * of its [embeddings]' features, scaled like the other classes' weights, so a new class is

@@ -52,6 +52,28 @@ class SldaClassifier(
         fitted = null
     }
 
+    /** A classifier that never saw [examples], which this one must have learnt; this one is unchanged. */
+    internal fun without(examples: List<Example>): SldaClassifier {
+        val d = dimensions
+        val rest = SldaClassifier(d, shrinkage)
+        sums.mapTo(rest.sums) { it.copyOf() }
+        rest.counts += counts
+        rest.total = total - examples.size
+        scatter.copyInto(rest.scatter)
+        for (example in examples) {
+            val x = normalized(example.embedding)
+            val sum = rest.sums[example.label]
+            for (i in 0 until d) {
+                val xi = x[i].toDouble()
+                sum[i] -= xi
+                val row = i * d
+                for (j in i until d) rest.scatter[row + j] -= xi * x[j]
+            }
+            rest.counts[example.label]--
+        }
+        return rest
+    }
+
     /**
      * The classifier as a softmax layer on the normalised embedding: for class c with mean μ_c and
      * precision Λ = ((1 − shrinkage)·Σ + shrinkage·I)⁻¹, weights Λμ_c and bias −½ μ_cᵀΛμ_c.

@@ -150,6 +150,8 @@ def main():
 
     if calculated:
         fresh = slda(embeddings[learn], y[learn], classes, manifest.get("slda_shrinkage", 1e-4))
+        # The app divides the scores by a temperature so that the probabilities aren't overconfident
+        fresh["params"] = fresh["params"] / np.float32(manifest.get("temperature", 1))
         _, exported_w, exported_b = unpack(head)
         _, fresh_w, fresh_b = unpack({**fresh, "labels": labels})
         scale = max(np.abs(exported_w).max(), 1e-12)

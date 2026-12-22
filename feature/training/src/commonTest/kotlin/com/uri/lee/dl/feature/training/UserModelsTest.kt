@@ -123,6 +123,17 @@ class UserModelsTest {
     }
 
     @Test
+    fun aCalculatedModelKeepsWhatItsScoresWereDividedBy() = runTest {
+        val model = UserModel("m", "Test", listOf("a", "b", "c"))
+        val result = ModelTrainer.train(model, photos(3, 30), previous = null)
+        assertTrue(result.report.temperature >= 1f)
+
+        val store = UserModelStore(MemoryFiles())
+        store.saveTrained(model.copy(trainedClasses = model.classes, report = result.report.copy(temperature = 17.5f)), result.head, ByteArray(0))
+        assertEquals(17.5f, assertNotNull(store.load("m")?.report).temperature)
+    }
+
+    @Test
     fun newModelsAreCalculatedAndEarlierOnesKeepTheirWay() = runTest {
         assertEquals(UpdateMode.CALCULATE, TrainingSettings().update)
 
