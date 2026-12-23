@@ -9,6 +9,17 @@ plugins {
     alias(libs.plugins.compose.compiler)
 }
 
+// Builds without the project's Firebase config (a fresh clone, a reviewer): use a placeholder so the
+// app builds and runs. Identification, browsing and training work offline; sign-in, sharing and
+// analytics don't. The real file is git-ignored and comes from the maintainers.
+run {
+    val real = file("google-services.json")
+    if (!real.exists()) {
+        logger.warn("WARNING: androidApp/google-services.json is missing; using google-services.placeholder.json (no Firebase).")
+        file("google-services.placeholder.json").copyTo(real)
+    }
+}
+
 val localProps = Properties().apply {
     val file = rootProject.file("local.properties")
     if (file.exists()) file.inputStream().use(::load)

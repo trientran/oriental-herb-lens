@@ -117,6 +117,34 @@ iOS: `cd iosApp && pod install`, then open `iosApp.xcworkspace` in Xcode.
 Secrets aren't in the repository: `local.properties`, `google-services.json`,
 `GoogleService-Info.plist` and `Secrets.xcconfig` come from the project's maintainers.
 
+### Building without the project's secrets
+
+A fresh clone builds and runs without any of them. Identification, browsing, training and Research
+mode work offline; sign-in, sharing photos and models, and usage statistics need the project's
+Firebase and stay off.
+
+You need a JDK 21 or newer (Gradle downloads the JDK it runs on), and for Android the Android SDK
+(Android Studio installs it). For iOS: a Mac with Xcode 26 or newer and CocoaPods.
+
+```bash
+git clone https://github.com/trientran/oriental-herb-lens.git && cd oriental-herb-lens
+./gradlew :androidApp:assembleDebug       # androidApp/build/outputs/apk/debug/androidApp-debug.apk
+./gradlew :webApp:jsBrowserDevelopmentRun # the web app at http://localhost:8080
+```
+
+Without `google-services.json` the Android build uses `androidApp/google-services.placeholder.json`
+and says so. For iOS, copy the placeholder config, then build and run in a simulator:
+
+```bash
+cp iosApp/Configuration/GoogleService-Info.placeholder.plist iosApp/iosApp/GoogleService-Info.plist
+cd iosApp && LANG=en_US.UTF-8 pod install && open iosApp.xcworkspace
+```
+
+The [Fresh clone build](.github/workflows/fresh-clone.yml) workflow builds the same way on every
+change; each run keeps a debug APK and the web app as artifacts that can be downloaded and
+installed. The released app is on Google Play, the App Store and
+[medherblens.com/app](https://medherblens.com/app/).
+
 More in `docs/`: the [release steps](docs/release.md), [publishing the herb model and catalog](docs/content-publishing.md),
 [user-trained models and Research mode](docs/user-trained-models.md), the
 [security and privacy measures](docs/security.md) and the [manual test script](docs/manual-test-script.md).
