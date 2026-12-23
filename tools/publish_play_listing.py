@@ -85,7 +85,7 @@ def read_listing():
 def read_release_notes(version):
     path = ROOT / f"release-notes/{version}/play-release-notes.txt"
     notes = {code: body.strip() for code, body in
-             re.findall(r"<([A-Za-z-]+)>\n(.*?)\n</\1>", path.read_text(encoding="utf-8"), re.S)}
+             re.findall(r"<([A-Za-z0-9-]+)>\n(.*?)\n</\1>", path.read_text(encoding="utf-8"), re.S)}
     if not notes:
         sys.exit(f"{path.relative_to(ROOT)}: no <language> blocks")
     return notes

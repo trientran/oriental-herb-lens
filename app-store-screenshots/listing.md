@@ -21,7 +21,7 @@ IDENTIFY
 • See the likely species with how confident the model is
 
 BROWSE 4,799 SPECIES
-• Search by scientific, English or Vietnamese name
+• Search by scientific or common name, in any available language
 • Photos for each species from GBIF and iNaturalist, with their authors and licences
 • A map of where photos were taken: tap a pin to see them
 • Full classification and details from GBIF
@@ -38,7 +38,8 @@ Tap ? next to any AI term (model, confidence, training, and more) for a plain-la
 
 IN YOUR LANGUAGE
 The app is available in 60 languages and follows your device's language, with right-to-left layout
-for Arabic, Persian, Hebrew and Urdu. Species names, the privacy policy and the terms are in English and Vietnamese.
+for Arabic, Persian, Hebrew and Urdu. Species names follow the app's language when
+available, and English otherwise. The privacy policy and the terms are in English and Vietnamese.
 
 CONTRIBUTE
 Sign in with Apple or Google to add your own plant photos, suggest common names in any of the 60
@@ -89,7 +90,7 @@ NHẬN DẠNG
 • Xem loài có khả năng nhất, kèm độ tin cậy của mô hình
 
 TRA CỨU 4.799 LOÀI
-• Tìm theo tên khoa học, tên tiếng Anh hoặc tên tiếng Việt (có dấu hay không dấu đều được)
+• Tìm theo tên khoa học hoặc tên thường gọi, bằng bất kỳ ngôn ngữ nào có sẵn (có dấu hay không dấu đều được)
 • Ảnh của từng loài từ GBIF và iNaturalist, ghi rõ tác giả và giấy phép
 • Bản đồ nơi chụp ảnh: chạm vào ghim để xem ảnh
 • Phân loại và thông tin đầy đủ từ GBIF
@@ -106,7 +107,9 @@ Chạm vào ? cạnh mỗi thuật ngữ AI (mô hình, độ tin cậy, huấn 
 
 THEO NGÔN NGỮ CỦA BẠN
 Ứng dụng có 60 ngôn ngữ và tự theo ngôn ngữ của thiết bị, với bố cục từ phải sang trái cho tiếng
-Ả Rập, tiếng Ba Tư, tiếng Do Thái và tiếng Urdu. Tên loài, chính sách quyền riêng tư và điều khoản dùng tiếng Việt và tiếng Anh.
+Ả Rập, tiếng Ba Tư, tiếng Do Thái và tiếng Urdu. Tên loài hiển thị theo ngôn ngữ của
+ứng dụng nếu có, nếu không thì bằng tiếng Anh. Chính sách quyền riêng tư và điều khoản dùng tiếng
+Việt và tiếng Anh.
 
 ĐÓNG GÓP
 Đăng nhập bằng Apple hoặc Google để thêm ảnh cây của bạn, đề xuất tên thường gọi bằng bất kỳ ngôn
