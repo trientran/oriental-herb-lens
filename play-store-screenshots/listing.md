@@ -64,7 +64,7 @@ Play shows the English listing in any language without a translation.
 
 Identify medicinal herbs on your device and train your own image AI.
 
-**Full description** (2,208/4,000)
+**Full description** (2,300/4,000)
 
 ```
 Med Herb Lens helps you identify and learn about medicinal plants, with a focus on herbs used in Vietnam. Identification runs entirely on your device, so it works without an internet connection, and your camera images never leave your phone.
@@ -75,7 +75,7 @@ IDENTIFY
 • See the likely species with how confident the model is
 
 BROWSE 4,799 SPECIES
-• Search by scientific, English or Vietnamese name
+• Search by scientific or common name, in any available language
 • Photos for each species from GBIF and iNaturalist, with their authors and licences
 • A map of where photos were taken: tap a pin to see them
 • Full classification and details from GBIF
@@ -88,7 +88,7 @@ LEARN AS YOU GO
 Tap ? next to any AI term (model, confidence, training, and more) for a plain-language explanation.
 
 IN YOUR LANGUAGE
-The app is available in 60 languages and follows your device's language, with right-to-left layout for Arabic, Persian, Hebrew and Urdu. Species names, the privacy policy and the terms are in English and Vietnamese.
+The app is available in 60 languages and follows your device's language, with right-to-left layout for Arabic, Persian, Hebrew and Urdu. Species names follow the app's language when available, and English otherwise. The privacy policy and the terms are in English and Vietnamese.
 
 CONTRIBUTE
 Sign in to add your own plant photos, suggest common names in any of the 60 languages, and share models. Photos are checked on the device before upload, and anything shared can be reported. You must be 13 or older to use Med Herb Lens; if you are under 18, you need a parent or guardian's permission.
@@ -109,7 +109,7 @@ Med Herb Lens is a research preview, and its results are often wrong. Treat a re
 
 Nhận dạng cây thuốc ngay trên thiết bị và tự huấn luyện AI nhận dạng ảnh.
 
-**Full description** (2,266/4,000)
+**Full description** (2,384/4,000)
 
 ```
 Med Herb Lens giúp bạn nhận dạng và tìm hiểu về cây thuốc, tập trung vào các loài thảo dược được dùng ở Việt Nam. Việc nhận dạng diễn ra hoàn toàn trên thiết bị, nên ứng dụng hoạt động không cần mạng, và ảnh từ camera không bao giờ rời khỏi điện thoại của bạn.
@@ -120,7 +120,7 @@ NHẬN DẠNG
 • Xem loài có khả năng nhất cùng độ tin cậy của mô hình
 
 TRA CỨU 4.799 LOÀI
-• Tìm theo tên khoa học, tên tiếng Anh hoặc tên tiếng Việt
+• Tìm theo tên khoa học hoặc tên thường gọi, bằng bất kỳ ngôn ngữ nào có sẵn
 • Ảnh của từng loài từ GBIF và iNaturalist, kèm tác giả và giấy phép
 • Bản đồ nơi chụp ảnh: chạm vào một điểm để xem ảnh
 • Phân loại và thông tin đầy đủ từ GBIF
@@ -133,7 +133,7 @@ VỪA DÙNG VỪA HỌC
 Chạm vào ? cạnh mỗi thuật ngữ AI (mô hình, độ tin cậy, huấn luyện…) để xem giải thích dễ hiểu.
 
 THEO NGÔN NGỮ CỦA BẠN
-Ứng dụng có 60 ngôn ngữ và tự theo ngôn ngữ của thiết bị, với bố cục từ phải sang trái cho tiếng Ả Rập, tiếng Ba Tư, tiếng Do Thái và tiếng Urdu. Tên loài, chính sách quyền riêng tư và điều khoản dùng tiếng Việt và tiếng Anh.
+Ứng dụng có 60 ngôn ngữ và tự theo ngôn ngữ của thiết bị, với bố cục từ phải sang trái cho tiếng Ả Rập, tiếng Ba Tư, tiếng Do Thái và tiếng Urdu. Tên loài hiển thị theo ngôn ngữ của ứng dụng nếu có, nếu không thì bằng tiếng Anh. Chính sách quyền riêng tư và điều khoản dùng tiếng Việt và tiếng Anh.
 
 ĐÓNG GÓP
 Đăng nhập để thêm ảnh cây của bạn, đề xuất tên thường gọi bằng bất kỳ ngôn ngữ nào trong 60 ngôn ngữ, và chia sẻ mô hình. Ảnh được kiểm tra ngay trên thiết bị trước khi tải lên, và mọi nội dung chia sẻ đều có thể bị báo cáo. Bạn cần từ 13 tuổi trở lên để dùng Med Herb Lens; nếu dưới 18 tuổi, bạn cần có sự đồng ý của cha mẹ hoặc người giám hộ.
@@ -154,7 +154,7 @@ Med Herb Lens là bản thử nghiệm nghiên cứu, và kết quả thường 
 
 Identifiez les plantes médicinales sur votre appareil et entraînez votre IA.
 
-**Full description** (2,726/4,000)
+**Full description** (2,865/4,000)
 
 ```
 Med Herb Lens vous aide à identifier les plantes médicinales et à en apprendre davantage, en particulier les herbes utilisées au Vietnam. L'identification se fait entièrement sur votre appareil : l'application fonctionne sans connexion Internet, et les images de votre appareil photo ne quittent jamais votre téléphone.
@@ -165,7 +165,7 @@ IDENTIFIER
 • Voyez l'espèce probable et le degré de confiance du modèle
 
 PARCOURIR 4 799 ESPÈCES
-• Recherche par nom scientifique, anglais ou vietnamien
+• Recherche par nom scientifique ou nom courant, dans toutes les langues disponibles
 • Des photos de chaque espèce issues de GBIF et iNaturalist, avec leurs auteurs et licences
 • Une carte des lieux de prise de vue : touchez un repère pour voir les photos
 • La classification complète et les détails de GBIF
@@ -178,7 +178,7 @@ APPRENDRE EN CHEMIN
 Touchez ? à côté de tout terme d'IA (modèle, confiance, entraînement, etc.) pour une explication simple.
 
 DANS VOTRE LANGUE
-L'application est disponible en 60 langues et suit la langue de votre appareil, avec une mise en page de droite à gauche pour l'arabe, le persan, l'hébreu et l'ourdou. Les noms d'espèces, la politique de confidentialité et les conditions sont en anglais et en vietnamien.
+L'application est disponible en 60 langues et suit la langue de votre appareil, avec une mise en page de droite à gauche pour l'arabe, le persan, l'hébreu et l'ourdou. Les noms d'espèces suivent la langue de l'application lorsqu'ils sont disponibles, sinon ils sont en anglais. La politique de confidentialité et les conditions sont en anglais et en vietnamien.
 
 CONTRIBUER
 Connectez-vous pour ajouter vos photos de plantes, proposer des noms communs dans l'une des 60 langues et partager des modèles. Les photos sont vérifiées sur l'appareil avant l'envoi, et tout contenu partagé peut être signalé. Vous devez avoir au moins 13 ans pour utiliser Med Herb Lens ; si vous avez moins de 18 ans, il vous faut l'autorisation d'un parent ou d'un tuteur.
@@ -199,7 +199,7 @@ Med Herb Lens est une version de recherche, et ses résultats sont souvent faux.
 
 Identifica plantas medicinales en tu dispositivo y entrena tu propia IA.
 
-**Full description** (2,559/4,000)
+**Full description** (2,678/4,000)
 
 ```
 Med Herb Lens te ayuda a identificar y conocer plantas medicinales, con especial atención a las hierbas usadas en Vietnam. La identificación se realiza por completo en tu dispositivo, así que funciona sin conexión a internet y las imágenes de tu cámara nunca salen de tu teléfono.
@@ -210,7 +210,7 @@ IDENTIFICAR
 • Ve la especie probable y el grado de confianza del modelo
 
 EXPLORAR 4.799 ESPECIES
-• Busca por nombre científico, en inglés o en vietnamita
+• Busca por nombre científico o común, en cualquier idioma disponible
 • Fotos de cada especie de GBIF e iNaturalist, con sus autores y licencias
 • Un mapa de dónde se tomaron las fotos: toca un marcador para verlas
 • Clasificación completa y detalles de GBIF
@@ -223,7 +223,7 @@ APRENDE SOBRE LA MARCHA
 Toca ? junto a cualquier término de IA (modelo, confianza, entrenamiento y más) para ver una explicación sencilla.
 
 EN TU IDIOMA
-La aplicación está disponible en 60 idiomas y sigue el idioma de tu dispositivo, con diseño de derecha a izquierda para el árabe, el persa, el hebreo y el urdu. Los nombres de las especies, la política de privacidad y los términos están en inglés y vietnamita.
+La aplicación está disponible en 60 idiomas y sigue el idioma de tu dispositivo, con diseño de derecha a izquierda para el árabe, el persa, el hebreo y el urdu. Los nombres de las especies siguen el idioma de la aplicación cuando están disponibles; si no, aparecen en inglés. La política de privacidad y los términos están en inglés y vietnamita.
 
 CONTRIBUIR
 Inicia sesión para añadir tus fotos de plantas, sugerir nombres comunes en cualquiera de los 60 idiomas y compartir modelos. Las fotos se revisan en el dispositivo antes de subirlas, y todo lo compartido se puede denunciar. Debes tener 13 años o más para usar Med Herb Lens; si eres menor de 18, necesitas el permiso de tu madre, padre o tutor.
@@ -244,7 +244,7 @@ Med Herb Lens es una versión preliminar de investigación, y sus resultados a m
 
 Identifique plantas medicinais no seu aparelho e treine sua própria IA.
 
-**Full description** (2,526/4,000)
+**Full description** (2,641/4,000)
 
 ```
 O Med Herb Lens ajuda você a identificar e conhecer plantas medicinais, com foco nas ervas usadas no Vietnã. A identificação acontece inteiramente no seu aparelho, então funciona sem conexão com a internet, e as imagens da sua câmera nunca saem do seu telefone.
@@ -255,7 +255,7 @@ IDENTIFICAR
 • Veja a espécie provável e o grau de confiança do modelo
 
 EXPLORAR 4.799 ESPÉCIES
-• Pesquise pelo nome científico, em inglês ou em vietnamita
+• Pesquise pelo nome científico ou popular, em qualquer idioma disponível
 • Fotos de cada espécie do GBIF e do iNaturalist, com seus autores e licenças
 • Um mapa de onde as fotos foram tiradas: toque em um marcador para vê-las
 • Classificação completa e detalhes do GBIF
@@ -268,7 +268,7 @@ APRENDA AO USAR
 Toque em ? ao lado de qualquer termo de IA (modelo, confiança, treinamento e outros) para ver uma explicação simples.
 
 NO SEU IDIOMA
-O aplicativo está disponível em 60 idiomas e segue o idioma do seu aparelho, com layout da direita para a esquerda para árabe, persa, hebraico e urdu. Os nomes das espécies, a política de privacidade e os termos estão em inglês e vietnamita.
+O aplicativo está disponível em 60 idiomas e segue o idioma do seu aparelho, com layout da direita para a esquerda para árabe, persa, hebraico e urdu. Os nomes das espécies seguem o idioma do aplicativo quando disponíveis; caso contrário, aparecem em inglês. A política de privacidade e os termos estão em inglês e vietnamita.
 
 CONTRIBUIR
 Entre na sua conta para adicionar suas fotos de plantas, sugerir nomes populares em qualquer um dos 60 idiomas e compartilhar modelos. As fotos são verificadas no aparelho antes do envio, e tudo o que é compartilhado pode ser denunciado. Você precisa ter 13 anos ou mais para usar o Med Herb Lens; se tiver menos de 18, precisa da permissão de um responsável.
@@ -289,7 +289,7 @@ O Med Herb Lens é uma versão de pesquisa, e seus resultados muitas vezes estã
 
 Heilpflanzen direkt auf dem Gerät erkennen und eigene Bild-KI trainieren.
 
-**Full description** (2,614/4,000)
+**Full description** (2,718/4,000)
 
 ```
 Med Herb Lens hilft dir, Heilpflanzen zu erkennen und mehr über sie zu erfahren, mit Schwerpunkt auf Kräutern, die in Vietnam verwendet werden. Die Erkennung läuft vollständig auf deinem Gerät: Die App funktioniert ohne Internetverbindung, und deine Kamerabilder verlassen nie dein Telefon.
@@ -300,7 +300,7 @@ ERKENNEN
 • Sieh die wahrscheinliche Art und wie sicher sich das Modell ist
 
 4.799 ARTEN DURCHSUCHEN
-• Suche nach wissenschaftlichem, englischem oder vietnamesischem Namen
+• Suche nach wissenschaftlichem oder gebräuchlichem Namen, in jeder verfügbaren Sprache
 • Fotos jeder Art von GBIF und iNaturalist, mit Urhebern und Lizenzen
 • Eine Karte, wo die Fotos aufgenommen wurden: Tippe auf eine Markierung, um sie zu sehen
 • Vollständige Systematik und Details von GBIF
@@ -313,7 +313,7 @@ NEBENBEI LERNEN
 Tippe auf ? neben einem KI-Begriff (Modell, Konfidenz, Training und mehr), um eine leicht verständliche Erklärung zu sehen.
 
 IN DEINER SPRACHE
-Die App gibt es in 60 Sprachen, und sie folgt der Sprache deines Geräts, mit Rechts-nach-links-Layout für Arabisch, Persisch, Hebräisch und Urdu. Artnamen, Datenschutzerklärung und Nutzungsbedingungen sind auf Englisch und Vietnamesisch.
+Die App gibt es in 60 Sprachen, und sie folgt der Sprache deines Geräts, mit Rechts-nach-links-Layout für Arabisch, Persisch, Hebräisch und Urdu. Artnamen erscheinen in der Sprache der App, wenn verfügbar, sonst auf Englisch. Datenschutzerklärung und Nutzungsbedingungen sind auf Englisch und Vietnamesisch.
 
 MITMACHEN
 Melde dich an, um eigene Pflanzenfotos hinzuzufügen, gebräuchliche Namen in jeder der 60 Sprachen vorzuschlagen und Modelle zu teilen. Fotos werden vor dem Hochladen auf dem Gerät geprüft, und alles Geteilte kann gemeldet werden. Du musst mindestens 13 Jahre alt sein, um Med Herb Lens zu nutzen; unter 18 brauchst du die Erlaubnis eines Elternteils oder Erziehungsberechtigten.
@@ -334,7 +334,7 @@ Med Herb Lens ist eine Forschungsvorschau, und ihre Ergebnisse sind oft falsch. 
 
 Identifica le piante medicinali sul dispositivo e addestra la tua IA.
 
-**Full description** (2,507/4,000)
+**Full description** (2,616/4,000)
 
 ```
 Med Herb Lens ti aiuta a identificare e conoscere le piante medicinali, con particolare attenzione alle erbe usate in Vietnam. L'identificazione avviene interamente sul tuo dispositivo, quindi funziona senza connessione a Internet e le immagini della fotocamera non lasciano mai il tuo telefono.
@@ -345,7 +345,7 @@ IDENTIFICA
 • Vedi la specie probabile e quanto è sicuro il modello
 
 ESPLORA 4.799 SPECIE
-• Cerca per nome scientifico, inglese o vietnamita
+• Cerca per nome scientifico o comune, in qualsiasi lingua disponibile
 • Foto di ogni specie da GBIF e iNaturalist, con autori e licenze
 • Una mappa dei luoghi in cui sono state scattate le foto: tocca un segnaposto per vederle
 • Classificazione completa e dettagli da GBIF
@@ -358,7 +358,7 @@ IMPARA STRADA FACENDO
 Tocca ? accanto a un termine di IA (modello, confidenza, addestramento e altri) per una spiegazione semplice.
 
 NELLA TUA LINGUA
-L'app è disponibile in 60 lingue e segue la lingua del dispositivo, con layout da destra a sinistra per arabo, persiano, ebraico e urdu. I nomi delle specie, l'informativa sulla privacy e i termini sono in inglese e vietnamita.
+L'app è disponibile in 60 lingue e segue la lingua del dispositivo, con layout da destra a sinistra per arabo, persiano, ebraico e urdu. I nomi delle specie seguono la lingua dell'app quando disponibili, altrimenti sono in inglese. L'informativa sulla privacy e i termini sono in inglese e vietnamita.
 
 CONTRIBUISCI
 Accedi per aggiungere le tue foto di piante, suggerire nomi comuni in una qualsiasi delle 60 lingue e condividere modelli. Le foto vengono controllate sul dispositivo prima del caricamento, e tutto ciò che viene condiviso può essere segnalato. Devi avere almeno 13 anni per usare Med Herb Lens; se hai meno di 18 anni, serve il permesso di un genitore o tutore.
@@ -379,7 +379,7 @@ Med Herb Lens è un'anteprima di ricerca, e i suoi risultati sono spesso sbaglia
 
 Herken geneeskrachtige planten op je toestel en train je eigen beeld-AI.
 
-**Full description** (2,454/4,000)
+**Full description** (2,564/4,000)
 
 ```
 Med Herb Lens helpt je geneeskrachtige planten te herkennen en er meer over te leren, met de nadruk op kruiden die in Vietnam worden gebruikt. Het herkennen gebeurt volledig op je toestel, dus de app werkt zonder internetverbinding en je camerabeelden verlaten nooit je telefoon.
@@ -390,7 +390,7 @@ HERKENNEN
 • Zie de waarschijnlijke soort en hoe zeker het model is
 
 4.799 SOORTEN BEKIJKEN
-• Zoek op wetenschappelijke, Engelse of Vietnamese naam
+• Zoek op wetenschappelijke of gewone naam, in elke beschikbare taal
 • Foto's van elke soort van GBIF en iNaturalist, met hun makers en licenties
 • Een kaart van waar de foto's zijn gemaakt: tik op een speld om ze te zien
 • Volledige classificatie en details van GBIF
@@ -403,7 +403,7 @@ LEER ONDERWEG
 Tik op ? naast een AI-term (model, betrouwbaarheid, training en meer) voor een uitleg in gewone taal.
 
 IN JOUW TAAL
-De app is beschikbaar in 60 talen en volgt de taal van je toestel, met een opmaak van rechts naar links voor Arabisch, Perzisch, Hebreeuws en Urdu. Soortnamen, het privacybeleid en de voorwaarden zijn in het Engels en Vietnamees.
+De app is beschikbaar in 60 talen en volgt de taal van je toestel, met een opmaak van rechts naar links voor Arabisch, Perzisch, Hebreeuws en Urdu. Soortnamen volgen de taal van de app als ze beschikbaar zijn, en zijn anders in het Engels. Het privacybeleid en de voorwaarden zijn in het Engels en Vietnamees.
 
 BIJDRAGEN
 Log in om je eigen plantenfoto's toe te voegen, volksnamen voor te stellen in elk van de 60 talen en modellen te delen. Foto's worden vóór het uploaden op het toestel gecontroleerd, en alles wat gedeeld wordt kan worden gemeld. Je moet 13 jaar of ouder zijn om Med Herb Lens te gebruiken; ben je jonger dan 18, dan heb je toestemming nodig van een ouder of voogd.
@@ -424,7 +424,7 @@ Med Herb Lens is een onderzoeksversie, en de resultaten zijn vaak fout. Zie een 
 
 Определяйте лекарственные травы на устройстве и обучайте свой ИИ по фото.
 
-**Full description** (2,460/4,000)
+**Full description** (2,553/4,000)
 
 ```
 Med Herb Lens помогает определять лекарственные растения и узнавать о них больше, прежде всего о травах, которые используют во Вьетнаме. Определение выполняется полностью на вашем устройстве, поэтому приложение работает без интернета, а снимки с камеры никогда не покидают ваш телефон.
@@ -435,7 +435,7 @@ Med Herb Lens помогает определять лекарственные �
 • Смотрите вероятный вид и уверенность модели
 
 4 799 ВИДОВ
-• Поиск по научному, английскому или вьетнамскому названию
+• Поиск по научному или обычному названию на любом доступном языке
 • Фото каждого вида из GBIF и iNaturalist с указанием авторов и лицензий
 • Карта мест съёмки: нажмите на метку, чтобы увидеть фото
 • Полная классификация и сведения из GBIF
@@ -448,7 +448,7 @@ Med Herb Lens помогает определять лекарственные �
 Нажмите ? рядом с любым термином ИИ (модель, уверенность, обучение и другие), чтобы прочитать простое объяснение.
 
 НА ВАШЕМ ЯЗЫКЕ
-Приложение доступно на 60 языках и следует языку устройства; для арабского, персидского, иврита и урду используется письмо справа налево. Названия видов, политика конфиденциальности и условия использования приводятся на английском и вьетнамском.
+Приложение доступно на 60 языках и следует языку устройства; для арабского, персидского, иврита и урду используется письмо справа налево. Названия видов показываются на языке приложения, если они есть, а иначе на английском. Политика конфиденциальности и условия использования приводятся на английском и вьетнамском.
 
 УЧАСТВУЙТЕ
 Войдите, чтобы добавлять свои фото растений, предлагать народные названия на любом из 60 языков и делиться моделями. Фото проверяются на устройстве перед загрузкой, а на любой опубликованный материал можно пожаловаться. Пользоваться Med Herb Lens можно с 13 лет; если вам меньше 18, нужно разрешение родителя или опекуна.
@@ -469,7 +469,7 @@ Med Herb Lens является исследовательской предвар
 
 Визначайте лікарські трави на пристрої та навчайте власний ШІ за фото.
 
-**Full description** (2,338/4,000)
+**Full description** (2,426/4,000)
 
 ```
 Med Herb Lens допомагає визначати лікарські рослини й дізнаватися про них більше, насамперед про трави, які використовують у В'єтнамі. Визначення відбувається повністю на вашому пристрої, тому застосунок працює без інтернету, а знімки з камери ніколи не залишають ваш телефон.
@@ -480,7 +480,7 @@ Med Herb Lens допомагає визначати лікарські росл�
 • Дивіться ймовірний вид і наскільки впевнена модель
 
 4 799 ВИДІВ
-• Пошук за науковою, англійською або в'єтнамською назвою
+• Пошук за науковою або звичайною назвою будь-якою доступною мовою
 • Фото кожного виду з GBIF та iNaturalist із зазначенням авторів і ліцензій
 • Мапа місць зйомки: торкніться позначки, щоб побачити фото
 • Повна класифікація та відомості з GBIF
@@ -493,7 +493,7 @@ Med Herb Lens допомагає визначати лікарські росл�
 Торкніться ? біля будь-якого терміна ШІ (модель, впевненість, навчання тощо), щоб прочитати просте пояснення.
 
 ВАШОЮ МОВОЮ
-Застосунок доступний 60 мовами й відповідає мові пристрою; для арабської, перської, івриту та урду використовується розкладка справа наліво. Назви видів, політика конфіденційності та умови використання наведено англійською та в'єтнамською.
+Застосунок доступний 60 мовами й відповідає мові пристрою; для арабської, перської, івриту та урду використовується розкладка справа наліво. Назви видів показуються мовою застосунку, якщо вони є, а інакше англійською. Політику конфіденційності та умови використання наведено англійською та в'єтнамською.
 
 ДОЛУЧАЙТЕСЯ
 Увійдіть, щоб додавати власні фото рослин, пропонувати народні назви будь-якою з 60 мов і ділитися моделями. Фото перевіряються на пристрої перед завантаженням, а на будь-який поширений вміст можна поскаржитися. Користуватися Med Herb Lens можна з 13 років; якщо вам менше 18, потрібен дозвіл батьків або опікуна.
@@ -514,7 +514,7 @@ Med Herb Lens є дослідницькою попередньою версіє�
 
 Rozpoznawaj rośliny lecznicze na urządzeniu i trenuj własną AI do zdjęć.
 
-**Full description** (2,370/4,000)
+**Full description** (2,481/4,000)
 
 ```
 Med Herb Lens pomaga rozpoznawać rośliny lecznicze i dowiadywać się o nich więcej, ze szczególnym uwzględnieniem ziół używanych w Wietnamie. Rozpoznawanie odbywa się w całości na urządzeniu, więc aplikacja działa bez internetu, a zdjęcia z aparatu nigdy nie opuszczają telefonu.
@@ -525,7 +525,7 @@ ROZPOZNAWANIE
 • Zobacz prawdopodobny gatunek i pewność modelu
 
 4799 GATUNKÓW
-• Szukaj po nazwie naukowej, angielskiej lub wietnamskiej
+• Szukaj po nazwie naukowej lub zwyczajowej, w dowolnym dostępnym języku
 • Zdjęcia każdego gatunku z GBIF i iNaturalist z autorami i licencjami
 • Mapa miejsc wykonania zdjęć: dotknij pinezki, aby je zobaczyć
 • Pełna systematyka i szczegóły z GBIF
@@ -538,7 +538,7 @@ UCZ SIĘ PRZY OKAZJI
 Dotknij ? obok dowolnego pojęcia AI (model, pewność, trenowanie i inne), aby zobaczyć proste wyjaśnienie.
 
 W TWOIM JĘZYKU
-Aplikacja jest dostępna w 60 językach i dostosowuje się do języka urządzenia, z układem od prawej do lewej dla arabskiego, perskiego, hebrajskiego i urdu. Nazwy gatunków, polityka prywatności i regulamin są po angielsku i wietnamsku.
+Aplikacja jest dostępna w 60 językach i dostosowuje się do języka urządzenia, z układem od prawej do lewej dla arabskiego, perskiego, hebrajskiego i urdu. Nazwy gatunków są w języku aplikacji, jeśli są dostępne, a w przeciwnym razie po angielsku. Polityka prywatności i regulamin są po angielsku i wietnamsku.
 
 WSPÓŁTWÓRZ
 Zaloguj się, aby dodawać własne zdjęcia roślin, proponować nazwy zwyczajowe w dowolnym z 60 języków i udostępniać modele. Zdjęcia są sprawdzane na urządzeniu przed wysłaniem, a każdą udostępnioną treść można zgłosić. Aby korzystać z Med Herb Lens, musisz mieć co najmniej 13 lat; jeśli masz mniej niż 18 lat, potrzebujesz zgody rodzica lub opiekuna.
@@ -559,7 +559,7 @@ Med Herb Lens to wersja badawcza, a jej wyniki często są błędne. Traktuj wyn
 
 Poznávejte léčivé byliny přímo v zařízení a trénujte vlastní obrazovou AI.
 
-**Full description** (2,302/4,000)
+**Full description** (2,413/4,000)
 
 ```
 Med Herb Lens vám pomáhá poznávat léčivé rostliny a dozvědět se o nich víc, se zaměřením na byliny používané ve Vietnamu. Rozpoznávání probíhá celé ve vašem zařízení, takže aplikace funguje bez internetu a snímky z fotoaparátu nikdy neopustí váš telefon.
@@ -570,7 +570,7 @@ ROZPOZNÁVÁNÍ
 • Uvidíte pravděpodobný druh a jak si je model jistý
 
 4 799 DRUHŮ
-• Hledejte podle vědeckého, anglického nebo vietnamského názvu
+• Hledejte podle vědeckého nebo běžného názvu v kterémkoli dostupném jazyce
 • Fotky každého druhu z GBIF a iNaturalist s autory a licencemi
 • Mapa míst, kde fotky vznikly: klepnutím na špendlík je zobrazíte
 • Úplná klasifikace a údaje z GBIF
@@ -583,7 +583,7 @@ UČTE SE ZA POCHODU
 Klepněte na ? vedle libovolného pojmu z AI (model, jistota, trénování a další) a zobrazí se srozumitelné vysvětlení.
 
 VE VAŠEM JAZYCE
-Aplikace je dostupná ve 60 jazycích a řídí se jazykem zařízení, s rozvržením zprava doleva pro arabštinu, perštinu, hebrejštinu a urdštinu. Názvy druhů, zásady ochrany soukromí a podmínky jsou v angličtině a vietnamštině.
+Aplikace je dostupná ve 60 jazycích a řídí se jazykem zařízení, s rozvržením zprava doleva pro arabštinu, perštinu, hebrejštinu a urdštinu. Názvy druhů se zobrazují v jazyce aplikace, pokud jsou k dispozici, jinak v angličtině. Zásady ochrany soukromí a podmínky jsou v angličtině a vietnamštině.
 
 PŘISPÍVEJTE
 Přihlaste se, abyste mohli přidávat vlastní fotky rostlin, navrhovat lidové názvy v kterémkoli z 60 jazyků a sdílet modely. Fotky se před nahráním kontrolují v zařízení a vše sdílené lze nahlásit. Med Herb Lens mohou používat lidé od 13 let; pokud je vám méně než 18, potřebujete svolení rodiče nebo opatrovníka.
@@ -604,7 +604,7 @@ Med Herb Lens je výzkumná verze a její výsledky jsou často chybné. Berte v
 
 Ismerj fel gyógynövényeket az eszközödön, és taníts saját képfelismerő MI-t.
 
-**Full description** (2,496/4,000)
+**Full description** (2,595/4,000)
 
 ```
 A Med Herb Lens segít felismerni a gyógynövényeket és többet megtudni róluk, különösen a Vietnamban használt fűszer- és gyógynövényekről. A felismerés teljes egészében az eszközödön fut, így az alkalmazás internet nélkül is működik, és a kamera képei soha nem hagyják el a telefonodat.
@@ -615,7 +615,7 @@ FELISMERÉS
 • Nézd meg a valószínű fajt és azt, mennyire biztos a modell
 
 4799 FAJ BÖNGÉSZÉSE
-• Keresés tudományos, angol vagy vietnami név alapján
+• Keresés tudományos vagy köznapi név alapján, bármely elérhető nyelven
 • Fotók minden fajról a GBIF-ből és az iNaturalistról, szerzőkkel és licencekkel
 • Térkép a fotók készítési helyéről: koppints egy jelölőre a fotókért
 • Teljes rendszertan és részletek a GBIF-ből
@@ -628,7 +628,7 @@ TANULJ MENET KÖZBEN
 Koppints a ? jelre bármely MI-fogalom (modell, megbízhatóság, tanítás és más) mellett egy közérthető magyarázatért.
 
 A TE NYELVEDEN
-Az alkalmazás 60 nyelven érhető el, és követi az eszközöd nyelvét, jobbról balra írt elrendezéssel arab, perzsa, héber és urdu nyelven. A fajnevek, az adatvédelmi irányelvek és a feltételek angolul és vietnamiul olvashatók.
+Az alkalmazás 60 nyelven érhető el, és követi az eszközöd nyelvét, jobbról balra írt elrendezéssel arab, perzsa, héber és urdu nyelven. A fajnevek az alkalmazás nyelvén jelennek meg, ha elérhetők, egyébként angolul. Az adatvédelmi irányelvek és a feltételek angolul és vietnamiul olvashatók.
 
 HOZZÁJÁRULÁS
 Jelentkezz be, hogy saját növényfotókat adj hozzá, népies neveket javasolj a 60 nyelv bármelyikén, és modelleket ossz meg. A fotókat feltöltés előtt az eszköz ellenőrzi, és minden megosztott tartalom jelenthető. A Med Herb Lens használatához legalább 13 évesnek kell lenned; ha 18 év alatti vagy, szülői vagy gondviselői engedély szükséges.
@@ -649,7 +649,7 @@ A Med Herb Lens kutatási előzetes verzió, és az eredményei gyakran tévesek
 
 Identifică plante medicinale pe dispozitiv și antrenează-ți propria IA.
 
-**Full description** (2,623/4,000)
+**Full description** (2,717/4,000)
 
 ```
 Med Herb Lens te ajută să identifici plantele medicinale și să afli mai multe despre ele, cu accent pe plantele folosite în Vietnam. Identificarea se face în întregime pe dispozitivul tău, așa că aplicația funcționează fără internet, iar imaginile din cameră nu părăsesc niciodată telefonul.
@@ -660,7 +660,7 @@ IDENTIFICĂ
 • Vezi specia probabilă și cât de sigur este modelul
 
 EXPLOREAZĂ 4.799 DE SPECII
-• Caută după numele științific, englezesc sau vietnamez
+• Caută după numele științific sau comun, în orice limbă disponibilă
 • Fotografii pentru fiecare specie din GBIF și iNaturalist, cu autorii și licențele lor
 • O hartă a locurilor unde au fost făcute fotografiile: atinge un marcaj pentru a le vedea
 • Clasificarea completă și detalii din GBIF
@@ -673,7 +673,7 @@ Antrenarea creează propriul tău model de clasificare a imaginilor din fotograf
 Atinge ? lângă orice termen de IA (model, încredere, antrenare și altele) pentru o explicație pe înțelesul tuturor.
 
 ÎN LIMBA TA
-Aplicația este disponibilă în 60 de limbi și urmează limba dispozitivului, cu aranjare de la dreapta la stânga pentru arabă, persană, ebraică și urdu. Denumirile speciilor, politica de confidențialitate și termenii sunt în engleză și vietnameză.
+Aplicația este disponibilă în 60 de limbi și urmează limba dispozitivului, cu aranjare de la dreapta la stânga pentru arabă, persană, ebraică și urdu. Denumirile speciilor apar în limba aplicației când sunt disponibile, altfel în engleză. Politica de confidențialitate și termenii sunt în engleză și vietnameză.
 
 CONTRIBUIE
 Conectează-te pentru a adăuga propriile fotografii de plante, a propune denumiri populare în oricare dintre cele 60 de limbi și a distribui modele. Fotografiile sunt verificate pe dispozitiv înainte de încărcare, iar orice conținut distribuit poate fi raportat. Trebuie să ai cel puțin 13 ani pentru a folosi Med Herb Lens; dacă ai sub 18 ani, ai nevoie de permisiunea unui părinte sau tutore.
@@ -694,7 +694,7 @@ Med Herb Lens este o versiune de cercetare, iar rezultatele sale sunt adesea gre
 
 Känn igen medicinalväxter på enheten och träna din egen bild-AI.
 
-**Full description** (2,252/4,000)
+**Full description** (2,344/4,000)
 
 ```
 Med Herb Lens hjälper dig att känna igen medicinalväxter och lära dig mer om dem, med fokus på örter som används i Vietnam. Igenkänningen sker helt på din enhet, så appen fungerar utan internetanslutning och dina kamerabilder lämnar aldrig telefonen.
@@ -705,7 +705,7 @@ KÄNN IGEN
 • Se den troliga arten och hur säker modellen är
 
 BLÄDDRA BLAND 4 799 ARTER
-• Sök på vetenskapligt, engelskt eller vietnamesiskt namn
+• Sök på vetenskapligt eller vanligt namn, på alla tillgängliga språk
 • Foton av varje art från GBIF och iNaturalist, med fotografer och licenser
 • En karta över var fotona togs: tryck på en nål för att se dem
 • Fullständig klassificering och uppgifter från GBIF
@@ -718,7 +718,7 @@ LÄR DIG UNDER TIDEN
 Tryck på ? bredvid ett AI-begrepp (modell, säkerhet, träning med mera) för en lättbegriplig förklaring.
 
 PÅ DITT SPRÅK
-Appen finns på 60 språk och följer enhetens språk, med layout från höger till vänster för arabiska, persiska, hebreiska och urdu. Artnamn, integritetspolicy och villkor är på engelska och vietnamesiska.
+Appen finns på 60 språk och följer enhetens språk, med layout från höger till vänster för arabiska, persiska, hebreiska och urdu. Artnamn följer appens språk när de finns, och visas annars på engelska. Integritetspolicy och villkor är på engelska och vietnamesiska.
 
 BIDRA
 Logga in för att lägga till egna växtfoton, föreslå trivialnamn på något av de 60 språken och dela modeller. Foton kontrolleras på enheten före uppladdning, och allt som delas kan anmälas. Du måste vara minst 13 år för att använda Med Herb Lens; är du under 18 behöver du tillstånd av en förälder eller vårdnadshavare.
@@ -739,7 +739,7 @@ Med Herb Lens är en forskningsversion, och resultaten är ofta fel. Se ett resu
 
 Şifalı bitkileri cihazınızda tanıyın, kendi görüntü yapay zekânızı eğitin.
 
-**Full description** (2,414/4,000)
+**Full description** (2,499/4,000)
 
 ```
 Med Herb Lens, özellikle Vietnam'da kullanılan otlara odaklanarak şifalı bitkileri tanımanıza ve onlar hakkında bilgi edinmenize yardımcı olur. Tanıma tamamen cihazınızda çalışır; bu yüzden uygulama internet bağlantısı olmadan çalışır ve kamera görüntüleriniz telefonunuzdan asla çıkmaz.
@@ -750,7 +750,7 @@ TANIMA
 • Olası türü ve modelin ne kadar emin olduğunu görün
 
 4.799 TÜRE GÖZ ATIN
-• Bilimsel, İngilizce veya Vietnamca adla arayın
+• Bilimsel veya yaygın adla, mevcut herhangi bir dilde arayın
 • Her tür için GBIF ve iNaturalist'ten, yazarları ve lisanslarıyla fotoğraflar
 • Fotoğrafların çekildiği yerlerin haritası: görmek için bir işarete dokunun
 • GBIF'ten tam sınıflandırma ve ayrıntılar
@@ -763,7 +763,7 @@ KULLANDIKÇA ÖĞRENİN
 Basit bir açıklama için herhangi bir yapay zekâ teriminin (model, güven, eğitim ve daha fazlası) yanındaki ?'ye dokunun.
 
 KENDİ DİLİNİZDE
-Uygulama 60 dilde sunulur ve cihazınızın dilini izler; Arapça, Farsça, İbranice ve Urduca için sağdan sola düzen kullanılır. Tür adları, gizlilik politikası ve koşullar İngilizce ve Vietnamcadır.
+Uygulama 60 dilde sunulur ve cihazınızın dilini izler; Arapça, Farsça, İbranice ve Urduca için sağdan sola düzen kullanılır. Tür adları varsa uygulamanın dilinde, yoksa İngilizce gösterilir. Gizlilik politikası ve koşullar İngilizce ve Vietnamcadır.
 
 KATKIDA BULUNUN
 Kendi bitki fotoğraflarınızı eklemek, 60 dilin herhangi birinde yaygın ad önermek ve model paylaşmak için oturum açın. Fotoğraflar yüklenmeden önce cihazda kontrol edilir ve paylaşılan her şey bildirilebilir. Med Herb Lens'i kullanmak için en az 13 yaşında olmalısınız; 18 yaşından küçükseniz bir ebeveyn veya vasinin izni gerekir.
@@ -784,7 +784,7 @@ Med Herb Lens bir araştırma önizlemesidir ve sonuçları sıklıkla yanlışt
 
 Dərman bitkilərini cihazınızda tanıyın və öz şəkil süni intellektinizi öyrədin.
 
-**Full description** (2,420/4,000)
+**Full description** (2,518/4,000)
 
 ```
 Med Herb Lens dərman bitkilərini tanımağa və onlar haqqında öyrənməyə kömək edir, xüsusən Vyetnamda istifadə olunan otlara diqqət yetirir. Tanıma tamamilə cihazınızda aparılır, buna görə tətbiq internet olmadan işləyir və kamera şəkilləriniz heç vaxt telefonunuzdan çıxmır.
@@ -795,7 +795,7 @@ TANIMA
 • Ehtimal olunan növü və modelin nə qədər əmin olduğunu görün
 
 4 799 NÖVƏ BAXIN
-• Elmi, ingilis və ya vyetnam adı ilə axtarın
+• Elmi və ya ümumi adla, mövcud olan istənilən dildə axtarın
 • Hər növün GBIF və iNaturalist-dən müəllif və lisenziyaları ilə şəkilləri
 • Şəkillərin çəkildiyi yerlərin xəritəsi: görmək üçün nişana toxunun
 • GBIF-dən tam təsnifat və təfərrüatlar
@@ -808,7 +808,7 @@ TANIMA
 Sadə izah üçün istənilən süni intellekt termininin (model, etibarlılıq, öyrətmə və s.) yanındakı ? işarəsinə toxunun.
 
 ÖZ DİLİNİZDƏ
-Tətbiq 60 dildə mövcuddur və cihazınızın dilinə uyğunlaşır; ərəb, fars, ivrit və urdu dilləri üçün sağdan sola düzüm istifadə olunur. Növ adları, məxfilik siyasəti və şərtlər ingilis və vyetnam dillərindədir.
+Tətbiq 60 dildə mövcuddur və cihazınızın dilinə uyğunlaşır; ərəb, fars, ivrit və urdu dilləri üçün sağdan sola düzüm istifadə olunur. Növ adları mövcud olduqda tətbiqin dilində, əks halda ingilis dilində göstərilir. Məxfilik siyasəti və şərtlər ingilis və vyetnam dillərindədir.
 
 TÖHFƏ VERİN
 Öz bitki şəkillərinizi əlavə etmək, 60 dilin istənilən birində ümumi ad təklif etmək və modelləri paylaşmaq üçün daxil olun. Şəkillər yüklənmədən əvvəl cihazda yoxlanılır və paylaşılan hər şey barədə şikayət etmək olar. Med Herb Lens-dən istifadə etmək üçün ən azı 13 yaşınız olmalıdır; 18 yaşdan kiçiksinizsə, valideyn və ya qəyyumun icazəsi lazımdır.
@@ -829,7 +829,7 @@ Med Herb Lens tədqiqat məqsədli ilkin versiyadır və nəticələri tez-tez s
 
 Разпознавайте билки на устройството си и обучете свой ИИ за снимки.
 
-**Full description** (2,429/4,000)
+**Full description** (2,529/4,000)
 
 ```
 Med Herb Lens ви помага да разпознавате лечебни растения и да научите повече за тях, с акцент върху билките, използвани във Виетнам. Разпознаването става изцяло на вашето устройство, затова приложението работи без интернет, а снимките от камерата никога не напускат телефона ви.
@@ -840,7 +840,7 @@ Med Herb Lens ви помага да разпознавате лечебни р�
 • Вижте вероятния вид и колко е сигурен моделът
 
 4799 ВИДА
-• Търсене по научно, английско или виетнамско име
+• Търсене по научно или обичайно име на всеки наличен език
 • Снимки на всеки вид от GBIF и iNaturalist с автори и лицензи
 • Карта на местата, където са направени снимките: докоснете маркер, за да ги видите
 • Пълна класификация и данни от GBIF
@@ -853,7 +853,7 @@ Med Herb Lens ви помага да разпознавате лечебни р�
 Докоснете ? до всеки термин от ИИ (модел, увереност, обучение и др.) за простичко обяснение.
 
 НА ВАШИЯ ЕЗИК
-Приложението е налично на 60 езика и следва езика на устройството, с подредба отдясно наляво за арабски, персийски, иврит и урду. Имената на видовете, политиката за поверителност и условията са на английски и виетнамски.
+Приложението е налично на 60 езика и следва езика на устройството, с подредба отдясно наляво за арабски, персийски, иврит и урду. Имената на видовете се показват на езика на приложението, когато са налични, а иначе на английски. Политиката за поверителност и условията са на английски и виетнамски.
 
 ДОПРИНЕСЕТЕ
 Влезте, за да добавяте свои снимки на растения, да предлагате народни имена на някой от 60-те езика и да споделяте модели. Снимките се проверяват на устройството преди качване и всичко споделено може да бъде докладвано. Трябва да сте на поне 13 години, за да използвате Med Herb Lens; ако сте под 18, ви е нужно разрешение от родител или настойник.
@@ -874,7 +874,7 @@ Med Herb Lens е изследователска предварителна ве�
 
 Prepoznajte ljekovito bilje na uređaju i istrenirajte vlastiti AI za slike.
 
-**Full description** (2,435/4,000)
+**Full description** (2,546/4,000)
 
 ```
 Med Herb Lens pomaže vam prepoznati ljekovite biljke i saznati više o njima, s naglaskom na bilje koje se koristi u Vijetnamu. Prepoznavanje se u cijelosti odvija na vašem uređaju, pa aplikacija radi bez interneta, a slike s kamere nikad ne napuštaju vaš telefon.
@@ -885,7 +885,7 @@ PREPOZNAVANJE
 • Pogledajte vjerojatnu vrstu i koliko je model siguran
 
 4799 VRSTA
-• Pretraživanje po znanstvenom, engleskom ili vijetnamskom nazivu
+• Pretraživanje po znanstvenom ili uobičajenom nazivu, na bilo kojem dostupnom jeziku
 • Fotografije svake vrste s GBIF-a i iNaturalista, s autorima i licencijama
 • Karta mjesta snimanja: dodirnite oznaku da vidite fotografije
 • Potpuna klasifikacija i podaci s GBIF-a
@@ -898,7 +898,7 @@ UČITE USPUT
 Dodirnite ? pokraj bilo kojeg pojma iz AI-ja (model, pouzdanost, treniranje i drugo) za jednostavno objašnjenje.
 
 NA VAŠEM JEZIKU
-Aplikacija je dostupna na 60 jezika i prati jezik uređaja, s rasporedom zdesna nalijevo za arapski, perzijski, hebrejski i urdski. Nazivi vrsta, pravila o privatnosti i uvjeti su na engleskom i vijetnamskom.
+Aplikacija je dostupna na 60 jezika i prati jezik uređaja, s rasporedom zdesna nalijevo za arapski, perzijski, hebrejski i urdski. Nazivi vrsta prikazuju se na jeziku aplikacije kad su dostupni, a inače na engleskom. Pravila o privatnosti i uvjeti su na engleskom i vijetnamskom.
 
 DOPRINESITE
 Prijavite se kako biste dodavali vlastite fotografije biljaka, predlagali narodne nazive na bilo kojem od 60 jezika i dijelili modele. Fotografije se provjeravaju na uređaju prije prijenosa, a sve podijeljeno može se prijaviti. Za korištenje aplikacije Med Herb Lens morate imati najmanje 13 godina; ako imate manje od 18, potrebno je dopuštenje roditelja ili skrbnika.
@@ -919,7 +919,7 @@ Med Herb Lens istraživačka je pretpregledna verzija, a rezultati su joj često
 
 Препознајте лековито биље на уређају и обучите сопствени AI за слике.
 
-**Full description** (2,381/4,000)
+**Full description** (2,489/4,000)
 
 ```
 Med Herb Lens вам помаже да препознате лековите биљке и сазнате више о њима, са нагласком на биље које се користи у Вијетнаму. Препознавање се у потпуности одвија на вашем уређају, па апликација ради без интернета, а слике са камере никада не напуштају ваш телефон.
@@ -930,7 +930,7 @@ Med Herb Lens вам помаже да препознате лековите б�
 • Погледајте вероватну врсту и колико је модел сигуран
 
 4799 ВРСТА
-• Претрага по научном, енглеском или вијетнамском називу
+• Претрага по научном или уобичајеном називу, на било ком доступном језику
 • Фотографије сваке врсте са GBIF-а и iNaturalist-а, са ауторима и лиценцама
 • Мапа места снимања: додирните ознаку да видите фотографије
 • Потпуна класификација и подаци са GBIF-а
@@ -943,7 +943,7 @@ Med Herb Lens вам помаже да препознате лековите б�
 Додирните ? поред било ког појма из AI-ја (модел, поузданост, обука и друго) за једноставно објашњење.
 
 НА ВАШЕМ ЈЕЗИКУ
-Апликација је доступна на 60 језика и прати језик уређаја, са распоредом здесна налево за арапски, персијски, хебрејски и урду. Називи врста, политика приватности и услови су на енглеском и вијетнамском.
+Апликација је доступна на 60 језика и прати језик уређаја, са распоредом здесна налево за арапски, персијски, хебрејски и урду. Називи врста се приказују на језику апликације када су доступни, а иначе на енглеском. Политика приватности и услови су на енглеском и вијетнамском.
 
 ДОПРИНЕСИТЕ
 Пријавите се да бисте додавали сопствене фотографије биљака, предлагали народне називе на било ком од 60 језика и делили моделе. Фотографије се проверавају на уређају пре отпремања, а све што се дели може да се пријави. Да бисте користили Med Herb Lens, морате имати најмање 13 година; ако имате мање од 18, потребна вам је дозвола родитеља или старатеља.
@@ -964,7 +964,7 @@ Med Herb Lens је истраживачка претпрегледна верз�
 
 Atpažinkite vaistažoles įrenginyje ir išmokykite savo vaizdų DI.
 
-**Full description** (2,462/4,000)
+**Full description** (2,550/4,000)
 
 ```
 Med Herb Lens padeda atpažinti vaistinius augalus ir daugiau apie juos sužinoti, ypač apie Vietname naudojamas žoleles. Atpažinimas vyksta tik jūsų įrenginyje, todėl programėlė veikia be interneto, o fotoaparato vaizdai niekada nepalieka jūsų telefono.
@@ -975,7 +975,7 @@ ATPAŽINIMAS
 • Pamatykite tikėtiną rūšį ir kiek modelis tikras
 
 4 799 RŪŠYS
-• Ieškokite pagal mokslinį, anglišką ar vietnamietišką pavadinimą
+• Ieškokite pagal mokslinį ar įprastą pavadinimą bet kuria prieinama kalba
 • Kiekvienos rūšies nuotraukos iš GBIF ir iNaturalist su autoriais ir licencijomis
 • Žemėlapis, kur darytos nuotraukos: palieskite žymeklį, kad jas pamatytumėte
 • Visa klasifikacija ir duomenys iš GBIF
@@ -988,7 +988,7 @@ MOKYKITĖS NAUDODAMI
 Palieskite ? šalia bet kurio DI termino (modelis, patikimumas, mokymas ir kt.), kad pamatytumėte paprastą paaiškinimą.
 
 JŪSŲ KALBA
-Programėlė prieinama 60 kalbomis ir prisitaiko prie įrenginio kalbos, arabų, persų, hebrajų ir urdu kalboms naudojamas išdėstymas iš dešinės į kairę. Rūšių pavadinimai, privatumo politika ir sąlygos pateikiamos anglų ir vietnamiečių kalbomis.
+Programėlė prieinama 60 kalbomis ir prisitaiko prie įrenginio kalbos, arabų, persų, hebrajų ir urdu kalboms naudojamas išdėstymas iš dešinės į kairę. Rūšių pavadinimai rodomi programėlės kalba, jei jų yra, o kitu atveju anglų kalba. Privatumo politika ir sąlygos pateikiamos anglų ir vietnamiečių kalbomis.
 
 PRISIDĖKITE
 Prisijunkite, kad galėtumėte pridėti savo augalų nuotraukų, siūlyti liaudiškus pavadinimus bet kuria iš 60 kalbų ir dalytis modeliais. Prieš įkeliant nuotraukos patikrinamos įrenginyje, o apie bet kokį bendrinamą turinį galima pranešti. Med Herb Lens naudotis galima nuo 13 metų; jei jums mažiau nei 18, reikia tėvų ar globėjo leidimo.
@@ -1009,7 +1009,7 @@ Med Herb Lens yra tyrimų peržiūros versija, ir jos rezultatai dažnai būna k
 
 Αναγνωρίστε φαρμακευτικά βότανα στη συσκευή σας και εκπαιδεύστε δική σας ΤΝ.
 
-**Full description** (2,577/4,000)
+**Full description** (2,707/4,000)
 
 ```
 Το Med Herb Lens σάς βοηθά να αναγνωρίζετε φαρμακευτικά φυτά και να μαθαίνετε για αυτά, με έμφαση στα βότανα που χρησιμοποιούνται στο Βιετνάμ. Η αναγνώριση γίνεται εξ ολοκλήρου στη συσκευή σας, οπότε η εφαρμογή λειτουργεί χωρίς σύνδεση στο διαδίκτυο και οι εικόνες της κάμερας δεν φεύγουν ποτέ από το τηλέφωνό σας.
@@ -1020,7 +1020,7 @@ Med Herb Lens yra tyrimų peržiūros versija, ir jos rezultatai dažnai būna k
 • Δείτε το πιθανό είδος και πόσο σίγουρο είναι το μοντέλο
 
 4.799 ΕΙΔΗ
-• Αναζήτηση με επιστημονικό, αγγλικό ή βιετναμέζικο όνομα
+• Αναζήτηση με επιστημονικό ή κοινό όνομα, σε οποιαδήποτε διαθέσιμη γλώσσα
 • Φωτογραφίες κάθε είδους από το GBIF και το iNaturalist, με δημιουργούς και άδειες
 • Χάρτης με τα σημεία λήψης: πατήστε μια καρφίτσα για να τις δείτε
 • Πλήρης ταξινόμηση και στοιχεία από το GBIF
@@ -1033,7 +1033,7 @@ Med Herb Lens yra tyrimų peržiūros versija, ir jos rezultatai dažnai būna k
 Πατήστε ? δίπλα σε έναν όρο ΤΝ (μοντέλο, βεβαιότητα, εκπαίδευση κ.ά.) για μια απλή εξήγηση.
 
 ΣΤΗ ΓΛΩΣΣΑ ΣΑΣ
-Η εφαρμογή διατίθεται σε 60 γλώσσες και ακολουθεί τη γλώσσα της συσκευής, με διάταξη από δεξιά προς τα αριστερά για τα αραβικά, τα περσικά, τα εβραϊκά και τα ούρντου. Τα ονόματα των ειδών, η πολιτική απορρήτου και οι όροι είναι στα αγγλικά και τα βιετναμέζικα.
+Η εφαρμογή διατίθεται σε 60 γλώσσες και ακολουθεί τη γλώσσα της συσκευής, με διάταξη από δεξιά προς τα αριστερά για τα αραβικά, τα περσικά, τα εβραϊκά και τα ούρντου. Τα ονόματα των ειδών ακολουθούν τη γλώσσα της εφαρμογής όταν είναι διαθέσιμα, αλλιώς εμφανίζονται στα αγγλικά. Η πολιτική απορρήτου και οι όροι είναι στα αγγλικά και τα βιετναμέζικα.
 
 ΣΥΜΜΕΤΟΧΗ
 Συνδεθείτε για να προσθέτετε δικές σας φωτογραφίες φυτών, να προτείνετε κοινά ονόματα σε οποιαδήποτε από τις 60 γλώσσες και να μοιράζεστε μοντέλα. Οι φωτογραφίες ελέγχονται στη συσκευή πριν από τη μεταφόρτωση, και ό,τι κοινοποιείται μπορεί να αναφερθεί. Πρέπει να είστε τουλάχιστον 13 ετών για να χρησιμοποιείτε το Med Herb Lens· αν είστε κάτω των 18, χρειάζεστε την άδεια γονέα ή κηδεμόνα.
@@ -1054,7 +1054,7 @@ Med Herb Lens yra tyrimų peržiūros versija, ir jos rezultatai dažnai būna k
 
 تعرّف على الأعشاب الطبية على جهازك ودرّب ذكاءك الاصطناعي الخاص للصور.
 
-**Full description** (1,938/4,000)
+**Full description** (2,004/4,000)
 
 ```
 يساعدك Med Herb Lens على التعرّف على النباتات الطبية ومعرفة المزيد عنها، مع التركيز على الأعشاب المستخدمة في فيتنام. يجري التعرّف بالكامل على جهازك، لذا يعمل التطبيق دون اتصال بالإنترنت، ولا تغادر صور الكاميرا هاتفك أبدًا.
@@ -1065,7 +1065,7 @@ Med Herb Lens yra tyrimų peržiūros versija, ir jos rezultatai dažnai būna k
 • اطّلع على النوع المرجّح ومدى ثقة النموذج
 
 تصفّح 4799 نوعًا
-• ابحث بالاسم العلمي أو الإنجليزي أو الفيتنامي
+• ابحث بالاسم العلمي أو الشائع، بأي لغة متاحة
 • صور لكل نوع من GBIF وiNaturalist مع أسماء أصحابها وتراخيصها
 • خريطة لأماكن التقاط الصور: المس أي علامة لرؤيتها
 • التصنيف الكامل والتفاصيل من GBIF
@@ -1078,7 +1078,7 @@ Med Herb Lens yra tyrimų peržiūros versija, ir jos rezultatai dažnai būna k
 المس ? بجانب أي مصطلح في الذكاء الاصطناعي (النموذج، الثقة، التدريب وغيرها) لترى شرحًا مبسّطًا.
 
 بلغتك
-يتوفّر التطبيق بـ60 لغة ويتبع لغة جهازك، مع اتجاه من اليمين إلى اليسار للعربية والفارسية والعبرية والأردية. أسماء الأنواع وسياسة الخصوصية والشروط باللغتين الإنجليزية والفيتنامية.
+يتوفّر التطبيق بـ60 لغة ويتبع لغة جهازك، مع اتجاه من اليمين إلى اليسار للعربية والفارسية والعبرية والأردية. تظهر أسماء الأنواع بلغة التطبيق عند توفّرها، وإلا فبالإنجليزية. سياسة الخصوصية والشروط باللغتين الإنجليزية والفيتنامية.
 
 شارك
 سجّل الدخول لإضافة صور نباتاتك، واقتراح أسماء شائعة بأيّ من اللغات الـ60، ومشاركة النماذج. تُفحص الصور على الجهاز قبل رفعها، ويمكن الإبلاغ عن أي محتوى مُشارك. يجب أن يكون عمرك 13 عامًا على الأقل لاستخدام Med Herb Lens؛ وإن كنت دون 18 عامًا فتحتاج إلى إذن أحد والديك أو وليّ أمرك.
@@ -1099,7 +1099,7 @@ Med Herb Lens إصدار بحثي تجريبي، وكثيرًا ما تكون ن
 
 گیاهان دارویی را روی دستگاه خود بشناسید و هوش مصنوعی تصویری خود را آموزش دهید.
 
-**Full description** (2,228/4,000)
+**Full description** (2,321/4,000)
 
 ```
 Med Herb Lens به شما کمک می‌کند گیاهان دارویی را بشناسید و درباره آن‌ها بیشتر بدانید، با تمرکز بر گیاهانی که در ویتنام استفاده می‌شوند. شناسایی کاملاً روی دستگاه شما انجام می‌شود، بنابراین برنامه بدون اینترنت کار می‌کند و تصاویر دوربین هرگز از گوشی شما خارج نمی‌شوند.
@@ -1110,7 +1110,7 @@ Med Herb Lens به شما کمک می‌کند گیاهان دارویی را ب
 • گونه احتمالی و میزان اطمینان مدل را ببینید
 
 مرور ۴٬۷۹۹ گونه
-• جست‌وجو با نام علمی، انگلیسی یا ویتنامی
+• جست‌وجو با نام علمی یا رایج، به هر زبان موجود
 • عکس‌های هر گونه از GBIF و iNaturalist همراه با نام عکاس و مجوز
 • نقشه محل گرفتن عکس‌ها: برای دیدن آن‌ها روی یک نشانگر بزنید
 • رده‌بندی کامل و جزئیات از GBIF
@@ -1123,7 +1123,7 @@ Med Herb Lens به شما کمک می‌کند گیاهان دارویی را ب
 برای توضیحی ساده، روی ? کنار هر اصطلاح هوش مصنوعی (مدل، اطمینان، آموزش و غیره) بزنید.
 
 به زبان شما
-برنامه به ۶۰ زبان در دسترس است و از زبان دستگاه شما پیروی می‌کند، با چیدمان راست‌به‌چپ برای عربی، فارسی، عبری و اردو. نام گونه‌ها، سیاست حریم خصوصی و شرایط استفاده به انگلیسی و ویتنامی است.
+برنامه به ۶۰ زبان در دسترس است و از زبان دستگاه شما پیروی می‌کند، با چیدمان راست‌به‌چپ برای عربی، فارسی، عبری و اردو. نام گونه‌ها در صورت وجود به زبان برنامه و در غیر این صورت به انگلیسی نمایش داده می‌شود. سیاست حریم خصوصی و شرایط استفاده به انگلیسی و ویتنامی است.
 
 مشارکت کنید
 وارد شوید تا عکس‌های گیاهان خود را اضافه کنید، نام‌های رایج را به هر یک از ۶۰ زبان پیشنهاد دهید و مدل‌ها را به اشتراک بگذارید. عکس‌ها پیش از بارگذاری روی دستگاه بررسی می‌شوند و هر محتوای به‌اشتراک‌گذاشته‌شده قابل گزارش است. برای استفاده از Med Herb Lens باید دست‌کم ۱۳ سال داشته باشید؛ اگر زیر ۱۸ سال هستید، به اجازه والدین یا سرپرست نیاز دارید.
@@ -1144,7 +1144,7 @@ Med Herb Lens نسخه پیش‌نمایش پژوهشی است و نتایج آ�
 
 在设备上识别药用植物，并训练你自己的图像 AI。
 
-**Full description** (826/4,000)
+**Full description** (858/4,000)
 
 ```
 Med Herb Lens 帮助你识别和了解药用植物，重点是越南常用的草药。识别完全在你的设备上进行，因此无需联网即可使用，相机拍摄的图像也绝不会离开你的手机。
@@ -1155,7 +1155,7 @@ Med Herb Lens 帮助你识别和了解药用植物，重点是越南常用的草
 • 查看最可能的物种以及模型的把握程度
 
 浏览 4,799 个物种
-• 按学名、英文名或越南文名搜索
+• 按学名或俗名搜索，支持所有已有名称的语言
 • 每个物种的照片来自 GBIF 和 iNaturalist，并注明作者和许可协议
 • 照片拍摄地点地图：点按标记即可查看照片
 • 来自 GBIF 的完整分类和详细信息
@@ -1168,7 +1168,7 @@ Med Herb Lens 帮助你识别和了解药用植物，重点是越南常用的草
 点按任何 AI 术语（模型、置信度、训练等）旁边的 ?，即可看到通俗易懂的解释。
 
 使用你的语言
-应用提供 60 种语言并跟随设备语言，阿拉伯语、波斯语、希伯来语和乌尔都语采用从右到左的布局。物种名称、隐私政策和条款为英文和越南文。
+应用提供 60 种语言并跟随设备语言，阿拉伯语、波斯语、希伯来语和乌尔都语采用从右到左的布局。物种名称优先使用应用语言，没有时显示英文。隐私政策和条款为英文和越南文。
 
 参与贡献
 登录后即可添加你的植物照片、用 60 种语言中的任意一种建议俗名，并分享模型。照片在上传前会在设备上进行检查，所有分享的内容都可以被举报。年满 13 岁才能使用 Med Herb Lens；未满 18 岁需获得父母或监护人的许可。
@@ -1189,7 +1189,7 @@ Med Herb Lens 是研究预览版，其结果经常出错。请把结果当作需
 
 薬用植物を端末上で識別し、自分だけの画像 AI をトレーニングできます。
 
-**Full description** (1,100/4,000)
+**Full description** (1,163/4,000)
 
 ```
 Med Herb Lens は、ベトナムで使われるハーブを中心に、薬用植物の識別と学習をサポートします。識別はすべて端末上で行われるため、インターネットに接続していなくても使えます。カメラの画像がスマートフォンの外に出ることはありません。
@@ -1200,7 +1200,7 @@ Med Herb Lens は、ベトナムで使われるハーブを中心に、薬用植
 • 可能性の高い種と、モデルの確信度を確認できます
 
 4,799 種を閲覧
-• 学名、英名、ベトナム名で検索
+• 学名または一般名で検索（名称が登録されているすべての言語に対応）
 • GBIF と iNaturalist の各種の写真を、撮影者とライセンス付きで表示
 • 写真の撮影場所の地図：ピンをタップすると写真が見られます
 • GBIF の詳しい分類と情報
@@ -1213,7 +1213,7 @@ Med Herb Lens は、ベトナムで使われるハーブを中心に、薬用植
 AI 用語（モデル、確信度、トレーニングなど）の横にある ? をタップすると、わかりやすい説明が表示されます。
 
 あなたの言語で
-アプリは 60 の言語に対応し、端末の言語に合わせて表示されます。アラビア語、ペルシア語、ヘブライ語、ウルドゥー語は右から左のレイアウトです。種名、プライバシーポリシー、利用規約は英語とベトナム語です。
+アプリは 60 の言語に対応し、端末の言語に合わせて表示されます。アラビア語、ペルシア語、ヘブライ語、ウルドゥー語は右から左のレイアウトです。種名は、利用できる場合はアプリの言語で、ない場合は英語で表示されます。プライバシーポリシーと利用規約は英語とベトナム語です。
 
 貢献する
 サインインすると、自分の植物写真の追加、60 の言語のいずれかでの一般名の提案、モデルの共有ができます。写真はアップロード前に端末上でチェックされ、共有されたものはすべて報告できます。Med Herb Lens を使うには 13 歳以上である必要があります。18 歳未満の方は保護者の許可が必要です。
@@ -1234,7 +1234,7 @@ Med Herb Lens は研究用のプレビュー版で、結果はしばしば誤っ
 
 기기에서 약용 식물을 식별하고 나만의 이미지 AI를 학습시키세요.
 
-**Full description** (1,164/4,000)
+**Full description** (1,213/4,000)
 
 ```
 Med Herb Lens는 베트남에서 쓰이는 약초를 중심으로 약용 식물을 식별하고 알아가도록 도와줍니다. 식별은 모두 기기에서 이루어지므로 인터넷 연결 없이도 작동하며, 카메라 이미지는 절대 휴대전화 밖으로 나가지 않습니다.
@@ -1245,7 +1245,7 @@ Med Herb Lens는 베트남에서 쓰이는 약초를 중심으로 약용 식물�
 • 가능성이 높은 종과 모델의 확신도를 확인하세요
 
 4,799종 둘러보기
-• 학명, 영어 이름, 베트남어 이름으로 검색
+• 학명 또는 일반 이름으로, 이름이 있는 모든 언어로 검색
 • GBIF와 iNaturalist의 종별 사진을 촬영자와 라이선스와 함께 표시
 • 사진 촬영 위치 지도: 핀을 탭하면 사진을 볼 수 있습니다
 • GBIF의 전체 분류와 상세 정보
@@ -1258,7 +1258,7 @@ Med Herb Lens는 베트남에서 쓰이는 약초를 중심으로 약용 식물�
 AI 용어(모델, 확신도, 학습 등) 옆의 ?를 탭하면 쉬운 설명을 볼 수 있습니다.
 
 내 언어로
-앱은 60개 언어로 제공되며 기기 언어를 따릅니다. 아랍어, 페르시아어, 히브리어, 우르두어는 오른쪽에서 왼쪽으로 표시됩니다. 종 이름, 개인정보처리방침, 이용약관은 영어와 베트남어로 제공됩니다.
+앱은 60개 언어로 제공되며 기기 언어를 따릅니다. 아랍어, 페르시아어, 히브리어, 우르두어는 오른쪽에서 왼쪽으로 표시됩니다. 종 이름은 가능한 경우 앱 언어로, 없으면 영어로 표시됩니다. 개인정보처리방침과 이용약관은 영어와 베트남어로 제공됩니다.
 
 참여하기
 로그인하면 내 식물 사진을 추가하고, 60개 언어 중 어떤 언어로든 일반명을 제안하고, 모델을 공유할 수 있습니다. 사진은 업로드 전에 기기에서 검사되며, 공유된 모든 콘텐츠는 신고할 수 있습니다. Med Herb Lens는 만 13세 이상만 사용할 수 있으며, 만 18세 미만은 부모나 보호자의 허락이 필요합니다.
@@ -1279,7 +1279,7 @@ Med Herb Lens는 연구용 미리보기 버전이며 결과가 자주 틀립니�
 
 ระบุสมุนไพรบนอุปกรณ์ของคุณ และฝึก AI จดจำภาพของคุณเอง
 
-**Full description** (1,872/4,000)
+**Full description** (1,933/4,000)
 
 ```
 Med Herb Lens ช่วยให้คุณระบุและเรียนรู้เกี่ยวกับพืชสมุนไพร โดยเน้นสมุนไพรที่ใช้ในเวียดนาม การระบุทำงานบนอุปกรณ์ของคุณทั้งหมด จึงใช้งานได้โดยไม่ต้องต่ออินเทอร์เน็ต และภาพจากกล้องจะไม่ออกจากโทรศัพท์ของคุณเลย
@@ -1290,7 +1290,7 @@ Med Herb Lens ช่วยให้คุณระบุและเรียน
 • ดูชนิดที่น่าจะเป็นพร้อมระดับความมั่นใจของโมเดล
 
 ดู 4,799 ชนิด
-• ค้นหาด้วยชื่อวิทยาศาสตร์ ชื่อภาษาอังกฤษ หรือชื่อภาษาเวียดนาม
+• ค้นหาด้วยชื่อวิทยาศาสตร์หรือชื่อสามัญ ในทุกภาษาที่มีข้อมูล
 • รูปของแต่ละชนิดจาก GBIF และ iNaturalist พร้อมผู้ถ่ายและสัญญาอนุญาต
 • แผนที่จุดที่ถ่ายรูป: แตะหมุดเพื่อดูรูป
 • การจัดจำแนกและรายละเอียดครบถ้วนจาก GBIF
@@ -1303,7 +1303,7 @@ Med Herb Lens ช่วยให้คุณระบุและเรียน
 แตะ ? ข้างคำศัพท์ AI ใด ๆ (โมเดล ความมั่นใจ การฝึก และอื่น ๆ) เพื่อดูคำอธิบายที่เข้าใจง่าย
 
 ในภาษาของคุณ
-แอปมีให้ใช้ 60 ภาษาและเปลี่ยนตามภาษาของอุปกรณ์ โดยภาษาอาหรับ เปอร์เซีย ฮีบรู และอูรดูจัดวางจากขวาไปซ้าย ชื่อชนิดพืช นโยบายความเป็นส่วนตัว และข้อกำหนดเป็นภาษาอังกฤษและเวียดนาม
+แอปมีให้ใช้ 60 ภาษาและเปลี่ยนตามภาษาของอุปกรณ์ โดยภาษาอาหรับ เปอร์เซีย ฮีบรู และอูรดูจัดวางจากขวาไปซ้าย ชื่อชนิดพืชแสดงตามภาษาของแอปหากมี หากไม่มีจะแสดงเป็นภาษาอังกฤษ นโยบายความเป็นส่วนตัวและข้อกำหนดเป็นภาษาอังกฤษและเวียดนาม
 
 ร่วมสนับสนุน
 ลงชื่อเข้าใช้เพื่อเพิ่มรูปพืชของคุณ เสนอชื่อสามัญในภาษาใดก็ได้จาก 60 ภาษา และแชร์โมเดล รูปจะถูกตรวจสอบบนอุปกรณ์ก่อนอัปโหลด และทุกสิ่งที่แชร์สามารถรายงานได้ คุณต้องมีอายุ 13 ปีขึ้นไปจึงจะใช้ Med Herb Lens ได้ หากอายุต่ำกว่า 18 ปี ต้องได้รับอนุญาตจากผู้ปกครอง
@@ -1324,7 +1324,7 @@ Med Herb Lens เป็นเวอร์ชันทดลองเพื่อ
 
 अपने डिवाइस पर औषधीय जड़ी-बूटियाँ पहचानें और अपना इमेज AI प्रशिक्षित करें।
 
-**Full description** (2,248/4,000)
+**Full description** (2,339/4,000)
 
 ```
 Med Herb Lens औषधीय पौधों को पहचानने और उनके बारे में जानने में आपकी मदद करता है, खासकर वियतनाम में इस्तेमाल होने वाली जड़ी-बूटियों के बारे में। पहचान पूरी तरह आपके डिवाइस पर होती है, इसलिए ऐप बिना इंटरनेट के काम करता है और कैमरे की तस्वीरें कभी आपके फ़ोन से बाहर नहीं जातीं।
@@ -1335,7 +1335,7 @@ Med Herb Lens औषधीय पौधों को पहचानने औ�
 • संभावित प्रजाति और मॉडल कितना आश्वस्त है, देखें
 
 4,799 प्रजातियाँ देखें
-• वैज्ञानिक, अंग्रेज़ी या वियतनामी नाम से खोजें
+• वैज्ञानिक या सामान्य नाम से, किसी भी उपलब्ध भाषा में खोजें
 • हर प्रजाति की फ़ोटो GBIF और iNaturalist से, उनके लेखकों और लाइसेंस के साथ
 • फ़ोटो कहाँ ली गईं, इसका नक्शा: फ़ोटो देखने के लिए पिन पर टैप करें
 • GBIF से पूरा वर्गीकरण और विवरण
@@ -1348,7 +1348,7 @@ Med Herb Lens औषधीय पौधों को पहचानने औ�
 किसी भी AI शब्द (मॉडल, आत्मविश्वास, प्रशिक्षण आदि) के पास ? पर टैप करें और आसान भाषा में समझें।
 
 आपकी भाषा में
-ऐप 60 भाषाओं में उपलब्ध है और आपके डिवाइस की भाषा अपनाता है; अरबी, फ़ारसी, हिब्रू और उर्दू के लिए दाएँ से बाएँ लेआउट है। प्रजातियों के नाम, गोपनीयता नीति और शर्तें अंग्रेज़ी और वियतनामी में हैं।
+ऐप 60 भाषाओं में उपलब्ध है और आपके डिवाइस की भाषा अपनाता है; अरबी, फ़ारसी, हिब्रू और उर्दू के लिए दाएँ से बाएँ लेआउट है। प्रजातियों के नाम उपलब्ध होने पर ऐप की भाषा में, नहीं तो अंग्रेज़ी में दिखते हैं। गोपनीयता नीति और शर्तें अंग्रेज़ी और वियतनामी में हैं।
 
 योगदान करें
 अपनी पौधों की फ़ोटो जोड़ने, 60 में से किसी भी भाषा में सामान्य नाम सुझाने और मॉडल साझा करने के लिए साइन इन करें। अपलोड से पहले फ़ोटो डिवाइस पर जाँची जाती हैं, और साझा की गई किसी भी चीज़ की रिपोर्ट की जा सकती है। Med Herb Lens इस्तेमाल करने के लिए आपकी उम्र कम से कम 13 वर्ष होनी चाहिए; 18 से कम हों तो माता-पिता या अभिभावक की अनुमति ज़रूरी है।
@@ -1369,7 +1369,7 @@ Med Herb Lens एक शोध पूर्वावलोकन है, और 
 
 तुमच्या डिव्हाइसवर औषधी वनस्पती ओळखा आणि तुमचे स्वतःचे इमेज AI शिकवा.
 
-**Full description** (2,260/4,000)
+**Full description** (2,339/4,000)
 
 ```
 Med Herb Lens औषधी वनस्पती ओळखण्यास आणि त्यांच्याबद्दल जाणून घेण्यास मदत करते, विशेषतः व्हिएतनाममध्ये वापरल्या जाणाऱ्या वनस्पतींबद्दल. ओळख पूर्णपणे तुमच्या डिव्हाइसवर होते, त्यामुळे ॲप इंटरनेटशिवाय चालते आणि कॅमेऱ्यातील प्रतिमा कधीही तुमच्या फोनबाहेर जात नाहीत.
@@ -1380,7 +1380,7 @@ Med Herb Lens औषधी वनस्पती ओळखण्यास आण
 • संभाव्य प्रजाती आणि मॉडेल किती खात्रीशीर आहे ते पाहा
 
 4,799 प्रजाती पाहा
-• वैज्ञानिक, इंग्रजी किंवा व्हिएतनामी नावाने शोधा
+• वैज्ञानिक किंवा सामान्य नावाने, कोणत्याही उपलब्ध भाषेत शोधा
 • प्रत्येक प्रजातीचे GBIF आणि iNaturalist मधील फोटो, लेखक आणि परवान्यांसह
 • फोटो कुठे घेतले त्याचा नकाशा: फोटो पाहण्यासाठी पिनवर टॅप करा
 • GBIF मधून संपूर्ण वर्गीकरण आणि तपशील
@@ -1393,7 +1393,7 @@ Med Herb Lens औषधी वनस्पती ओळखण्यास आण
 कोणत्याही AI संज्ञेजवळील ? वर टॅप करा (मॉडेल, खात्री, प्रशिक्षण इ.) आणि सोपे स्पष्टीकरण पाहा.
 
 तुमच्या भाषेत
-ॲप 60 भाषांमध्ये उपलब्ध आहे आणि तुमच्या डिव्हाइसची भाषा वापरते; अरबी, फारसी, हिब्रू आणि उर्दूसाठी उजवीकडून डावीकडे मांडणी आहे. प्रजातींची नावे, गोपनीयता धोरण आणि अटी इंग्रजी आणि व्हिएतनामी भाषेत आहेत.
+ॲप 60 भाषांमध्ये उपलब्ध आहे आणि तुमच्या डिव्हाइसची भाषा वापरते; अरबी, फारसी, हिब्रू आणि उर्दूसाठी उजवीकडून डावीकडे मांडणी आहे. प्रजातींची नावे उपलब्ध असल्यास ॲपच्या भाषेत, नाहीतर इंग्रजीत दिसतात. गोपनीयता धोरण आणि अटी इंग्रजी आणि व्हिएतनामी भाषेत आहेत.
 
 योगदान द्या
 तुमचे वनस्पतींचे फोटो जोडण्यासाठी, 60 पैकी कोणत्याही भाषेत सामान्य नावे सुचवण्यासाठी आणि मॉडेल शेअर करण्यासाठी साइन इन करा. अपलोडपूर्वी फोटो डिव्हाइसवर तपासले जातात आणि शेअर केलेल्या कोणत्याही गोष्टीची तक्रार करता येते. Med Herb Lens वापरण्यासाठी तुमचे वय किमान 13 वर्षे असावे; 18 पेक्षा कमी असल्यास पालक किंवा पालकत्व असलेल्या व्यक्तीची परवानगी आवश्यक आहे.
@@ -1414,7 +1414,7 @@ Med Herb Lens ही संशोधनासाठीची पूर्वा�
 
 आफ्नो डिभाइसमै औषधीय जडीबुटी चिन्नुहोस् र आफ्नै इमेज AI सिकाउनुहोस्।
 
-**Full description** (2,237/4,000)
+**Full description** (2,312/4,000)
 
 ```
 Med Herb Lens ले औषधीय बिरुवा चिन्न र तिनका बारेमा जान्न मद्दत गर्छ, विशेषगरी भियतनाममा प्रयोग हुने जडीबुटीमा केन्द्रित। पहिचान पूरै तपाईंको डिभाइसमा हुन्छ, त्यसैले एप इन्टरनेटबिना चल्छ र क्यामेराका तस्बिर कहिल्यै तपाईंको फोनबाहिर जाँदैनन्।
@@ -1425,7 +1425,7 @@ Med Herb Lens ले औषधीय बिरुवा चिन्न र त�
 • सम्भावित प्रजाति र मोडेल कति विश्वस्त छ हेर्नुहोस्
 
 ४,७९९ प्रजाति हेर्नुहोस्
-• वैज्ञानिक, अङ्ग्रेजी वा भियतनामी नामले खोज्नुहोस्
+• वैज्ञानिक वा सामान्य नामले, उपलब्ध जुनसुकै भाषामा खोज्नुहोस्
 • हरेक प्रजातिका GBIF र iNaturalist का फोटो, खिच्नेको नाम र इजाजतपत्रसहित
 • फोटो कहाँ खिचिए भन्ने नक्सा: फोटो हेर्न पिनमा ट्याप गर्नुहोस्
 • GBIF बाट पूरा वर्गीकरण र विवरण
@@ -1438,7 +1438,7 @@ Med Herb Lens ले औषधीय बिरुवा चिन्न र त�
 कुनै पनि AI शब्दको (मोडेल, विश्वास, तालिम आदि) छेउको ? मा ट्याप गरी सरल व्याख्या हेर्नुहोस्।
 
 तपाईंको भाषामा
-एप ६० भाषामा उपलब्ध छ र तपाईंको डिभाइसको भाषा अपनाउँछ; अरबी, फारसी, हिब्रू र उर्दूका लागि दायाँबाट बायाँ ढाँचा छ। प्रजातिका नाम, गोपनीयता नीति र सर्तहरू अङ्ग्रेजी र भियतनामीमा छन्।
+एप ६० भाषामा उपलब्ध छ र तपाईंको डिभाइसको भाषा अपनाउँछ; अरबी, फारसी, हिब्रू र उर्दूका लागि दायाँबाट बायाँ ढाँचा छ। प्रजातिका नाम उपलब्ध भए एपको भाषामा, नभए अङ्ग्रेजीमा देखिन्छन्। गोपनीयता नीति र सर्तहरू अङ्ग्रेजी र भियतनामीमा छन्।
 
 योगदान गर्नुहोस्
 आफ्ना बिरुवाका फोटो थप्न, ६० मध्ये कुनै पनि भाषामा सामान्य नाम सुझाउन र मोडेल साझा गर्न साइन इन गर्नुहोस्। अपलोड गर्नुअघि फोटो डिभाइसमै जाँचिन्छन्, र साझा गरिएका जुनसुकै कुराको उजुरी गर्न सकिन्छ। Med Herb Lens प्रयोग गर्न तपाईं कम्तीमा १३ वर्षको हुनुपर्छ; १८ भन्दा कम उमेर भए अभिभावक वा संरक्षकको अनुमति चाहिन्छ।
@@ -1459,7 +1459,7 @@ Med Herb Lens अनुसन्धानका लागि पूर्वा�
 
 ডিভাইসেই ভেষজ উদ্ভিদ শনাক্ত করুন এবং নিজের ছবি-চেনা AI প্রশিক্ষণ দিন।
 
-**Full description** (2,255/4,000)
+**Full description** (2,336/4,000)
 
 ```
 Med Herb Lens আপনাকে ভেষজ উদ্ভিদ শনাক্ত করতে ও সেগুলো সম্পর্কে জানতে সাহায্য করে, বিশেষ করে ভিয়েতনামে ব্যবহৃত ভেষজের ওপর জোর দিয়ে। শনাক্তকরণ পুরোপুরি আপনার ডিভাইসে হয়, তাই অ্যাপটি ইন্টারনেট ছাড়াই চলে এবং ক্যামেরার ছবি কখনো আপনার ফোনের বাইরে যায় না।
@@ -1470,7 +1470,7 @@ Med Herb Lens আপনাকে ভেষজ উদ্ভিদ শনাক্
 • সম্ভাব্য প্রজাতি এবং মডেল কতটা নিশ্চিত তা দেখুন
 
 ৪,৭৯৯টি প্রজাতি দেখুন
-• বৈজ্ঞানিক, ইংরেজি বা ভিয়েতনামি নামে খুঁজুন
+• বৈজ্ঞানিক বা প্রচলিত নামে, যেকোনো উপলব্ধ ভাষায় খুঁজুন
 • প্রতিটি প্রজাতির GBIF ও iNaturalist থেকে ছবি, আলোকচিত্রী ও লাইসেন্সসহ
 • ছবি কোথায় তোলা হয়েছে তার মানচিত্র: ছবি দেখতে পিনে ট্যাপ করুন
 • GBIF থেকে পূর্ণ শ্রেণিবিন্যাস ও বিস্তারিত
@@ -1483,7 +1483,7 @@ Med Herb Lens আপনাকে ভেষজ উদ্ভিদ শনাক্
 যে কোনো AI শব্দের (মডেল, আস্থা, প্রশিক্ষণ ইত্যাদি) পাশে ? ট্যাপ করে সহজ ব্যাখ্যা দেখুন।
 
 আপনার ভাষায়
-অ্যাপটি ৬০টি ভাষায় পাওয়া যায় এবং আপনার ডিভাইসের ভাষা অনুসরণ করে; আরবি, ফারসি, হিব্রু ও উর্দুর জন্য ডান থেকে বাঁয়ে বিন্যাস। প্রজাতির নাম, গোপনীয়তা নীতি ও শর্তাবলি ইংরেজি ও ভিয়েতনামিতে।
+অ্যাপটি ৬০টি ভাষায় পাওয়া যায় এবং আপনার ডিভাইসের ভাষা অনুসরণ করে; আরবি, ফারসি, হিব্রু ও উর্দুর জন্য ডান থেকে বাঁয়ে বিন্যাস। প্রজাতির নাম পাওয়া গেলে অ্যাপের ভাষায়, না হলে ইংরেজিতে দেখানো হয়। গোপনীয়তা নীতি ও শর্তাবলি ইংরেজি ও ভিয়েতনামিতে।
 
 অবদান রাখুন
 নিজের উদ্ভিদের ছবি যোগ করতে, ৬০টি ভাষার যে কোনোটিতে প্রচলিত নাম প্রস্তাব করতে এবং মডেল শেয়ার করতে সাইন ইন করুন। আপলোডের আগে ছবিগুলো ডিভাইসে যাচাই করা হয়, এবং শেয়ার করা যে কোনো কিছুর বিরুদ্ধে রিপোর্ট করা যায়। Med Herb Lens ব্যবহার করতে আপনার বয়স অন্তত ১৩ বছর হতে হবে; ১৮-র কম হলে বাবা-মা বা অভিভাবকের অনুমতি লাগবে।
@@ -1504,7 +1504,7 @@ Med Herb Lens একটি গবেষণা প্রিভিউ সংস্
 
 ඔබේ උපාංගයේම ඖෂධ පැළෑටි හඳුනාගෙන ඔබේම රූප AI එකක් පුහුණු කරන්න.
 
-**Full description** (2,333/4,000)
+**Full description** (2,421/4,000)
 
 ```
 Med Herb Lens ඔබට ඖෂධ පැළෑටි හඳුනාගැනීමට සහ ඒවා ගැන ඉගෙන ගැනීමට උදව් කරයි, විශේෂයෙන් වියට්නාමයේ භාවිත වන ඖෂධ පැළෑටි කෙරෙහි අවධානය යොමු කරමින්. හඳුනාගැනීම සම්පූර්ණයෙන්ම ඔබේ උපාංගයේ සිදු වන නිසා යෙදුම අන්තර්ජාලය නොමැතිව ක්‍රියා කරයි, කැමරා රූප කිසිදා ඔබේ දුරකථනයෙන් පිටතට නොයයි.
@@ -1515,7 +1515,7 @@ Med Herb Lens ඔබට ඖෂධ පැළෑටි හඳුනාගැනී
 • විය හැකි විශේෂය සහ ආකෘතිය කෙතරම් විශ්වාසද යන්න බලන්න
 
 විශේෂ 4,799ක් බලන්න
-• විද්‍යාත්මක, ඉංග්‍රීසි හෝ වියට්නාම් නාමයෙන් සොයන්න
+• විද්‍යාත්මක හෝ පොදු නාමයෙන්, ලබා ගත හැකි ඕනෑම භාෂාවකින් සොයන්න
 • සෑම විශේෂයකම GBIF සහ iNaturalist ඡායාරූප, කතුවරුන් සහ බලපත්‍ර සමඟ
 • ඡායාරූප ගත් ස්ථාන සිතියම: ඡායාරූප බැලීමට ලකුණක් තට්ටු කරන්න
 • GBIF වෙතින් සම්පූර්ණ වර්ගීකරණය සහ විස්තර
@@ -1528,7 +1528,7 @@ Med Herb Lens ඔබට ඖෂධ පැළෑටි හඳුනාගැනී
 සරල පැහැදිලි කිරීමක් සඳහා ඕනෑම AI පදයක් (ආකෘතිය, විශ්වාසය, පුහුණුව ආදිය) අසල ඇති ? තට්ටු කරන්න.
 
 ඔබේ භාෂාවෙන්
-යෙදුම භාෂා 60කින් ලබා ගත හැකි අතර ඔබේ උපාංගයේ භාෂාව අනුගමනය කරයි; අරාබි, පර්සියානු, හීබ්‍රෘ සහ උර්දු සඳහා දකුණේ සිට වමට පිරිසැලසුම භාවිත වේ. විශේෂ නාම, රහස්‍යතා ප්‍රතිපත්තිය සහ නියමයන් ඉංග්‍රීසි සහ වියට්නාම් භාෂාවෙන් ඇත.
+යෙදුම භාෂා 60කින් ලබා ගත හැකි අතර ඔබේ උපාංගයේ භාෂාව අනුගමනය කරයි; අරාබි, පර්සියානු, හීබ්‍රෘ සහ උර්දු සඳහා දකුණේ සිට වමට පිරිසැලසුම භාවිත වේ. විශේෂ නාම තිබේ නම් යෙදුමේ භාෂාවෙන් ද, නැතිනම් ඉංග්‍රීසියෙන් ද පෙන්වයි. රහස්‍යතා ප්‍රතිපත්තිය සහ නියමයන් ඉංග්‍රීසි සහ වියට්නාම් භාෂාවෙන් ඇත.
 
 දායක වන්න
 ඔබේ පැළෑටි ඡායාරූප එක් කිරීමට, භාෂා 60න් ඕනෑම එකකින් පොදු නාම යෝජනා කිරීමට සහ ආකෘති බෙදාගැනීමට පුරනය වන්න. උඩුගත කිරීමට පෙර ඡායාරූප උපාංගයේ පරීක්ෂා කෙරෙන අතර, බෙදාගත් ඕනෑම දෙයක් වාර්තා කළ හැකිය. Med Herb Lens භාවිත කිරීමට ඔබට අවම වශයෙන් වයස අවුරුදු 13ක් විය යුතුය; 18ට අඩු නම් දෙමාපියෙකුගේ හෝ භාරකරුවෙකුගේ අවසරය අවශ්‍ය වේ.
@@ -1549,7 +1549,7 @@ Med Herb Lens යනු පර්යේෂණ පෙරදසුන් අනු
 
 Tambua mimea ya dawa kwenye kifaa chako na ufunze AI yako ya picha.
 
-**Full description** (2,373/4,000)
+**Full description** (2,484/4,000)
 
 ```
 Med Herb Lens inakusaidia kutambua na kujifunza kuhusu mimea ya dawa, hasa mitishamba inayotumika Vietnam. Utambuzi hufanyika kikamilifu kwenye kifaa chako, kwa hiyo programu hufanya kazi bila mtandao, na picha za kamera yako hazitoki kamwe kwenye simu yako.
@@ -1560,7 +1560,7 @@ TAMBUA
 • Ona spishi inayowezekana na jinsi modeli ilivyo na uhakika
 
 VINJARI SPISHI 4,799
-• Tafuta kwa jina la kisayansi, la Kiingereza au la Kivietinamu
+• Tafuta kwa jina la kisayansi au la kawaida, kwa lugha yoyote inayopatikana
 • Picha za kila spishi kutoka GBIF na iNaturalist, pamoja na wapigaji picha na leseni zao
 • Ramani ya mahali picha zilipopigwa: gusa kipini kuziona
 • Uainishaji kamili na maelezo kutoka GBIF
@@ -1573,7 +1573,7 @@ JIFUNZE UNAPOTUMIA
 Gusa ? kando ya neno lolote la AI (modeli, uhakika, ufunzaji na mengineyo) upate maelezo rahisi.
 
 KWA LUGHA YAKO
-Programu inapatikana kwa lugha 60 na hufuata lugha ya kifaa chako, ikiwa na mpangilio wa kulia kwenda kushoto kwa Kiarabu, Kiajemi, Kiebrania na Kiurdu. Majina ya spishi, sera ya faragha na masharti yako kwa Kiingereza na Kivietinamu.
+Programu inapatikana kwa lugha 60 na hufuata lugha ya kifaa chako, ikiwa na mpangilio wa kulia kwenda kushoto kwa Kiarabu, Kiajemi, Kiebrania na Kiurdu. Majina ya spishi hufuata lugha ya programu yanapopatikana, vinginevyo huonyeshwa kwa Kiingereza. Sera ya faragha na masharti yako kwa Kiingereza na Kivietinamu.
 
 CHANGIA
 Ingia ili kuongeza picha zako za mimea, kupendekeza majina ya kawaida kwa lugha yoyote kati ya 60, na kushiriki modeli. Picha hukaguliwa kwenye kifaa kabla ya kupakiwa, na chochote kinachoshirikiwa kinaweza kuripotiwa. Lazima uwe na umri wa miaka 13 au zaidi kutumia Med Herb Lens; ikiwa uko chini ya miaka 18, unahitaji ruhusa ya mzazi au mlezi.
