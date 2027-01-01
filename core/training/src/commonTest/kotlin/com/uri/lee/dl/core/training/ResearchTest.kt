@@ -61,6 +61,17 @@ class ResearchTest {
     }
 
     @Test
+    fun studyTrainsWithoutAPenaltyAndRecordsIt() {
+        val study = plan.copy(options = ResearchPlan.OPTIONS.copy(maxEpochs = 5))
+        assertEquals(0f, ResearchPlan().options.l2)
+        // A resumed session must not fall back to the app's own penalty
+        assertEquals(0f, ResearchFormats.decodePlan(ResearchFormats.encodePlan(study)).options.l2)
+        val csv = ResearchSession.runAll(datasets().take(1), study, { RunContext("Test", "test", it, labels) }).csv.getValue("runs.csv").trim().lines()
+        val column = csv[0].split(',').indexOf("l2")
+        assertTrue(csv.drop(1).all { it.split(',')[column] == "0" })
+    }
+
+    @Test
     fun planAndEmbeddingsSurviveSaving() {
         val saved = ResearchPlan(
             scenarios = listOf(Scenario(ScenarioKind.StageIncremental, 2), Scenario(ScenarioKind.ClassIncremental)),
@@ -74,5 +85,21 @@ class ResearchTest {
         val back = ResearchFormats.decodeEmbeddings(ResearchFormats.encodeEmbeddings(examples))
         assertEquals(examples.map { it.label }, back.map { it.label })
         assertTrue(examples.zip(back).all { (a, b) -> a.embedding.contentEquals(b.embedding) })
+    }
+
+    @Test
+    fun aSeedPicksTheSamePhotosOnEveryPlatform() {
+        // Each example's embedding is its number, so the plan shows which photos went where
+        val examples = List(210) { Example(floatArrayOf(it.toFloat()), it / 10) }
+        val text = listOf(1, 2, 10).joinToString("|") { seed ->
+            val random = kotlin.random.Random(seed)
+            val split = DataSplit.of(examples, random, SplitSettings(0.85f, 0.15f), test = examples.take(1))
+            val plan = ScenarioPlan.of(split, 21, Scenario(ScenarioKind.DataIncremental), random)
+            val classes = ScenarioPlan.of(split, 21, Scenario(ScenarioKind.ClassIncremental), random)
+            (plan.steps + classes.steps).joinToString(";") { s -> (s.train + s.validation).joinToString(",") { it.embedding[0].toInt().toString() } }
+        }
+        var hash = 17
+        for (c in text) hash = hash * 31 + c.code
+        assertEquals(-620102528, hash)
     }
 }

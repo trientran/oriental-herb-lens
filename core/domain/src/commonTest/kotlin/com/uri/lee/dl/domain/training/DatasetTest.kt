@@ -22,6 +22,22 @@ class DatasetTest {
     }
 
     @Test
+    fun photosAreInTheSameOrderHoweverTheSystemListsThem() {
+        class Named(override val uri: String) : LocalImage
+        val paths = listOf("1 Vietnam/a/IMG_10.jpg", "1 Vietnam/a/IMG_2.JPG", "1 Vietnam/b/1.jpg", "2 Australia/c/1.jpg", "2 Australia/c/2.jpg")
+        fun order(root: String, listed: List<String>) = Dataset.fromPaths("d", listed.map { root + it to Named(it) })
+
+        val reference = order("", paths)
+        for (seed in 1..5) for (root in listOf("", "phone/")) {
+            val d = order(root, paths.shuffled(kotlin.random.Random(seed)))
+            assertEquals(reference.images.map { it.image.uri }, d.images.map { it.image.uri })
+            assertEquals(reference.fingerprint, d.fingerprint)
+        }
+        // The value itself, so every platform is checked against the same one
+        assertEquals("92382df2", reference.fingerprint)
+    }
+
+    @Test
     fun looksThroughOneWrappingFolder() {
         val d = dataset("weeds/Lantana camara/1.jpg", "weeds/Mimosa pigra/1.jpg")
 

@@ -28,7 +28,7 @@ enum class Quality(
     /** Whether its embeddings tell photos unlike the training photos well enough to warn of them (see [Familiarity]). */
     val warnsOfUnfamiliar: Boolean = false,
 ) {
-    /** DINOv2 ViT-S/14: by far the most accurate (about 96 % on another phone's photos in the invasive-plants study, against 70–80 % for the MobileNets), slower to read photos. */
+    /** DINOv2 ViT-S/14: by far the most accurate (about 98 % on another phone's photos in the invasive-plants study, against 82–88 % for the MobileNets), slower to read photos. */
     MOST_ACCURATE("dinov2_vits14", augment = false, offered = true, warnsOfUnfamiliar = true),
 
     /** The small MobileNet: quickest to read photos and run, least accurate. */
@@ -46,7 +46,7 @@ enum class UpdateMode {
     /**
      * Calculates the model from every photo (streaming linear discriminant analysis): each
      * species' average photo plus how photos vary, shared by all species. No training rounds, so
-     * it takes a moment, never forgets, and was the most accurate in our study.
+     * it takes a moment, never forgets, and was as accurate as training on every photo at once in our study.
      */
     CALCULATE,
 
@@ -63,7 +63,8 @@ data class ExpertSettings(
     val batchSize: Int = 16,
     val maxEpochs: Int = 300,
     val patience: Int = 15,
-    val l2: Float = 1e-3f,
+    /** Weight decay. 0 was best on validation photos for every backbone in the invasive-plants study. */
+    val l2: Float = 0f,
     /** Share of photos set aside to decide when to stop training. */
     val validationShare: Float = 0.15f,
     /** Share of photos set aside to measure the model (never trained on). */

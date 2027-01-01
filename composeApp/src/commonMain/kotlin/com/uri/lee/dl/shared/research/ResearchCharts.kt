@@ -98,7 +98,7 @@ private fun BarChart(strategies: List<StrategyResult>) {
             }
             val value = measurer.measure("${(s.finalMean * 100).roundToInt()}", tick)
             drawText(value, topLeft = Offset(x + barWidth / 2 - value.size.width / 2f, y(0f) + 2.dp.toPx()))
-            val name = measurer.measure(s.strategy.replace("replay-", "r"), tick)
+            val name = measurer.measure(s.strategy.replace("replay-", "r").replace("prototypes", "proto"), tick)
             drawText(name, topLeft = Offset(x + barWidth / 2 - name.size.width / 2f, y(0f) + 2.dp.toPx() + value.size.height))
         }
     }

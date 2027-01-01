@@ -27,6 +27,7 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -166,8 +167,8 @@ class ResearchController(
             files.write(PLAN, ResearchFormats.encodePlan(plan).encodeToByteArray())
             files.write(HEADERS, headerText().encodeToByteArray())
             log("Device: ${platform.device}; app $appVersion")
-            log("Dataset ${dataset.name}: ${dataset.images.size} photos, ${dataset.classes.size} classes" + (dataset.stages?.let { "; stages ${it.joinToString(", ")}" } ?: ""))
-            test?.let { log("Test set ${it.name}: ${it.images.size} photos") }
+            log("Dataset ${dataset.name}: ${dataset.images.size} photos, ${dataset.classes.size} classes" + (dataset.stages?.let { "; stages ${it.joinToString(", ")}" } ?: "") + "; photo order ${dataset.fingerprint}")
+            test?.let { log("Test set ${it.name}: ${it.images.size} photos; photo order ${it.fingerprint}") }
             log("Plan: ${plan.describe()}")
             analytics.log(AnalyticsEvent.ResearchStarted(false, backbones.size, (plan.runsPerBackbone + 1) * backbones.size, dataset.classes.size, dataset.images.size))
             execute(meta, plan, dataset, test)
@@ -221,9 +222,12 @@ class ResearchController(
             } finally {
                 platform.keepAwake(false)
                 platform.background.stop()
-                val pending = runCatching { pending() }.getOrNull()
-                val summary = runCatching { summary() }.getOrDefault(emptyList())
-                _state.update { it.copy(running = false, pending = pending, summary = summary) }
+                // A stopped run's job is cancelled, and reading files would throw: without this, no Resume button
+                withContext(NonCancellable) {
+                    val pending = runCatching { pending() }.getOrNull()
+                    val summary = runCatching { summary() }.getOrDefault(emptyList())
+                    _state.update { it.copy(running = false, pending = pending, summary = summary) }
+                }
             }
         }
     }
@@ -306,6 +310,7 @@ class ResearchController(
         val embedder = embedders.load(location)
         val loadMs = loadStart.elapsedNow().inWholeMilliseconds
         val times = mutableListOf<Double>()
+        val readTimes = mutableListOf<Double>()
         val examples = mutableListOf<Example>()
         var unreadable = 0
         var firstMs: Double? = null
@@ -316,7 +321,9 @@ class ResearchController(
                     _state.update { it.copy(status = status, progress = i.toFloat() / images.size) }
                     platform.background.progress(i, images.size, status)
                 }
+                val readMark = TimeSource.Monotonic.markNow()
                 val image = reader.read(photo.image)?.image
+                val readMs = readMark.elapsedNow().inWholeMicroseconds / 1000.0
                 if (image == null) {
                     unreadable++
                 } else {
@@ -324,18 +331,18 @@ class ResearchController(
                     val embedding = embedder.embed(image)
                     // The first is a warm-up (some runtimes load the model only now), reported on its own
                     val ms = mark.elapsedNow().inWholeMicroseconds / 1000.0
-                    if (firstMs == null) firstMs = ms else times += ms
+                    if (firstMs == null) firstMs = ms else { times += ms; readTimes += readMs }
                     examples += Example(embedding, classes.indexOf(photo.className))
                 }
             }
         } finally {
             embedder.close()
         }
-        val sorted = times.sorted()
-        fun quantile(q: Double) = if (sorted.isEmpty()) 0.0 else sorted[((sorted.size - 1) * q).roundToInt()]
+        fun quantile(q: Double, of: List<Double> = times) = if (of.isEmpty()) 0.0 else of.sorted()[((of.size - 1) * q).roundToInt()]
         val row = listOf(
             platform.device, platform.platform, appVersion, backbone, if (test) "test" else "dataset", examples.size, unreadable, loadMs, firstMs,
             quantile(0.5), times.average(), quantile(0.9), platform.monitor.sample().memoryBytes,
+            quantile(0.5, readTimes), quantile(0.9, readTimes),
         ).joinToString(",") { v -> v?.toString()?.let { if (',' in it || '"' in it) "\"" + it.replace("\"", "\"\"") + "\"" else it } ?: "" }
         // Its row first, then the embeddings: once these exist, the backbone is done
         files.write("$file.csv", (row + "\r\n").encodeToByteArray())
@@ -391,9 +398,9 @@ class ResearchController(
         appendLine("  confusion.csv      confusion matrices in long format (actual, predicted, count)")
         appendLine("  task_accuracy.csv  accuracy on each earlier step's classes after every step")
         appendLine("  epochs.csv         learning curves: losses and validation accuracy per epoch")
-        appendLine("  embedding.csv      backbone load time, first photo (warm-up) and per-photo embedding time on this device, for the dataset and any test set")
+        appendLine("  embedding.csv      backbone load time, first photo (warm-up) and per-photo times on this device, for the dataset and any test set: embedding (crop, resize and model) and reading (decoding the file)")
         appendLine()
-        appendLine("models/<backbone>/model.tflite: a standalone LiteRT image classifier trained on every photo.")
+        appendLine("models/<backbone>/model.tflite: a standalone LiteRT image classifier trained on the whole dataset (a fifth of it held out to decide when to stop).")
         appendLine("  Input: 224 x 224 RGB, float 0-1: the photo's centre square, resized (as the app trains it).")
         appendLine("  Output: a probability per class in labels.txt order.")
         appendLine("  It carries TFLite metadata and labels.txt inside; labels.txt is also next to it.")
@@ -511,7 +518,7 @@ class ResearchController(
         private const val HEADERS = "$WORK/headers.txt"
         private const val SUMMARY_EVERY = 10
         private const val HEADER_SEPARATOR = "\u0000"
-        private const val EMBEDDING_HEADER = "device,platform,app_version,backbone,set,photos,unreadable,load_ms,first_ms,median_ms,mean_ms,p90_ms,memory_after_bytes"
+        private const val EMBEDDING_HEADER = "device,platform,app_version,backbone,set,photos,unreadable,load_ms,first_ms,median_ms,mean_ms,p90_ms,memory_after_bytes,read_median_ms,read_p90_ms"
 
         private var shared: ResearchController? = null
 

@@ -174,7 +174,7 @@ hidden layer is a setting and an ablation in the study.
 
   A model keeps the quality it was made with, as its photos were embedded with that backbone, so
   Balanced and Best stay for the models that use them but aren't offered for new ones. In the
-  invasive-plants study, DINOv2 reached about 96 % on another phone's photos against 70–80 % for
+  invasive-plants study, DINOv2 reached about 98 % on another phone's photos against 82–88 % for
   the MobileNets; embedding a photo takes about 0.14 s on an iPhone 17 Pro Max and 0.9 s on a
   Redmi Note 12, against 5–40 ms for the MobileNets.
 
@@ -323,8 +323,8 @@ translated: it's for researchers; everyday training is the Train tab.
 1. **Backbones:** MediaPipe's mobilenet_v3_small and mobilenet_v3_large (Apache 2.0) download
    from Google's public model storage, and DINOv2 ViT-S/14 (Apache 2.0, converted to LiteRT with
    8-bit weights, 22.8 MB) from the app's R2 bucket, the first time a run uses them (with a
-   progress bar), then stay on the device. DINOv2 is much more accurate (about 96 % against
-   75–80 % cross-device in the invasive-plants study) and slower to embed photos.
+   progress bar), then stay on the device. DINOv2 is much more accurate (about 98 % against
+   82–88 % cross-device in the invasive-plants study) and slower to embed photos.
    Copies put in by hand are used instead when present: `Android/data/com.uri.lee.dl/files/backbones/`
    (adb), `Documents/backbones/` (iOS), or the local test-photo server on port 8767 (web, debug).
 2. **Dataset:** one folder per species, photos inside (a wrapping folder is fine; other files,

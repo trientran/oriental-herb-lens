@@ -70,7 +70,8 @@ object HeadTrainer {
      * Trains on [train], stopping early on [validation] (on [train] itself when that's empty).
      * Starts from [start] when given (continual learning), expanded to [classes] if needed;
      * otherwise from a fresh head. With [distillation], the training loss also keeps the teacher's
-     * answers on [train] (early stopping still watches the validation loss alone).
+     * answers on [train], and early stopping watches the same sum on [validation]: watching the
+     * new photos' loss alone would favour the epochs that have forgotten the most.
      */
     fun train(
         train: List<Example>,
@@ -95,10 +96,15 @@ object HeadTrainer {
         // The teacher's softened answers, once: it doesn't change while the student learns
         val targets = distillation?.let { d -> d to trainSet.map { softmax(d.teacher.logits(d.teacher.featuresOf(it.embedding)), d.temperature) } }
 
+        val monitoredTargets = distillation?.let { d -> monitored.map { softmax(d.teacher.logits(d.teacher.featuresOf(it.embedding)), d.temperature) } }
+        fun stoppingLoss(model: ClassifierHead, validationLoss: Float): Float =
+            if (monitoredTargets == null) validationLoss else validationLoss + distillationLoss(model, monitored, monitoredTargets, distillation)
+
         val model = start?.expanded(classes) ?: ClassifierHead.create(dimensions, options.hiddenUnits, classes, random)
         val adam = Adam(model.params.size, options.learningRate)
         var best = model.copy()
-        var bestLoss = loss(model, monitored)
+        var bestValidationLoss = loss(model, monitored)
+        var bestLoss = stoppingLoss(model, bestValidationLoss)
         var bestEpoch = 0
         var epoch = 0
         val order = trainSet.indices.toMutableList()
@@ -121,8 +127,10 @@ object HeadTrainer {
             val stats = EpochStats(epoch, (trainLoss / trainSet.size).toFloat(), validationLoss, accuracy(model, monitored))
             history += stats
             onEpoch(stats)
-            if (validationLoss < bestLoss - 1e-6f) {
-                bestLoss = validationLoss
+            val stopping = stoppingLoss(model, validationLoss)
+            if (stopping < bestLoss - 1e-6f) {
+                bestLoss = stopping
+                bestValidationLoss = validationLoss
                 bestEpoch = epoch
                 best = model.copy()
             }
@@ -133,7 +141,7 @@ object HeadTrainer {
             bestEpoch = bestEpoch,
             trainAccuracy = accuracy(best, trainSet),
             validationAccuracy = if (validationSet.isEmpty()) Float.NaN else accuracy(best, validationSet),
-            validationLoss = bestLoss,
+            validationLoss = bestValidationLoss,
             history = history,
         )
     }
@@ -222,6 +230,18 @@ object HeadTrainer {
             total -= ln(max(p, 1e-7f).toDouble())
         }
         return (total / examples.size).toFloat()
+    }
+
+    /** Mean distillation term over already-normalised [examples], weighted as in training. */
+    private fun distillationLoss(model: ClassifierHead, examples: List<Example>, targets: List<FloatArray>, distillation: Distillation): Float {
+        val t = distillation.temperature
+        var total = 0.0
+        examples.forEachIndexed { i, example ->
+            val q = targets[i]
+            val p = softmax(model.logits(model.featuresOf(example.embedding)).copyOf(q.size), t)
+            for (c in q.indices) total -= q[c] * ln(max(p[c], 1e-7f).toDouble())
+        }
+        return (distillation.weight * t * t * total / examples.size).toFloat()
     }
 
     private fun accuracy(model: ClassifierHead, examples: List<Example>): Float =
