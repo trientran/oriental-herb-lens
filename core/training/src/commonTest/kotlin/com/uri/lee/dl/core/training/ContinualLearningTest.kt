@@ -96,6 +96,21 @@ class ContinualLearningTest {
     }
 
     @Test
+    fun replayKeepsTheSamePhotosOnEveryPlatform() {
+        // Each example's embedding is its number, so the contents show which photos were kept, whatever a platform's
+        // runtime makes of the photos themselves: the choice depends on the order and the seed alone
+        val kept = listOf(5, 10, 20, 50).joinToString("|") { perClass ->
+            val buffer = ReplayBuffer(perClass, Random(7920))
+            buffer.add(List(600) { Example(floatArrayOf(it.toFloat()), it % 3) })
+            buffer.add(List(200) { Example(floatArrayOf(600f + it), 3) })
+            buffer.contents().joinToString(",") { it.embedding[0].toInt().toString() }
+        }
+        var hash = 17
+        for (c in kept) hash = hash * 31 + c.code
+        assertEquals(-1656142794, hash)
+    }
+
+    @Test
     fun strategiesRankAsExpected() {
         val scenario = Scenario(ScenarioKind.ClassIncremental, 4)
         fun final(strategy: Strategy) = ContinualRunner.run(data, 8, scenario, strategy, seed = 3).steps.last().evaluation.accuracy
