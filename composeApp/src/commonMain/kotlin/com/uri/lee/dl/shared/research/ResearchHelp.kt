@@ -67,7 +67,7 @@ internal object ResearchHelp {
         """
         The frozen image model that turns each photo into an embedding. Only the classifier on top of it is trained, which is what makes training on a phone fast. Each photo's centre square is used, at 224 × 224.
 
-        dinov2_vits14: by far the most accurate. In our invasive-plants study (21 species, tested on photos from another phone), about 96 %, against 72–80 % for mobilenet_v3_large and 70–77 % for mobilenet_v3_small. A vision transformer (DINOv2 ViT-S/14, Meta, Apache 2.0), 22.8 MB to download, 384 numbers per photo. Embedding photos is slow, but training on its short embeddings is about three times faster than on the MobileNets'.
+        dinov2_vits14: by far the most accurate. In our invasive-plants study (21 species, tested on photos from another phone), about 98 %, against 83–88 % for mobilenet_v3_large and 82–87 % for mobilenet_v3_small. A vision transformer (DINOv2 ViT-S/14, Meta, Apache 2.0), 22.8 MB to download, 384 numbers per photo. Embedding photos is slow, but training on its short embeddings is about three times faster than on the MobileNets'.
         mobilenet_v3_large: MediaPipe's embedder (Apache 2.0), 11 MB, 1,280 numbers per photo. Fast to embed, the slowest to train.
         mobilenet_v3_small: MediaPipe's embedder, 4 MB, 1,024 numbers per photo. The quickest overall, the least accurate.
 
