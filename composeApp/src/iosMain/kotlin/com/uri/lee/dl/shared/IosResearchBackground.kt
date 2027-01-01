@@ -38,6 +38,8 @@ import platform.Foundation.fileHandleForWritingAtPath
 import platform.Foundation.seekToEndOfFile
 import platform.Foundation.writeData
 import platform.Foundation.writeToFile
+import platform.UIKit.UIApplication
+import platform.UIKit.UIApplicationState
 import platform.darwin.dispatch_async
 import platform.darwin.dispatch_get_main_queue
 import platform.posix.memcpy
@@ -72,9 +74,18 @@ internal object IosResearchBackground : ResearchBackground {
                 val continued = started as? BGContinuedProcessingTask ?: return@registerForTaskWithIdentifier
                 task = continued
                 continued.expirationHandler = {
-                    this.onExpired?.invoke()
-                    continued.setTaskCompletedWithSuccess(false)
+                    val expired = this.onExpired
                     task = null
+                    dispatch_async(dispatch_get_main_queue()) {
+                        // iOS can take the background time back while the app is on screen, where the run
+                        // doesn't need it: only a run in the background has to stop
+                        if (UIApplication.sharedApplication.applicationState == UIApplicationState.UIApplicationStateBackground) {
+                            expired?.invoke()
+                        } else {
+                            Logger.withTag("Research").w { "Background time ended with the app on screen: carrying on" }
+                        }
+                        continued.setTaskCompletedWithSuccess(false)
+                    }
                 }
             }
             if (!registered) {

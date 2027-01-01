@@ -6,7 +6,15 @@ import com.uri.lee.dl.domain.media.LocalImage
 class LabelledImage(val className: String, val image: LocalImage, val stage: String? = null)
 
 /** A training dataset: photos sorted into one folder per class. */
-class Dataset(val name: String, val images: List<LabelledImage>) {
+class Dataset(
+    val name: String,
+    val images: List<LabelledImage>,
+    /**
+     * Identifies the photos and their order, from their paths. Seeded splits shuffle the photos in
+     * this order, so two devices with the same fingerprint and seed split them identically.
+     */
+    val fingerprint: String = "",
+) {
     val classes: List<String> = images.map { it.className }.distinct().sorted()
 
     /**
@@ -39,7 +47,8 @@ class Dataset(val name: String, val images: List<LabelledImage>) {
          * A dataset from files given by their path inside the chosen folder or zip
          * ("Lantana camara/001.jpg"). The class is the folder a photo is in; a single folder
          * wrapping everything ("weeds/Lantana camara/001.jpg") is looked through, and the folder
-         * a class folder is in is its stage (see [stages]). Other files, hidden ones and photos not
+         * a class folder is in is its stage (see [stages]). Photos are put in order of their paths:
+         * each system lists files in its own order, which would change every seeded split. Other files, hidden ones and photos not
          * in a class folder are left out.
          */
         fun fromPaths(name: String, files: List<Pair<String, LocalImage>>): Dataset {
@@ -50,11 +59,19 @@ class Dataset(val name: String, val images: List<LabelledImage>) {
                 if (hidden || fileName.substringAfterLast('.', "").lowercase() !in IMAGE_EXTENSIONS) null else parts to image
             }
             val wrapped = photos.isNotEmpty() && photos.all { it.first.size >= 3 } && photos.map { it.first.first() }.distinct().size == 1
-            val images = photos.mapNotNull { (parts, image) ->
-                val inner = if (wrapped) parts.drop(1) else parts
-                if (inner.size < 2) null else LabelledImage(inner[inner.size - 2], image, inner.getOrNull(inner.size - 3))
-            }
-            return Dataset(name, images)
+            val sorted = photos
+                .map { (parts, image) -> (if (wrapped) parts.drop(1) else parts) to image }
+                .filter { (inner, _) -> inner.size >= 2 }
+                .sortedBy { (inner, _) -> inner.joinToString("/") }
+            val images = sorted.map { (inner, image) -> LabelledImage(inner[inner.size - 2], image, inner.getOrNull(inner.size - 3)) }
+            return Dataset(name, images, fingerprint(sorted.map { (inner, _) -> inner.joinToString("/") }))
+        }
+
+        /** FNV-1a (32-bit) of [paths] in order, as 8 hex digits: the same on every platform. */
+        private fun fingerprint(paths: List<String>): String {
+            var hash = 0x811C9DC5u
+            for (path in paths) for (byte in "$path\n".encodeToByteArray()) hash = (hash xor (byte.toInt() and 0xff).toUInt()) * 16777619u
+            return hash.toString(16).padStart(8, '0')
         }
     }
 }

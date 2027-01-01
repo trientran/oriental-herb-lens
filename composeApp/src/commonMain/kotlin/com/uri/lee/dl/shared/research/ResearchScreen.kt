@@ -249,7 +249,7 @@ fun ResearchDialog(controller: ResearchController, onDismiss: () -> Unit) {
                         scenarios = kinds.filter { it in scenarios }.map { if (it == ScenarioKind.StageIncremental) Scenario(it, stages!!.size) else Scenario(it) },
                         strategies = STRATEGIES.filter { it in strategies },
                         seeds = (1..seeds.toInt()).toList(),
-                        options = TrainingOptions(classBalanced = true, hiddenUnits = if (hiddenLayer) 100 else 0),
+                        options = ResearchPlan.OPTIONS.copy(hiddenUnits = if (hiddenLayer) 100 else 0),
                         split = SplitSettings(trainShare, validationShare),
                     )
                     val chosen = state.backbones.filter { it in backbones }

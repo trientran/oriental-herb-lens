@@ -11,7 +11,7 @@ data class ResearchPlan(
         Strategy.Prototypes,
     ),
     val seeds: List<Int> = (1..10).toList(),
-    val options: TrainingOptions = TrainingOptions(classBalanced = true),
+    val options: TrainingOptions = OPTIONS,
     val split: SplitSettings = SplitSettings(),
 ) {
     val runsPerBackbone: Int get() = scenarios.size * strategies.size * seeds.size
@@ -22,6 +22,14 @@ data class ResearchPlan(
         append(", seeds=").append(seeds.joinToString(";"))
         append(", split=").append(split.id)
         append(", options=").append(options)
+    }
+
+    companion object {
+        /**
+         * How the study trains a head. No L2 penalty: chosen on validation photos, it came out as 0 for every
+         * backbone, and the app's 0.001 held trained heads back against SLDA (early stopping limits overfitting).
+         */
+        val OPTIONS = TrainingOptions(l2 = 0f, classBalanced = true)
     }
 }
 

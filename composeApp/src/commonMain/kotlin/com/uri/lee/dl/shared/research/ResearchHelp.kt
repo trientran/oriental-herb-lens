@@ -16,7 +16,7 @@ internal object ResearchHelp {
         3. Everything is written to CSV: accuracy and other scores, forgetting, training time, memory, CPU time, battery and thermal state. A model trained on every photo is saved with them.
         4. When it's done, Save results gives one zip, ready for R or pandas, or to deposit (e.g. on Zenodo).
 
-        Training: Adam (learning rate 0.01), L2 regularisation 0.001, batches of 16, up to 300 epochs with early stopping (patience 15) on the validation photos, and a class-balanced loss, so small classes count as much as big ones.
+        Training: Adam (learning rate 0.01), no L2 penalty, batches of 16, up to 300 epochs with early stopping (patience 15) on the validation photos, and a class-balanced loss, so small classes count as much as big ones.
 
         The same seed gives the same split, class order and training order on Android, iOS and the web, so devices can be compared run by run.
 
